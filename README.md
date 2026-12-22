@@ -4,6 +4,8 @@
 
 Une version **difficile** de *Pokémon Version Cristal* (version française), écrite en assembleur Game Boy Color à partir du désassemblage [pokecrystal-fr](https://github.com/qwilvove/pokecrystal-fr) (lui-même basé sur [pret/pokecrystal](https://github.com/pret/pokecrystal)).
 
+🇬🇧 **English version**: branch [`english`](https://github.com/valentinratigniet-byte/realiste-crystal/tree/english) (same code, teams and tests, on pret/pokecrystal).
+
 L'idée : un Cristal pensé pour le **Nuzlocke**, où chaque dresseur a une vraie équipe, une IA qui joue pour gagner, et où la difficulté suit la progression du joueur.
 
 > **Aucune ROM n'est fournie dans ce dépôt**, ni ici ni dans la CI. Le code se compile en une ROM ; il faut posséder le jeu d'origine.
