@@ -170,6 +170,7 @@ CherrygroveRivalSceneNorth:
 	applymovement CHERRYGROVECITY_RIVAL, CherrygroveCity_RivalExitsStageLeft
 	disappear CHERRYGROVECITY_RIVAL
 	setscene SCENE_CHERRYGROVECITY_NOOP
+	setevent EVENT_REALISTE_BEAT_RIVAL1
 	special HealParty
 	playmapmusic
 	end

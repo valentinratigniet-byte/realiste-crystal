@@ -1408,9 +1408,7 @@ AI_Smart_Encore:
 	jr z, .weakmove
 
 	push hl
-	ld a, [wEnemyMoveStruct + MOVE_TYPE]
-	ld hl, wEnemyMonType1
-	predef CheckTypeMatchup
+	callfar RealisteEnemyMoveVsOwnType ; Réaliste : correctif CheckTypeMatchup
 
 	pop hl
 	ld a, [wTypeMatchup]
@@ -3027,11 +3025,392 @@ AI_Aggressive:
 	jr c, .checkmove2
 
 ; If we made it this far, discourage this move.
+; Réaliste : nettement (+3 au lieu de +1), pour que l'attaque la plus forte soit vraiment préférée.
+	inc [hl]
+	inc [hl]
 	inc [hl]
 	jr .checkmove2
 
 .done
+	jp RealisteKillPass
+
+RealisteSetupGuard:
+; Réaliste Crystal : si une attaque du joueur peut mettre le Pokémon adverse K.O. ce tour-ci (jet maximal),
+; les attaques de boost (stats, Puissance, Cognobidon) sont nettement découragées (+10).
+	ld a, [wBattleMonMoves]
+	and a
+	ret z
+	ldh a, [hBattleTurn]
+	push af
+	ld hl, wPlayerMoveStruct
+	ld de, wRealisteSavedMove
+	ld bc, MOVE_LENGTH
+	call CopyBytes
+	ld hl, wBattleMonMoves
+	ld b, NUM_MOVES
+.player_move
+	ld a, [hli]
+	and a
+	jr z, .safe
+	push hl
+	push bc
+	dec a
+	ld hl, Moves
+	ld bc, MOVE_LENGTH
+	call AddNTimes
+	ld de, wPlayerMoveStruct
+	ld a, BANK(Moves)
+	call FarCopyBytes
+	ld a, [wPlayerMoveStruct + MOVE_POWER]
+	and a
+	jr z, .next_player_move
+	xor a
+	ldh [hBattleTurn], a
+	ld a, [wPlayerMoveStruct + MOVE_EFFECT]
+	ld hl, ConstantDamageEffects
+	ld de, 1
+	call IsInArray
+	jr nc, .not_constant
+	callfar BattleCommand_ConstantDamage
+	jr .compare
+.not_constant
+	callfar PlayerAttackDamage
+	callfar BattleCommand_DamageCalc
+	callfar BattleCommand_Stab
+.compare
+; menacé si dégâts >= PV adverses
+	ld a, [wEnemyMonHP + 1]
+	ld e, a
+	ld a, [wCurDamage + 1]
+	sub e
+	ld a, [wEnemyMonHP]
+	ld e, a
+	ld a, [wCurDamage]
+	sbc e
+	jr nc, .threatened
+.next_player_move
+	pop bc
+	pop hl
+	dec b
+	jr nz, .player_move
+.safe
+	call .restore
 	ret
+
+.threatened
+	pop bc
+	pop hl
+	call .restore
+	ld hl, wEnemyAIMoveScores - 1
+	ld de, wEnemyMonMoves
+	ld b, NUM_MOVES + 1
+.enemy_move
+	inc hl
+	dec b
+	ret z
+	ld a, [de]
+	inc de
+	and a
+	ret z
+	push hl
+	push de
+	push bc
+	call AIGetEnemyMove
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	ld hl, RealisteSetupEffects
+	ld de, 1
+	call IsInArray
+	pop bc
+	pop de
+	pop hl
+	jr nc, .enemy_move
+	ld a, [hl]
+	add 10
+	ld [hl], a
+	jr .enemy_move
+
+.restore
+	ld hl, wRealisteSavedMove
+	ld de, wPlayerMoveStruct
+	ld bc, MOVE_LENGTH
+	call CopyBytes
+	pop hl ; adresse de retour de .restore
+	pop af
+	ldh [hBattleTurn], a
+	jp hl
+
+RealisteSetupEffects:
+	db EFFECT_ATTACK_UP
+	db EFFECT_DEFENSE_UP
+	db EFFECT_SPEED_UP
+	db EFFECT_SP_ATK_UP
+	db EFFECT_SP_DEF_UP
+	db EFFECT_ACCURACY_UP
+	db EFFECT_EVASION_UP
+	db EFFECT_ATTACK_UP_2
+	db EFFECT_DEFENSE_UP_2
+	db EFFECT_SPEED_UP_2
+	db EFFECT_SP_ATK_UP_2
+	db EFFECT_SP_DEF_UP_2
+	db EFFECT_ACCURACY_UP_2
+	db EFFECT_EVASION_UP_2
+	db EFFECT_FOCUS_ENERGY
+	db EFFECT_BELLY_DRUM
+	db -1 ; end
+
+RealisteBestReplacement::
+; Réaliste Crystal : après un K.O., le Pokémon en vie (hors actuel) qui inflige le plus de dégâts
+; au Pokémon du joueur. Sortie : wEnemyAISwitchScore = numéro (0-5), ou $ff si aucun.
+	ld a, $ff
+	ld [wEnemyAISwitchScore], a
+	xor a
+	ld [wRealisteBestDamage], a
+	ld [wRealisteBestDamage + 1], a
+	ld hl, wEnemyStatLevels
+	ld a, BASE_STAT_LEVEL
+	ld bc, NUM_LEVEL_STATS
+	call ByteFill
+	ld b, 0
+.mon
+	ld a, [wOTPartyCount]
+	cp b
+	ret z
+	ld a, [wCurOTMon]
+	cp b
+	jp z, .next_mon
+	push bc
+	ld a, b
+	ld hl, wOTPartyMon1HP
+	call GetPartyLocation
+	ld a, [hli]
+	or [hl]
+	jp z, .skip_mon
+; niveau, stats et types du candidat dans wEnemyMon
+	pop bc
+	push bc
+	ld a, b
+	ld hl, wOTPartyMon1Level
+	call GetPartyLocation
+	ld a, [hl]
+	ld [wEnemyMonLevel], a
+	pop bc
+	push bc
+	ld a, b
+	ld hl, wOTPartyMon1Attack
+	call GetPartyLocation
+	ld de, wEnemyMonAttack
+	ld bc, NUM_BATTLE_STATS * 2 - 2
+	call CopyBytes
+	pop bc
+	push bc
+	ld a, b
+	ld hl, wOTPartyMon1Species
+	call GetPartyLocation
+	ld a, [hl]
+	ld [wCurSpecies], a
+	call GetBaseData
+	ld a, [wBaseType1]
+	ld [wEnemyMonType1], a
+	ld a, [wBaseType2]
+	ld [wEnemyMonType2], a
+; meilleure attaque du candidat
+	pop bc
+	push bc
+	ld a, b
+	ld hl, wOTPartyMon1Moves
+	call GetPartyLocation
+	pop bc
+	push bc
+	ld c, NUM_MOVES
+.move
+	ld a, [hli]
+	and a
+	jr z, .skip_mon
+	push hl
+	push bc
+	call AIGetEnemyMove
+	ld a, [wEnemyMoveStruct + MOVE_POWER]
+	and a
+	jr z, .next_move
+	call AIDamageCalc
+	ld a, [wRealisteBestDamage + 1]
+	ld e, a
+	ld a, [wCurDamage + 1]
+	sub e
+	ld a, [wRealisteBestDamage]
+	ld e, a
+	ld a, [wCurDamage]
+	sbc e
+	jr c, .next_move
+	jr nz, .better
+	ld a, [wCurDamage + 1]
+	ld e, a
+	ld a, [wRealisteBestDamage + 1]
+	cp e
+	jr z, .next_move ; égalité : on garde le premier
+.better
+	ld a, [wCurDamage]
+	ld [wRealisteBestDamage], a
+	ld a, [wCurDamage + 1]
+	ld [wRealisteBestDamage + 1], a
+	pop bc
+	push bc
+	ld a, b
+	ld [wEnemyAISwitchScore], a
+.next_move
+	pop bc
+	pop hl
+	dec c
+	jr nz, .move
+.skip_mon
+	pop bc
+.next_mon
+	inc b
+	jp .mon
+
+RealisteKillPass:
+	call RealisteSetupGuard
+; Réaliste Crystal : si une attaque met le Pokémon du joueur K.O. même avec un jet de dégâts bas (~84 %),
+; on ne garde qu'elle(s) : les autres attaques passent à 80. S'il y a des attaques prioritaires qui
+; mettent K.O. (Vive-Attaque, Mach Punch, Vitesse Extrême), on ne garde que celles-là.
+; c = attaques qui mettent K.O. (bits 0-3), prioritaires en plus (bits 4-7) ; b = numéro de l'attaque.
+	lb bc, 0, 0
+.loop
+	ld a, b
+	cp NUM_MOVES
+	jp z, .apply
+	ld e, b
+	ld d, 0
+	ld hl, wEnemyMonMoves
+	add hl, de
+	ld a, [hl]
+	and a
+	jp z, .apply
+	ld hl, wEnemyAIMoveScores
+	add hl, de
+	push af
+	ld a, [hl]
+	cp 80
+	jr c, .usable
+	pop af
+	jr .next
+.usable
+	pop af
+	push bc
+	call AIGetEnemyMove
+	ld a, [wEnemyMoveStruct + MOVE_POWER]
+	and a
+	jp z, .no_kill
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	ld hl, RealisteNoKillEffects
+	ld de, 1
+	call IsInArray
+	jp c, .no_kill
+	call AIDamageCalc
+; hl = dégâts - dégâts/8 - dégâts/32
+	ld a, [wCurDamage]
+	ld h, a
+	ld d, a
+	ld a, [wCurDamage + 1]
+	ld l, a
+	ld e, a
+	srl d
+	rr e
+	srl d
+	rr e
+	srl d
+	rr e
+	ld a, l
+	sub e
+	ld l, a
+	ld a, h
+	sbc d
+	ld h, a
+	srl d
+	rr e
+	srl d
+	rr e
+	ld a, l
+	sub e
+	ld l, a
+	ld a, h
+	sbc d
+	ld h, a
+; K.O. si hl >= PV du joueur
+	ld a, [wBattleMonHP + 1]
+	ld e, a
+	ld a, l
+	sub e
+	ld a, [wBattleMonHP]
+	ld e, a
+	ld a, h
+	sbc e
+	jp c, .no_kill
+	pop bc
+	ld a, b
+	ld e, 1
+	and a
+	jr z, .gotbit
+.shift
+	sla e
+	dec a
+	jr nz, .shift
+.gotbit
+	ld a, c
+	or e
+	ld c, a
+	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
+	cp EFFECT_PRIORITY_HIT
+	jr nz, .next
+	swap e
+	ld a, c
+	or e
+	ld c, a
+	jr .next
+.no_kill
+	pop bc
+.next
+	inc b
+	jp .loop
+
+.apply
+	ld a, c
+	and a
+	ret z
+	swap a
+	and $0f
+	jr nz, .keep_these
+	ld a, c
+	and $0f
+.keep_these
+	ld c, a
+	ld hl, wEnemyAIMoveScores
+	ld b, NUM_MOVES
+.discourage
+	srl c
+	jr c, .kept
+	ld [hl], 80
+.kept
+	inc hl
+	dec b
+	jr nz, .discourage
+	ret
+
+RealisteNoKillEffects:
+; attaques à ne pas compter comme K.O. sûr (chargement, OHKO, échec possible, dégâts différés)
+	db EFFECT_OHKO
+	db EFFECT_RAZOR_WIND
+	db EFFECT_SKY_ATTACK
+	db EFFECT_SKULL_BASH
+	db EFFECT_SOLARBEAM
+	db EFFECT_FLY
+	db EFFECT_FALSE_SWIPE
+	db EFFECT_DREAM_EATER
+	db EFFECT_FUTURE_SIGHT
+	db EFFECT_SNORE
+	db EFFECT_COUNTER
+	db EFFECT_MIRROR_COAT
+	db -1 ; end
 
 INCLUDE "data/battle/ai/reckless_moves.asm"
 

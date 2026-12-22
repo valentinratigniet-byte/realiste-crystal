@@ -1,0 +1,19 @@
+# Sets zone 5-7 partie 3 (générés par realiste_zone5c_sets.py)
+FISHER TULLY1 | 37 SEAKING: Surf, Koud'Korne, Ultrason, Fleau | 37 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 38 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair
+FISHER TULLY1/B | 41 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau | 41 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 42 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair
+FISHER TULLY1/C | 45 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau | 45 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 46 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair
+POKEMANIAC SHANE | 37 NIDOQUEEN: Plaquage, Fatal-Foudre, Poinglace, Coud'Boue | 38 KANGASKHAN: Ultimapoing, Poinglace, Poing-Eclair, Morsure
+POKEMANIAC SHANE/B | 41 NIDOQUEEN: Plaquage, Fatal-Foudre, Poinglace, Queue De Fer | 42 KANGASKHAN: Ultimapoing, Poinglace, Poing-Eclair, Morsure
+POKEMANIAC SHANE/C | 45 NIDOQUEEN: Plaquage, Fatal-Foudre, Poinglace, Queue De Fer | 46 KANGASKHAN: Ultimapoing, Poinglace, Poing-Eclair, Morsure
+HIKER BENJAMIN | 37 GOLEM: Seisme, Eboulement, Boul'Armure, Roulade | 37 DUGTRIO: Tunnel, Tranche, Triplattaque, Jet De Sable | 38 RHYDON: Empal'Korne, Eboulement, Tunnel, Poing De Feu
+HIKER BENJAMIN/B | 41 GOLEM: Seisme, Eboulement, Roulade, Explosion | 41 DUGTRIO: Seisme, Tranche, Triplattaque, Jet De Sable | 42 RHYDON: Empal'Korne, Eboulement, Tunnel, Poing De Feu
+HIKER BENJAMIN/C | 45 GOLEM: Seisme, Eboulement, Roulade, Explosion | 45 DUGTRIO: Seisme, Tranche, Triplattaque, Jet De Sable | 46 RHYDON: Empal'Korne, Eboulement, Tunnel, Poing De Feu
+POKEMANIAC MILLER | 37 NIDOKING: Mania, Coud'Boue, Fatal-Foudre, Poinglace | 37 LICKITUNG: Boul'Armure, Roulade, Ultrason, Ecrasement | 37 RHYDON: Eboulement, Tunnel, Ecrasement, Grimace
+POKEMANIAC MILLER/B | 41 NIDOKING: Mania, Empal'Korne, Fatal-Foudre, Poinglace | 41 LICKITUNG: Boul'Armure, Roulade, Ultrason, Ecrasement | 41 RHYDON: Eboulement, Tunnel, Ecrasement, Grimace
+POKEMANIAC MILLER/C | 45 NIDOKING: Mania, Empal'Korne, Fatal-Foudre, Poinglace | 45 LICKITUNG: Boul'Armure, Roulade, Ultrason, Ecrasement | 45 RHYDON: Eboulement, Tunnel, Ecrasement, Grimace
+SUPER_NERD MARKUS | 37 SLOWBRO: Repli, Surf, Choc Mental, Rune Protect | 37 MUK: Detritus, Lilliput, Poing De Feu, Poing-Eclair | 38 WEEZING: Detritus, Brouillard, Deflagration, Destruction
+SUPER_NERD MARKUS/B | 41 SLOWBRO: Repli, Surf, Choc Mental, Rune Protect | 41 MUK: Detritus, Lilliput, Poing De Feu, Acidarmure | 42 WEEZING: Detritus, Brouillard, Deflagration, Explosion
+SUPER_NERD MARKUS/C | 45 SLOWBRO: Repli, Surf, Choc Mental, Amnesie | 45 MUK: Detritus, Lilliput, Poing De Feu, Acidarmure | 46 WEEZING: Detritus, Brouillard, Deflagration, Explosion
+BLACKBELT_T KIYO | 37 PRIMEAPE: Poing-Karate, Frappe Atlas, Tunnel, Poing-Eclair | 38 HITMONLEE: Lire-Esprit, Pied Voltige, Mawashi Geri, Coud'Boue | 38 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Poing-Eclair
+BLACKBELT_T KIYO/B | 41 PRIMEAPE: Poing-Karate, Frappe Atlas, Tunnel, Poing-Eclair | 42 HITMONLEE: Lire-Esprit, Pied Voltige, Mawashi Geri, Tenacite | 42 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Dynamopoing
+BLACKBELT_T KIYO/C | 45 PRIMEAPE: Coup-Croix, Frappe Atlas, Tunnel, Poing-Eclair | 46 HITMONLEE: Lire-Esprit, Pied Voltige, Ultimawashi, Tenacite | 46 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Dynamopoing

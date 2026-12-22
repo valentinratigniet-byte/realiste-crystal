@@ -1,0 +1,25 @@
+# Zone 2 : Route 32 -> Hector (validée par Valentin le 21/12)
+CAMPER ROLAND | 15 NIDORAN_M: Koud'Korne, Double Pied, Groz'Yeux, Ultrason | 15 RATTATA: Croc de Mort, Vive-Attaque, Morsure, Mimi-Queue
+PICNICKER LIZ1 | 15 NIDORAN_F: Double Pied, Griffe, Charme, Ultrason | 15 FURRET: Vive-Attaque, Tranche, Boul'Armure, Poursuite
+YOUNGSTER ALBERT | 15 RATTATA: Croc de Mort, Vive-Attaque, Roue de Feu, Mimi-Queue | 15 EKANS: Morsure, Dard-Venin, Ligotage, Groz'Yeux | 15 ZUBAT: Morsure, Ultrason, Vampirisme, Vive-Attaque
+YOUNGSTER GORDON | 16 WOOPER: Pistolet à O, Coud'Boue, Souplesse, Mimi-Queue | 16 GASTLY: Léchouille, Hypnose, Malédiction, Regard Noir
+BIRD_KEEPER PETER | 16 PIDGEY: Tornade, Vive-Attaque, Jet de Sable, Feinte | 16 ZUBAT: Morsure, Ultrason, Vampirisme, Vive-Attaque | 16 SPEAROW: Furie, Vive-Attaque, Feinte, Groz'Yeux
+FISHER JUSTIN | 15 MAGIKARP: Charge, Trempette | 15 MAGIKARP: Charge, Trempette | 15 MAGIKARP: Charge, Trempette | 17 MAGIKARP: Charge, Trempette
+FISHER RALPH1 | 16 GOLDEEN: Koud'Korne, Ultrason, Rafale Psy, Mimi-Queue | 16 TENTACOOL: Dard-Venin, Constriction, Ultrason, Onde Boréale | 16 QWILFISH: Picots, Dard-Venin, Bulles d'O, Armure
+FISHER HENRY | 16 POLIWAG: Hypnose, Pistolet à O, Bulles d'O, Lire-Esprit | 16 POLIWAG: Pistolet à O, Hypnose, Brume, Coud'Boue | 16 SLOWPOKE: Malédiction, Pistolet à O, Coup d'Boule, Rugissement
+POKEMANIAC LARRY | 17 SLOWPOKE: Malédiction, Pistolet à O, Coup d'Boule, Rune Protect | 17 KOFFING: Purédpois, Gaz Toxik, Destruction, Charge
+HIKER RUSSELL | 17 GEODUDE: Jet-Pierres, Ampleur, Boul'Armure, Charge | 17 GEODUDE: Éboulement, Ampleur, Boul'Armure, Charge | 17 CUBONE: Massd'Os, Coup d'Boule, Groz'Yeux, Mimi-Queue
+HIKER DANIEL | 18 ONIX: Jet-Pierres, Étreinte, Grincement, Charge | 18 GEODUDE: Ampleur, Jet-Pierres, Boul'Armure, Charge
+FIREBREATHER BILL | 17 KOFFING: Purédpois, Gaz Toxik, Destruction, Charge | 18 EKANS: Morsure, Dard-Venin, Ligotage, Groz'Yeux
+FIREBREATHER RAY | 18 VULPIX: Flammèche, Vive-Attaque, Hypnose, Mimi-Queue | 18 GROWLITHE: Flammèche, Morsure, Plaquage, Groz'Yeux
+HIKER ANTHONY2 | 18 GEODUDE: Ampleur, Jet-Pierres, Boul'Armure, Charge | 18 MACHOP: Poing-Karaté, Balayage, Mawashi Geri, Groz'Yeux | 18 CUBONE: Massd'Os, Coup d'Boule, Groz'Yeux, Mimi-Queue
+GRUNTM GRUNTM_29 | 18 RATTATA: Croc de Mort, Vive-Attaque, Morsure, Mimi-Queue | 18 KOFFING: Purédpois, Gaz Toxik, Destruction, Charge | 18 EKANS: Morsure, Dard-Venin, Ligotage, Groz'Yeux
+GRUNTM GRUNTM_2 | 18 RATTATA: Croc de Mort, Vive-Attaque, Roue de Feu, Mimi-Queue | 18 ZUBAT: Morsure, Ultrason, Vampirisme, Vive-Attaque | 18 ZUBAT: Morsure, Ultrason, Feinte, Vampirisme
+GRUNTM GRUNTM_1 | 20 KOFFING: Purédpois, Gaz Toxik, Destruction, Charge | 20 EKANS: Morsure, Dard-Venin, Ligotage, Mâchouille | 20 RATICATE: Croc de Mort, Vive-Attaque, Grimace, Morsure
+GRUNTF GRUNTF_1 | 18 ZUBAT: Morsure, Ultrason, Vampirisme, Vive-Attaque | 18 EKANS: Morsure, Dard-Venin, Ligotage, Groz'Yeux
+BUG_CATCHER BUG_CATCHER_BENNY | 19 BEEDRILL: Dard-Venin, Sécrétion | 19 BEEDRILL: Armure, Dard-Venin, Sécrétion | 20 BEEDRILL: Double-Dard, Furie, Puissance, Dard-Venin
+BUG_CATCHER AL | 19 BUTTERFREE: Charge, Sécrétion | 19 BUTTERFREE: Armure, Charge, Sécrétion | 19 BUTTERFREE: Choc Mental, Poudre Dodo, Para-Spore, Poudre Toxik
+BUG_CATCHER JOSH | 19 PARAS: Para-Spore, Vampirisme, Griffe, Poudre Toxik | 19 PARAS: Vampirisme, Griffe, Poudre Toxik, Mur Lumière
+TWINS AMYANDMAY1 | 20 SPINARAK: Ténèbres, Dard-Venin, Grimace, Constriction | 20 LEDIAN: Poing Comète, Ultrason, Rafale Psy, Mur Lumière
+TWINS AMYANDMAY2 | 20 SPINARAK: Ténèbres, Dard-Venin, Grimace, Constriction | 20 LEDIAN: Poing Comète, Ultrason, Rafale Psy, Mur Lumière
+BUGSY BUGSY1 | 21 LEDIAN: Poing Comète, Rafale Psy, Ultrason, Mur Lumière | 21 SPINARAK: Ténèbres, Dard-Venin, Constriction, Grimace | 21 PARAS: Para-Spore, Vampirisme, Griffe, Poudre Toxik | 21 BUTTERFREE: Choc Mental, Poudre Dodo, Para-Spore, Ultrason | 21 BEEDRILL: Double-Dard, Furie, Puissance, Dard-Venin | 23 SCYTHER: Taillade, Vive-Attaque, Poursuite, Puissance

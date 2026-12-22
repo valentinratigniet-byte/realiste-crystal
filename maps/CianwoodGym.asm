@@ -15,6 +15,25 @@ CianwoodGym_MapScripts:
 	def_callbacks
 
 CianwoodGymChuckScript:
+; Réaliste : revanche au niveau 100 après Red (EVENT_REALISTE_BEAT_RED), à volonté
+	checkevent EVENT_REALISTE_BEAT_RED
+	iffalse .RealisteNoRematch
+	faceplayer
+	opentext
+	writetext CianwoodGymRealisteRematchText
+	yesorno
+	iffalse .RealisteRematchNo
+	closetext
+	winlosstext ChuckLossText, 0
+	loadtrainer CHUCK, CHUCK2
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_REALISTE_REMATCH_CHUCK
+	end
+.RealisteRematchNo:
+	closetext
+	end
+.RealisteNoRematch:
 	faceplayer
 	opentext
 	checkevent EVENT_BEAT_CHUCK
@@ -326,3 +345,9 @@ CianwoodGym_MapEvents:
 	object_event  3,  7, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CianwoodGymBoulder, -1
 	object_event  4,  7, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CianwoodGymBoulder, -1
 	object_event  5,  7, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CianwoodGymBoulder, -1
+
+CianwoodGymRealisteRematchText: ; Réaliste
+	text "You beat RED!"
+	line "Want a rematch, no"
+	cont "holds barred?"
+	done

@@ -106,6 +106,9 @@ DoPlayerMovement::
 	ret
 
 .Standing:
+	ld a, [wPlayerState] ; Réaliste : à l'arrêt, on ne court plus
+	cp PLAYER_RUN
+	call z, .StartWalking
 	call .StandInPlace
 	xor a
 	ret
@@ -276,7 +279,7 @@ DoPlayerMovement::
 
 ; Downhill riding is slower when not moving down.
 	call .BikeCheck
-	jr nz, .walk
+	jr nz, .walk_or_run
 
 	ld hl, wBikeFlags
 	bit BIKEFLAGS_DOWNHILL_F, [hl]
@@ -297,6 +300,23 @@ DoPlayerMovement::
 	scf
 	ret
 
+.walk_or_run
+; Réaliste Crystal : B maintenu = course (vitesse et sprite de Crystal Legacy)
+	ld a, [wWalkingDirection]
+	cp STANDING
+	jr z, .ensurewalk
+	ldh a, [hJoypadDown]
+	and PAD_B
+	jr z, .ensurewalk
+	ld a, [wPlayerState]
+	cp PLAYER_RUN
+	call nz, .StartRunning
+	jr .fast
+
+.ensurewalk
+	ld a, [wPlayerState]
+	cp PLAYER_RUN
+	call z, .StartWalking
 .walk
 	ld a, STEP_WALK
 	call .DoStep
@@ -780,6 +800,19 @@ ENDM
 	ld a, PLAYER_NORMAL
 	ld [wPlayerState], a
 	call UpdatePlayerSprite ; UpdateSprites
+	pop bc
+	ret
+
+.StartRunning:
+	ld a, PLAYER_RUN
+	jr .SetRunState
+
+.StartWalking:
+	ld a, PLAYER_NORMAL
+.SetRunState:
+	ld [wPlayerState], a
+	push bc
+	farcall UpdatePlayerSprite
 	pop bc
 	ret
 

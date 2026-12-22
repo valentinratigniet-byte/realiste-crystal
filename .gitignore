@@ -37,3 +37,10 @@ gfx/pokemon/*/frames.asm
 *.sn*
 *.sa*
 *.sg1
+
+# Réaliste Crystal
+*.sav
+*.sgm
+*.ss[0-9]
+realiste/rgbds-*.tar.xz
+__pycache__/

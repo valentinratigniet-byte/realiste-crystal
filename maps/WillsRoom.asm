@@ -50,6 +50,10 @@ WillScript_Battle:
 	closetext
 	winlosstext WillScript_WillBeatenText, 0
 	loadtrainer WILL, WILL1
+	checkevent EVENT_REALISTE_BEAT_RED ; Réaliste : niveau 100 après Red
+	iffalse .RealisteE4First
+	loadtrainer WILL, WILL2
+.RealisteE4First:
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_BEAT_ELITE_4_WILL

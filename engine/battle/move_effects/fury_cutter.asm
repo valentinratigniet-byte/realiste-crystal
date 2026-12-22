@@ -12,12 +12,12 @@ BattleCommand_FuryCutter:
 
 	inc [hl]
 
-; Damage capped at 5 turns' worth (16x).
+; Réaliste Crystal : puissance 40 (récente), plafond 4x comme les jeux récents (40, 80, 160).
 	ld a, [hl]
 	ld b, a
-	cp 6
+	cp 4
 	jr c, .checkdouble
-	ld b, 5
+	ld b, 3
 
 .checkdouble
 	dec b

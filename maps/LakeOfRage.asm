@@ -84,7 +84,8 @@ RedGyarados:
 	pause 15
 	cry GYARADOS
 	closetext
-	loadwildmon GYARADOS, 30
+	loadwildmon GYARADOS, 40 ; Réaliste : 40 / 44 / 48 selon les badges (équipes A/B/C)
+	callasm RealisteBadgeLevel
 	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCESHINY
 	startbattle
 	ifequal LOSE, .NotBeaten

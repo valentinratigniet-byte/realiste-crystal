@@ -8,6 +8,25 @@ ViridianGym_MapScripts:
 	def_callbacks
 
 ViridianGymBlueScript:
+; Réaliste : revanche au niveau 100 après Red (EVENT_REALISTE_BEAT_RED), à volonté
+	checkevent EVENT_REALISTE_BEAT_RED
+	iffalse .RealisteNoRematch
+	faceplayer
+	opentext
+	writetext ViridianGymRealisteRematchText
+	yesorno
+	iffalse .RealisteRematchNo
+	closetext
+	winlosstext LeaderBlueWinText, 0
+	loadtrainer BLUE, BLUE2
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_REALISTE_REMATCH_BLUE
+	end
+.RealisteRematchNo:
+	closetext
+	end
+.RealisteNoRematch:
 	faceplayer
 	opentext
 	checkflag ENGINE_EARTHBADGE
@@ -183,3 +202,9 @@ ViridianGym_MapEvents:
 	def_object_events
 	object_event  5,  3, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ViridianGymBlueScript, EVENT_VIRIDIAN_GYM_BLUE
 	object_event  7, 13, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ViridianGymGuideScript, EVENT_VIRIDIAN_GYM_BLUE
+
+ViridianGymRealisteRematchText: ; Réaliste
+	text "You beat RED!"
+	line "Want a rematch, no"
+	cont "holds barred?"
+	done

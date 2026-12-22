@@ -1,0 +1,33 @@
+# Zone 3 : rival d'Écorcia -> Blanche (validée par Valentin le 21/12)
+RIVAL1 RIVAL1_2_TOTODILE | 21 GASTLY: Léchouille, Hypnose, Malédiction, Ténèbres | 22 GOLBAT: Morsure, Onde Folie, Vampirisme, Vive-Attaque | 22 MAGNEMITE: Éclair, Sonicboom, Cage-Éclair, Ultrason | 25 CROCONAW: Morsure, Pistolet à O, Pouv.Antique, Groz'Yeux
+RIVAL1 RIVAL1_2_CHIKORITA | 21 GASTLY: Léchouille, Hypnose, Malédiction, Ténèbres | 22 GOLBAT: Morsure, Onde Folie, Vampirisme, Vive-Attaque | 22 MAGNEMITE: Éclair, Sonicboom, Cage-Éclair, Ultrason | 25 BAYLEEF: Tranch'Herbe, Vampigraine, Poudre Toxik, Synthèse
+RIVAL1 RIVAL1_2_CYNDAQUIL | 21 GASTLY: Léchouille, Hypnose, Malédiction, Ténèbres | 22 GOLBAT: Morsure, Onde Folie, Vampirisme, Vive-Attaque | 22 MAGNEMITE: Éclair, Sonicboom, Cage-Éclair, Ultrason | 25 QUILAVA: Flammèche, Vive-Attaque, Brouillard, Groz'Yeux
+BUG_CATCHER WAYNE | 24 PARASECT: Para-Spore, Vampirisme, Poudre Toxik, Griffe | 24 LEDIAN: Poing Comète, Rafale Psy, Mur Lumière, Rune Protect | 25 BEEDRILL: Double-Dard, Furie, Puissance, Frénésie
+CAMPER TODD1 | 25 PSYDUCK: Choc Mental, Entrave, Laser Glace, Grincement | 25 POLIWHIRL: Hypnose, Pistolet à O, Torgnoles, Danse Pluie
+PICNICKER GINA1 | 24 SKIPLOOM: Vampigraine, Poudre Dodo, Synthèse, Charge | 24 SKIPLOOM: Para-Spore, Vampigraine, Protection, Charge | 26 IVYSAUR: Tranch'Herbe, Poudre Dodo, Vampigraine, Poudre Toxik
+YOUNGSTER SAMUEL | 24 RATICATE: Croc de Mort, Vive-Attaque, Roue de Feu, Morsure | 24 SANDSLASH: Tranche, Griffe Acier, Jet de Sable, Dard-Venin | 24 FEAROW: Furie, Vive-Attaque, Feinte, Groz'Yeux | 25 FEAROW: Furie, Poursuite, Triplattaque, Vive-Attaque
+YOUNGSTER IAN | 25 MANKEY: Poing-Karaté, Combo-Griffe, Riposte, Groz'Yeux | 25 DIGLETT: Ampleur, Jet de Sable, Feinte, Pouv.Antique
+POKEFANM BRANDON | 25 GRANBULL: Morsure, Charme, Grimace, Léchouille | 25 AZUMARILL: Roulade, Boul'Armure, Pistolet à O, Bulles d'O
+OFFICER KEITH | 26 GROWLITHE: Flammèche, Morsure, Bélier, Hurlement | 26 GROWLITHE: Flammèche, Morsure, Plaquage, Groz'Yeux
+SUPER_NERD ERIC | 25 GRIMER: Détritus, Entrave, Armure, Gaz Toxik | 25 GRIMER: Détritus, Lilliput, Regard Noir, Écras'Face | 25 KOFFING: Détritus, Brouillard, Destruction, Prlvt Destin
+SUPER_NERD TERU | 24 MAGNEMITE: Éclair, Sonicboom, Cage-Éclair, Ultrason | 24 MAGNEMITE: Éclair, Sonicboom, Cage-Éclair, Ultrason | 25 VOLTORB: Sonicboom, Grincement, Destruction, Charge | 25 MAGNEMITE: Éclair, Sonicboom, Cage-Éclair, Ultrason
+POKEMANIAC ISSAC | 25 RHYHORN: Écrasement, Koud'Korne, Furie, Mimi-Queue | 26 LICKITUNG: Écrasement, Ligotage, Ultrason, Boul'Armure
+POKEMANIAC DONALD | 25 SLOWPOKE: Choc Mental, Pistolet à O, Malédiction, Rune Protect | 25 SLOWPOKE: Choc Mental, Malédiction, Écrasement, Rugissement | 25 CUBONE: Osmerang, Coup d'Boule, Groz'Yeux, Puissance
+BIRD_KEEPER BRYAN | 25 PIDGEOTTO: Cyclone, Vive-Attaque, Tornade, Jet de Sable | 25 NOCTOWL: Hypnose, Picpic, Cru-Aile, Clairvoyance | 26 PIDGEOTTO: Tornade, Vive-Attaque, Feinte, Jet de Sable
+JUGGLER IRWIN1 | 24 VOLTORB: Sonicboom, Grincement, Destruction, Charge | 24 VOLTORB: Sonicboom, Grincement, Destruction, Charge | 24 VOLTORB: Sonicboom, Grincement, Destruction, Charge | 26 VOLTORB: Sonicboom, Grincement, Destruction, Charge
+CAMPER IVAN | 24 DIGLETT: Ampleur, Jet de Sable, Feinte, Griffe | 25 GOLBAT: Morsure, Onde Folie, Vampirisme, Grincement | 26 DUGTRIO: Triplattaque, Ampleur, Jet de Sable, Feinte
+CAMPER ELLIOT | 25 SANDSLASH: Tranche, Dard-Venin, Jet de Sable, Griffe Acier | 26 AZUMARILL: Roulade, Boul'Armure, Bulles d'O, Pistolet à O
+PICNICKER BROOKE | 25 FLAAFFY: Éclair, Cage-Éclair, Spore Coton, Bélier | 26 PIKACHU: Tonnerre, Vive-Attaque, Cage-Éclair, Reflet
+PICNICKER KIM | 25 PONYTA: Flammèche, Écrasement, Double Pied, Rugissement | 26 VULPIX: Flammèche, Onde Folie, Vive-Attaque, Hypnose
+BUG_CATCHER ARNIE1 | 25 ARIADOS: Ténèbres, Vampirisme, Constriction, Grimace | 26 VENONAT: Choc Mental, Poudre Toxik, Ultrason, Vampirisme
+FIREBREATHER WALT | 25 KOFFING: Purédpois, Brouillard, Destruction, Détritus | 26 MAGMAR: Poing de Feu, Purédpois, Brouillard, Coup-Croix
+OFFICER DIRK | 25 GROWLITHE: Flammèche, Morsure, Hurlement, Groz'Yeux | 25 GROWLITHE: Flammèche, Bélier, Morsure, Rune Protect
+SCHOOLBOY JACK1 | 25 GLOOM: Acide, Poudre Dodo, Vol-Vie, Para-Spore | 26 VOLTORB: Sonicboom, Grincement, Destruction, Charge
+POKEFANM WILLIAM | 25 PIKACHU: Tonnerre, Vive-Attaque, Cage-Éclair, Reflet | 26 RAICHU: Tonnerre, Vive-Attaque, Cage-Éclair, Souplesse
+POKEFANF BEVERLY1 | 25 GRANBULL: Morsure, Charme, Léchouille, Grimace | 26 GRANBULL: Morsure, Hurlement, Grimace, Léchouille
+LASS KRISE | 25 GLOOM: Acide, Poudre Dodo, Vol-Vie, Poudre Toxik | 26 CUBONE: Osmerang, Coup d'Boule, Groz'Yeux, Puissance
+LASS CARRIE | 25 GRANBULL: Morsure, Charme, Léchouille, Feinte | 26 GRANBULL: Morsure, Grimace, Hurlement, Léchouille
+LASS BRIDGET | 25 JIGGLYPUFF: Berceuse, Écras'Face, Roulade, Boul'Armure | 25 JIGGLYPUFF: Berceuse, Torgnoles, Entrave, Charme | 26 JIGGLYPUFF: Doux Baiser, Torgnoles, Roulade, Boul'Armure
+BEAUTY VICTORIA | 25 FURRET: Vive-Attaque, Boul'Armure, Tranche, Poursuite | 25 FURRET: Combo-Griffe, Vive-Attaque, Boul'Armure, Souplesse | 26 FURRET: Tranche, Vive-Attaque, Souplesse, Poursuite
+BEAUTY SAMANTHA | 25 MEOWTH: Morsure, Jackpot, Hypnose, Griffe | 26 MEOWTH: Morsure, Jackpot, Charme, Rugissement
+WHITNEY WHITNEY1 | 27 CLEFAIRY: Torgnoles, Encore, Lilliput, Doux Baiser | 27 JIGGLYPUFF: Berceuse, Roulade, Boul'Armure, Torgnoles | 27 GRANBULL: Morsure, Hurlement, Grimace, Léchouille | 27 TEDDIURSA: Combo-Griffe, Feinte, Griffe Acier, Léchouille | 27 FURRET: Combo-Griffe, Vive-Attaque, Souplesse, Boul'Armure | 29 MILTANK: Roulade, Écrasement, Lait à Boire, Boul'Armure

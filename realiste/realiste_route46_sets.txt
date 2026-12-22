@@ -1,0 +1,4 @@
+# Sets Route 46 (zone 3), générés par realiste_route46_sets.py
+CAMPER TED | 22 MANKEY: Poing-Karate, Combo-Griffe, Eboulement, Groz'Yeux | 22 MACHOP: Poing-Karate, Frappe Atlas, Puissance, Balayage | 22 SANDSLASH: Griffe Acier, Dard-Venin, Jet De Sable, Boul'Armure | 23 PHANPY: Plaquage, Pouv.Antique, Boul'Armure, Rugissement
+PICNICKER ERIN1 | 22 PONYTA: Ecrasement, Flammeche, Double Pied, Mimi-Queue | 22 VULPIX: Flammeche, Onde Folie, Vive-Attaque, Feinte | 22 GROWLITHE: Morsure, Flammeche, Plaquage, Groz'Yeux | 23 PONYTA: Ecrasement, Roue De Feu, Vive-Attaque, Flammeche
+HIKER BAILEY | 22 GEODUDE: Jet-Pierres, Ampleur, Boul'Armure, Destruction | 22 ONIX: Etreinte, Jet-Pierres, Grincement, Coud'Boue | 22 PHANPY: Pouv.Antique, Fleau, Boul'Armure, Coud'Boue | 23 GEODUDE: Jet-Pierres, Ampleur, Ultimapoing, Boul'Armure

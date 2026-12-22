@@ -95,7 +95,7 @@ ItemEffects:
 	dw StatusHealingEffect ; BURNT_BERRY
 	dw StatusHealingEffect ; ICE_BERRY
 	dw NoEffect            ; POISON_BARB
-	dw NoEffect            ; KINGS_ROCK
+	dw EvoStoneEffect            ; KINGS_ROCK
 	dw BitterBerryEffect   ; BITTER_BERRY
 	dw StatusHealingEffect ; MINT_BERRY
 	dw NoEffect            ; RED_APRICORN
@@ -156,7 +156,7 @@ ItemEffects:
 	dw NoEffect            ; SCOPE_LENS
 	dw NoEffect            ; ITEM_8D
 	dw NoEffect            ; ITEM_8E
-	dw NoEffect            ; METAL_COAT
+	dw EvoStoneEffect            ; METAL_COAT
 	dw NoEffect            ; DRAGON_FANG
 	dw NoEffect            ; ITEM_91
 	dw NoEffect            ; LEFTOVERS
@@ -164,7 +164,7 @@ ItemEffects:
 	dw NoEffect            ; ITEM_94
 	dw NoEffect            ; ITEM_95
 	dw RestorePPEffect     ; MYSTERYBERRY
-	dw NoEffect            ; DRAGON_SCALE
+	dw EvoStoneEffect            ; DRAGON_SCALE
 	dw NoEffect            ; BERSERK_GENE
 	dw NoEffect            ; ITEM_99
 	dw NoEffect            ; ITEM_9A
@@ -185,7 +185,7 @@ ItemEffects:
 	dw EvoStoneEffect      ; SUN_STONE
 	dw NoEffect            ; POLKADOT_BOW
 	dw NoEffect            ; ITEM_AB
-	dw NoEffect            ; UP_GRADE
+	dw EvoStoneEffect            ; UP_GRADE
 	dw RestoreHPEffect     ; BERRY
 	dw RestoreHPEffect     ; GOLD_BERRY
 	dw SquirtbottleEffect  ; SQUIRTBOTTLE
@@ -215,6 +215,16 @@ PokeBallEffect:
 	dec a
 	jp nz, UseBallInTrainerBattle
 
+	ld a, [wRealisteCatchAllowed] ; Réaliste Crystal (Nuzlocke) : une capture par zone
+	and a
+	jr nz, .zone_ok
+	ld hl, RealisteOneCatchText
+	call PrintText
+	ld a, $2 ; Ball non utilisée
+	ld [wItemEffectSucceeded], a
+	ret
+
+.zone_ok
 	ld a, [wPartyCount]
 	cp PARTY_LENGTH
 	jr nz, .room_in_party
@@ -1286,7 +1296,12 @@ RareCandyEffect:
 	call GetPartyParamLocation
 
 	ld a, [hl]
-	cp MAX_LEVEL
+	push hl ; Réaliste Crystal : Super Bonbon bloqué à la limite de niveau
+	push af
+	farcall RealisteLevelCap ; limite dans b
+	pop af
+	pop hl
+	cp b
 	jp nc, NoEffectMessage
 
 	inc a
@@ -1526,6 +1541,9 @@ ReviveEffect:
 	jp StatusHealer_Jumptable
 
 RevivePokemon:
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	ld a, TRUE ; Réaliste Crystal (Nuzlocke) : aucun rappel possible
+	ret z
 	call IsMonFainted
 	ld a, TRUE
 	ret nz
@@ -2546,6 +2564,8 @@ BasementKeyEffect:
 	ret
 
 SacredAshEffect:
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	jp z, NoEffectMessage ; Réaliste Crystal (Nuzlocke) : aucun rappel possible
 	farcall _SacredAsh
 	ld a, [wItemEffectSucceeded]
 	cp $1
@@ -2697,6 +2717,11 @@ NoCyclingText:
 ItemCantGetOnText:
 	text_far _ItemCantGetOnText
 	text_end
+
+RealisteOneCatchText:
+	text "Only one catch"
+	line "per area!"
+	prompt
 
 BallBoxFullText:
 	text_far _BallBoxFullText

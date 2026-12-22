@@ -402,3 +402,11 @@ s7_a001:: db
 sMobileAdapterStatus2:: db
 
 ENDSECTION
+
+
+SECTION "Realiste Party Buffer", SRAM
+
+; Réaliste Crystal : équipe B ou C copiée depuis RealisteParties (type, 6 Pokémon avec attaques, fin),
+; lue comme l'équipe Mystery Gift de .cal2 (hors des données de sauvegarde)
+sRealisteParty:: ds 1 + PARTY_LENGTH * (2 + NUM_MOVES) + 1
+sRealistePartyEnd::

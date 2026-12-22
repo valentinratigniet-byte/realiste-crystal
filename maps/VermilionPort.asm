@@ -33,6 +33,34 @@ VermilionPortLeaveShipScript:
 	setevent EVENT_FAST_SHIP_FIRST_TIME
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_1
 	blackoutmod VERMILION_CITY
+; Réaliste : à la 1re arrivée, le PROF. CHEN offre un starter de Kanto (forme de base, niveau 58)
+	checkevent EVENT_REALISTE_KANTO_STARTER
+	iftrue .RealisteNoStarter
+	opentext
+	writetext RealisteKantoStarterIntroText
+.RealisteAsk:
+	writetext RealisteKantoBulbasaurText
+	yesorno
+	iftrue .RealisteBulbasaur
+	writetext RealisteKantoCharmanderText
+	yesorno
+	iftrue .RealisteCharmander
+	writetext RealisteKantoSquirtleText
+	yesorno
+	iftrue .RealisteSquirtle
+	sjump .RealisteAsk
+.RealisteBulbasaur:
+	givepoke BULBASAUR, 58
+	sjump .RealisteGot
+.RealisteCharmander:
+	givepoke CHARMANDER, 58
+	sjump .RealisteGot
+.RealisteSquirtle:
+	givepoke SQUIRTLE, 58
+.RealisteGot:
+	setevent EVENT_REALISTE_KANTO_STARTER
+	closetext
+.RealisteNoStarter:
 	end
 
 VermilionPortSailorAtGangwayScript:
@@ -313,3 +341,21 @@ VermilionPort_MapEvents:
 	object_event  7, 17, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionPortSailorAtGangwayScript, EVENT_VERMILION_PORT_SAILOR_AT_GANGWAY
 	object_event  6, 11, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionPortSailorScript, -1
 	object_event 11, 11, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 2, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionPortSuperNerdScript, -1
+
+RealisteKantoStarterIntroText: ; Réaliste
+	text "PROF.OAK has"
+	line "sent you a #MON"
+	cont "from KANTO!"
+	done
+
+RealisteKantoBulbasaurText:
+	text "Take BULBASAUR?"
+	done
+
+RealisteKantoCharmanderText:
+	text "Take CHARMANDER?"
+	done
+
+RealisteKantoSquirtleText:
+	text "Take SQUIRTLE?"
+	done

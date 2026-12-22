@@ -250,7 +250,9 @@ Options_BattleStyle:
 	bit BATTLE_SHIFT, [hl]
 	jr nz, .ToggleSet
 
-.ToggleShift:
+.ToggleShift: ; Réaliste : le style de combat reste sur DEFINI, sauf si le choix du début l'autorise
+	realiste_rule_off EVENT_REALISTE_SHIFT_MODE
+	jr z, .ToggleSet
 	res BATTLE_SHIFT, [hl]
 	ld de, .Shift
 	jr .Display

@@ -1,0 +1,61 @@
+# Sets zone 5-7 partie 2 (générés par realiste_zone5b_sets.py)
+SWIMMERF ELAINE | 38 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie
+SWIMMERF ELAINE/B | 42 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie
+SWIMMERF ELAINE/C | 46 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie
+SWIMMERF PAULA | 37 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie | 37 CLOYSTER: Picots, Onde Boreale, Abri, Surf
+SWIMMERF PAULA/B | 41 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie | 41 CLOYSTER: Picots, Picanon, Abri, Surf
+SWIMMERF PAULA/C | 45 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie | 45 CLOYSTER: Picots, Picanon, Abri, Surf
+SWIMMERM SIMON | 37 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage | 37 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason
+SWIMMERM SIMON/B | 41 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage | 41 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason
+SWIMMERM SIMON/C | 45 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage | 45 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason
+SWIMMERM RANDALL | 37 CLOYSTER: Picots, Onde Boreale, Abri, Surf | 38 BLASTOISE: Danse Pluie, Surf, Morsure, Poinglace
+SWIMMERM RANDALL/B | 41 CLOYSTER: Picots, Picanon, Abri, Surf | 42 BLASTOISE: Danse Pluie, Surf, Morsure, Poinglace
+SWIMMERM RANDALL/C | 45 CLOYSTER: Picots, Picanon, Abri, Surf | 46 BLASTOISE: Danse Pluie, Surf, Morsure, Poinglace
+SWIMMERF KAYLEE | 37 SEAKING: Surf, Koud'Korne, Ultrason, Fleau | 37 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair | 37 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace
+SWIMMERF KAYLEE/B | 41 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau | 41 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair | 41 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace
+SWIMMERF KAYLEE/C | 45 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau | 45 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair | 45 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace
+SWIMMERF SUSIE | 37 GOLDUCK: Surf, Psyko, Laser Glace, Entrave | 37 SEAKING: Surf, Koud'Korne, Ultrason, Fleau
+SWIMMERF SUSIE/B | 41 GOLDUCK: Surf, Psyko, Laser Glace, Entrave | 41 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau
+SWIMMERF SUSIE/C | 45 GOLDUCK: Surf, Psyko, Laser Glace, Entrave | 45 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau
+SWIMMERF DENISE | 38 DEWGONG: Laser Glace, Surf, Repos, Ronflement
+SWIMMERF DENISE/B | 42 DEWGONG: Laser Glace, Surf, Repos, Ronflement
+SWIMMERF DENISE/C | 46 DEWGONG: Laser Glace, Surf, Repos, Ronflement
+SWIMMERF KARA | 37 SEADRA: Surf, Octazooka, Ouragan, Brouillard | 37 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie
+SWIMMERF KARA/B | 41 KINGDRA: Surf, Octazooka, Ouragan, Hate | 41 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie
+SWIMMERF KARA/C | 45 KINGDRA: Surf, Octazooka, Ouragan, Hate | 45 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie
+SWIMMERF WENDY | 37 SEADRA: Surf, Octazooka, Ouragan, Brouillard | 37 SEADRA: Surf, Blizzard, Ouragan, Brouillard
+SWIMMERF WENDY/B | 41 KINGDRA: Surf, Octazooka, Ouragan, Hate | 41 KINGDRA: Surf, Blizzard, Ouragan, Hate
+SWIMMERF WENDY/C | 45 KINGDRA: Surf, Octazooka, Ouragan, Hate | 45 KINGDRA: Surf, Blizzard, Ouragan, Hate
+SWIMMERM CHARLIE | 37 CLOYSTER: Picots, Onde Boreale, Abri, Surf | 37 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage
+SWIMMERM CHARLIE/B | 41 CLOYSTER: Picots, Picanon, Abri, Surf | 41 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage
+SWIMMERM CHARLIE/C | 45 CLOYSTER: Picots, Picanon, Abri, Surf | 45 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage
+SWIMMERM GEORGE | 36 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage | 36 TENTACRUEL: Surf, Bomb-Beurk, Blizzard, Ultrason | 37 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie | 37 OCTILLERY: Verrouillage, Octazooka, Rafale Psy, Onde Boreale
+SWIMMERM GEORGE/B | 40 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage | 40 TENTACRUEL: Surf, Bomb-Beurk, Blizzard, Ultrason | 41 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie | 41 OCTILLERY: Verrouillage, Octazooka, Rafale Psy, Onde Boreale
+SWIMMERM GEORGE/C | 44 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage | 44 TENTACRUEL: Surf, Bomb-Beurk, Blizzard, Ultrason | 45 STARMIE: Surf, Fatal-Foudre, Soin, Onde Folie | 45 OCTILLERY: Verrouillage, Octazooka, Laser Glace, Onde Boreale
+SWIMMERM BERKE | 37 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair | 38 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason
+SWIMMERM BERKE/B | 41 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair | 42 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason
+SWIMMERM BERKE/C | 45 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair | 46 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason
+SWIMMERM KIRK | 37 GYARADOS: Mania, Surf, Ouragan, Groz'Yeux | 37 GYARADOS: Morsure, Surf, Fatal-Foudre, Mania
+SWIMMERM KIRK/B | 41 GYARADOS: Mania, Surf, Ouragan, Groz'Yeux | 41 GYARADOS: Morsure, Surf, Fatal-Foudre, Mania
+SWIMMERM KIRK/C | 45 GYARADOS: Mania, Surf, Ouragan, Danse Pluie | 45 GYARADOS: Morsure, Surf, Fatal-Foudre, Hydrocanon
+SWIMMERM MATHEW | 37 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 37 KINGLER: Ecrasement, Guillotine, Abri, Surf
+SWIMMERM MATHEW/B | 41 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 41 KINGLER: Pince-Masse, Guillotine, Abri, Surf
+SWIMMERM MATHEW/C | 45 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 45 KINGLER: Pince-Masse, Guillotine, Abri, Surf
+MYSTICALMAN EUSINE | 38 HYPNO: Hypnose, Cauchemar, Choc Mental, Poing-Eclair | 38 GENGAR: Hypnose, Devoreve, Ball'Ombre, Prlvt Destin | 39 ELECTRODE: Fatal-Foudre, Meteores, Mur Lumiere, Destruction
+MYSTICALMAN EUSINE/B | 42 HYPNO: Hypnose, Cauchemar, Psyko, Poing-Eclair | 42 GENGAR: Hypnose, Devoreve, Ball'Ombre, Prlvt Destin | 43 ELECTRODE: Fatal-Foudre, Meteores, Mur Lumiere, Explosion
+MYSTICALMAN EUSINE/C | 46 HYPNO: Hypnose, Cauchemar, Psyko, Poing-Eclair | 46 GENGAR: Hypnose, Devoreve, Ball'Ombre, Prlvt Destin | 47 ELECTRODE: Fatal-Foudre, Meteores, Mur Lumiere, Explosion
+BLACKBELT_T YOSHI | 37 HITMONTOP: Mawashi Geri, Tour Rapide, Riposte, Hate | 38 HITMONLEE: Lire-Esprit, Pied Voltige, Mawashi Geri, Coud'Boue
+BLACKBELT_T YOSHI/B | 41 HITMONTOP: Mawashi Geri, Tour Rapide, Riposte, Detection | 42 HITMONLEE: Lire-Esprit, Pied Voltige, Mawashi Geri, Coud'Boue
+BLACKBELT_T YOSHI/C | 45 HITMONTOP: Mawashi Geri, Tour Rapide, Riposte, Detection | 46 HITMONLEE: Lire-Esprit, Pied Voltige, Ultimawashi, Coud'Boue
+BLACKBELT_T LAO | 37 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Puissance | 38 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Poing-Eclair
+BLACKBELT_T LAO/B | 41 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Dynamopoing | 42 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Dynamopoing
+BLACKBELT_T LAO/C | 45 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Dynamopoing | 46 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Dynamopoing
+BLACKBELT_T NOB | 37 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Puissance | 38 MACHAMP: Coup-Croix, Tunnel, Poing De Feu, Puissance
+BLACKBELT_T NOB/B | 41 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Dynamopoing | 42 MACHAMP: Coup-Croix, Tunnel, Poing De Feu, Dynamopoing
+BLACKBELT_T NOB/C | 45 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Dynamopoing | 46 MACHAMP: Coup-Croix, Tunnel, Poing De Feu, Dynamopoing
+BLACKBELT_T LUNG | 37 POLIWRATH: Hypnose, Sacrifice, Surf, Cognobidon | 38 PRIMEAPE: Poing-Karate, Frappe Atlas, Tunnel, Poing-Eclair
+BLACKBELT_T LUNG/B | 41 POLIWRATH: Hypnose, Lire-Esprit, Dynamopoing, Surf | 42 PRIMEAPE: Poing-Karate, Frappe Atlas, Tunnel, Poing-Eclair
+BLACKBELT_T LUNG/C | 45 POLIWRATH: Hypnose, Lire-Esprit, Dynamopoing, Surf | 46 PRIMEAPE: Coup-Croix, Frappe Atlas, Tunnel, Poing-Eclair
+CHUCK CHUCK1 | 41 PRIMEAPE: Coup-Croix, Frappe Atlas, Tunnel, Poing-Eclair | 41 HITMONLEE: Lire-Esprit, Pied Voltige, Mawashi Geri, Coud'Boue | 41 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Poing-Eclair | 41 HITMONTOP: Hate, Riposte, Tour Rapide, Mawashi Geri | 42 HERACROSS: Tenacite, Belier, Furie, Eclate-Roc | 43 POLIWRATH: Hypnose, Lire-Esprit, Sacrifice, Surf
+CHUCK CHUCK1/B | 45 PRIMEAPE: Coup-Croix, Frappe Atlas, Tunnel, Poing-Eclair | 45 HITMONLEE: Lire-Esprit, Pied Voltige, Tenacite, Mawashi Geri | 45 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Dynamopoing | 45 HITMONTOP: Hate, Riposte, Tour Rapide, Detection | 46 HERACROSS: Tenacite, Contre, Belier, Eclate-Roc | 47 POLIWRATH: Hypnose, Lire-Esprit, Dynamopoing, Surf
+CHUCK CHUCK1/C | 49 PRIMEAPE: Coup-Croix, Frappe Atlas, Tunnel, Poing-Eclair | 49 HITMONLEE: Lire-Esprit, Pied Voltige, Ultimawashi, Tenacite | 49 HITMONCHAN: Mach Punch, Poing De Feu, Poinglace, Dynamopoing | 49 HITMONTOP: Triple Pied, Riposte, Tour Rapide, Detection | 50 HERACROSS: Tenacite, Contre, Belier, Eclate-Roc | 51 POLIWRATH: Hypnose, Lire-Esprit, Dynamopoing, Surf

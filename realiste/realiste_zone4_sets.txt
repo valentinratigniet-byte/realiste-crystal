@@ -1,0 +1,19 @@
+# Zone 4 : Route 36 -> Mortimer (validée par Valentin le 21/12 ; CT seulement si obtenables avant Mortimer)
+SCHOOLBOY ALAN1 | 30 TANGELA: Poudre Dodo, Mega-Sangsue, Etreinte, Amnesie | 29 GLOOM: Tranch'Herbe, Acide, Para-Spore, Synthese | 29 JUMPLUFF: Vampigraine, Para-Spore, Encore, Protection
+PSYCHIC_T MARK | 29 KADABRA: Poing De Feu, Poinglace, Poing-Eclair, Mur Lumiere | 29 XATU: Tenebres, Bec Vrille, Vive-Attaque, Feinte | 30 HYPNO: Hypnose, Cauchemar, Choc Mental, Coup D'Boule | 30 KADABRA: Rafale Psy, Soin, Mur Lumiere, Poing De Feu
+TWINS ANNANDANNE1 | 30 CLEFABLE: Doux Baiser, Lilliput, Encore, Poing De Feu | 30 WIGGLYTUFF: Berceuse, Roulade, Boul'Armure, Repos | 30 TOGETIC: Doux Baiser, Encore, Meteores, Metronome
+TWINS ANNANDANNE2 | 30 WIGGLYTUFF: Berceuse, Roulade, Boul'Armure, Repos | 30 CLEFABLE: Doux Baiser, Lilliput, Encore, Poing De Feu | 30 TOGETIC: Doux Baiser, Encore, Meteores, Metronome
+PSYCHIC_T GREG | 31 HYPNO: Hypnose, Cauchemar, Choc Mental, Mur Lumiere | 31 GIRAFARIG: Choc Mental, Ecrasement, Hate, Relais | 32 HYPNO: Hypnose, Cauchemar, Choc Mental, Poinglace
+RIVAL1 RIVAL1_3_TOTODILE | 31 HAUNTER: Hypnose, Cauchemar, Tenebres, Onde Folie | 30 MAGNETON: Eclair, Cage-Eclair, Sonicboom, Ultrason | 31 GOLBAT: Cru-Aile, Vampirisme, Onde Folie, Morsure | 31 SNEASEL: Feinte, Vive-Attaque, Poinglace, Grincement | 33 FERALIGATR: Surf, Machouille, Poinglace, Grimace
+RIVAL1 RIVAL1_3_CHIKORITA | 31 HAUNTER: Hypnose, Cauchemar, Tenebres, Onde Folie | 30 MAGNETON: Eclair, Cage-Eclair, Sonicboom, Ultrason | 31 GOLBAT: Cru-Aile, Vampirisme, Onde Folie, Morsure | 31 SNEASEL: Feinte, Vive-Attaque, Poinglace, Grincement | 33 MEGANIUM: Tranch'Herbe, Plaquage, Synthese, Vampigraine
+RIVAL1 RIVAL1_3_CYNDAQUIL | 31 HAUNTER: Hypnose, Cauchemar, Tenebres, Onde Folie | 30 MAGNETON: Eclair, Cage-Eclair, Sonicboom, Ultrason | 31 GOLBAT: Cru-Aile, Vampirisme, Onde Folie, Morsure | 31 SNEASEL: Feinte, Vive-Attaque, Poinglace, Grincement | 33 QUILAVA: Roue De Feu, Vive-Attaque, Brouillard, Contre
+KIMONO_GIRL NAOKO | 32 FLAREON: Flammeche, Morsure, Vive-Attaque, Charme
+KIMONO_GIRL SAYO | 32 ESPEON: Choc Mental, Meteores, Vive-Attaque, Morsure
+KIMONO_GIRL ZUKI | 32 UMBREON: Poursuite, Onde Folie, Morsure, Charme
+KIMONO_GIRL KUNI | 32 VAPOREON: Surf, Morsure, Vive-Attaque, Jet De Sable
+KIMONO_GIRL MIKI | 32 JOLTEON: Eclair, Double Pied, Vive-Attaque, Morsure
+SAGE PING | 29 HAUNTER: Hypnose, Lechouille, Tenebres, Depit | 29 HAUNTER: Onde Folie, Lechouille, Malediction, Tenebres | 29 HAUNTER: Regard Noir, Requiem, Malediction, Tenebres | 30 HAUNTER: Hypnose, Tenebres, Lechouille, Onde Folie
+SAGE JEFFREY | 31 HAUNTER: Hypnose, Cauchemar, Tenebres, Malediction | 31 MISDREAVUS: Rafale Psy, Onde Folie, Depit, Vague Psy
+MEDIUM MARTHA | 30 HAUNTER: Hypnose, Tenebres, Lechouille, Onde Folie | 31 HAUNTER: Regard Noir, Requiem, Tenacite, Hypnose | 31 MISDREAVUS: Rafale Psy, Onde Folie, Vague Psy, Grincement
+MEDIUM GRACE | 31 HAUNTER: Hypnose, Tenebres, Lechouille, Onde Folie | 32 HAUNTER: Malediction, Tenebres, Hypnose, Depit
+MORTY MORTY1 | 34 MISDREAVUS: Rafale Psy, Onde Folie, Ball'Ombre, Prlvt Destin | 34 HAUNTER: Hypnose, Cauchemar, Tenebres, Onde Folie | 34 STANTLER: Ecrasement, Hypnose, Morsure, Mur Lumiere | 34 NOCTOWL: Hypnose, Choc Mental, Cru-Aile, Protection | 35 HAUNTER: Regard Noir, Requiem, Tenacite, Ball'Ombre | 37 GENGAR: Hypnose, Devoreve, Poing-Eclair, Prlvt Destin

@@ -10,7 +10,16 @@ HealParty:
 	jr z, .next
 
 	push hl
+	ld a, MON_HP ; Réaliste Crystal (Nuzlocke) : un Pokémon K.O. n'est plus soigné
+	call GetPartyParamLocation
+	ld a, [hli]
+	or [hl]
+	jr nz, .heal
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	jr z, .no_heal
+.heal
 	call HealPartyMon
+.no_heal
 	pop hl
 
 .next
@@ -20,7 +29,24 @@ HealParty:
 	jr .loop
 
 .done
-	ret
+; Réaliste Crystal : si toute l'équipe est K.O. (défaite), le premier Pokémon revient, sinon le jeu bloque.
+	ld a, [wPartyCount]
+	and a
+	ret z
+	ld b, a
+	ld hl, wPartyMon1HP
+	ld de, PARTYMON_STRUCT_LENGTH
+.check_alive
+	ld a, [hli]
+	or [hl]
+	dec hl
+	ret nz
+	add hl, de
+	dec b
+	jr nz, .check_alive
+	xor a
+	ld [wCurPartyMon], a
+	jp HealPartyMon
 
 HealPartyMon:
 	ld a, MON_SPECIES

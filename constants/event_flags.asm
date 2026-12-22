@@ -1459,7 +1459,35 @@
 	const EVENT_RADIO_TOWER_5F_ULTRA_BALL
 	const EVENT_DARK_CAVE_VIOLET_ENTRANCE_DIRE_HIT
 	const EVENT_BATTLE_TOWER_OPEN_CIVILIANS
-; Unused: next 48 events
+	const EVENT_REALISTE_BEAT_RIVAL1 ; Réaliste Crystal : rival de Ville Griotte affronté
+	const EVENT_REALISTE_BEAT_RIVAL2 ; Réaliste Crystal : rival d'Écorcia affronté
+	const EVENT_REALISTE_BEAT_RIVAL3 ; Réaliste Crystal : rival de la Tour Cendrée affronté
+	const EVENT_REALISTE_BEAT_RIVAL5 ; Réaliste Crystal : rival de la Route Victoire affronté
+	const EVENT_REALISTE_BEAT_RED ; Réaliste : Red battu (revanches des champions, limite 100)
+	const EVENT_REALISTE_REMATCH_FALKNER ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_BUGSY ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_WHITNEY ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_MORTY ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_CHUCK ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_JASMINE ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_PRYCE ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_CLAIR ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_BROCK ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_MISTY ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_LT_SURGE ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_ERIKA ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_JANINE ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_SABRINA ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_BLAINE ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_REMATCH_BLUE ; Réaliste : revanche niveau 100 gagnée
+	const EVENT_REALISTE_BEAT_LEAGUE100 ; Réaliste : Ligue niveau 100 gagnée après Red
+	const EVENT_REALISTE_BEAT_RED_FINAL ; Réaliste : Red (Mewtwo, niveau 100) battu : fin du jeu
+	const EVENT_REALISTE_KANTO_STARTER ; Réaliste : starter de Kanto reçu au Port de Carmin
+	const EVENT_REALISTE_NO_NUZLOCKE ; Réaliste : règle Nuzlocke désactivée (choix du début)
+	const EVENT_REALISTE_NO_LEVEL_CAP ; Réaliste : limite de niveau désactivée
+	const EVENT_REALISTE_BATTLE_ITEMS ; Réaliste : objets autorisés en combat
+	const EVENT_REALISTE_SHIFT_MODE ; Réaliste : style de combat CHOIX autorisé
+; Unused: next 20 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

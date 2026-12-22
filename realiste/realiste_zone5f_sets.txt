@@ -1,0 +1,37 @@
+# Sets zone 5-7 partie 6 (générés par realiste_zone5f_sets.py)
+SKIER ROXANNE | 39 JYNX: Grobisou, Psyko, Poinglace, Cauchemar | 40 SNEASEL: Feinte, Poinglace, Vive-Attaque, Ball'Ombre
+SKIER ROXANNE/B | 43 JYNX: Grobisou, Psyko, Poinglace, Cauchemar | 44 SNEASEL: Feinte, Poinglace, Hate, Ball'Ombre
+SKIER ROXANNE/C | 47 JYNX: Grobisou, Psyko, Poinglace, Cauchemar | 48 SNEASEL: Feinte, Poinglace, Hate, Ball'Ombre
+SKIER CLARISSA | 39 DEWGONG: Laser Glace, Surf, Repos, Ronflement | 40 DELIBIRD: Cadeau, Blizzard, Vive-Attaque, Meteores
+SKIER CLARISSA/B | 43 DEWGONG: Laser Glace, Surf, Repos, Ronflement | 44 DELIBIRD: Cadeau, Blizzard, Vive-Attaque, Vol
+SKIER CLARISSA/C | 47 DEWGONG: Laser Glace, Surf, Repos, Ronflement | 48 DELIBIRD: Cadeau, Blizzard, Vive-Attaque, Vol
+BOARDER RONALD | 39 DEWGONG: Laser Glace, Surf, Belier, Requiem | 40 PILOSWINE: Poudreuse, Belier, Coud'Boue, Eboulement
+BOARDER RONALD/B | 43 DEWGONG: Laser Glace, Surf, Belier, Requiem | 44 PILOSWINE: Poudreuse, Belier, Coud'Boue, Eboulement
+BOARDER RONALD/C | 47 DEWGONG: Laser Glace, Surf, Belier, Requiem | 48 PILOSWINE: Poudreuse, Belier, Coud'Boue, Eboulement
+BOARDER BRAD | 39 PILOSWINE: Poudreuse, Coud'Boue, Eboulement, Plaquage | 40 SNEASEL: Feinte, Poinglace, Vive-Attaque, Tunnel
+BOARDER BRAD/B | 43 PILOSWINE: Poudreuse, Coud'Boue, Eboulement, Plaquage | 44 SNEASEL: Feinte, Poinglace, Vive-Attaque, Tunnel
+BOARDER BRAD/C | 47 PILOSWINE: Poudreuse, Coud'Boue, Eboulement, Plaquage | 48 SNEASEL: Feinte, Poinglace, Vive-Attaque, Tunnel
+BOARDER DOUGLAS | 39 CLOYSTER: Picots, Onde Boreale, Abri, Surf | 40 LAPRAS: Laser Glace, Surf, Plaquage, Onde Folie
+BOARDER DOUGLAS/B | 43 CLOYSTER: Picots, Picanon, Abri, Surf | 44 LAPRAS: Laser Glace, Surf, Plaquage, Onde Folie
+BOARDER DOUGLAS/C | 47 CLOYSTER: Picots, Picanon, Abri, Surf | 48 LAPRAS: Laser Glace, Surf, Plaquage, Onde Folie
+BIRD_KEEPER VANCE1 | 39 PIDGEOT: Cru-Aile, Vive-Attaque, Jet De Sable, Retour | 39 MURKROW: Bec Vrille, Tenebres, Feinte, Poursuite | 40 XATU: Prescience, Onde Folie, Tenebres, Bec Vrille
+BIRD_KEEPER VANCE1/B | 43 PIDGEOT: Vol, Vive-Attaque, Jet De Sable, Retour | 43 MURKROW: Bec Vrille, Tenebres, Feinte, Vol | 44 XATU: Prescience, Onde Folie, Tenebres, Bec Vrille
+BIRD_KEEPER VANCE1/C | 47 PIDGEOT: Vol, Vive-Attaque, Jet De Sable, Retour | 47 MURKROW: Bec Vrille, Tenebres, Feinte, Vol | 48 XATU: Prescience, Onde Folie, Tenebres, Bec Vrille
+PSYCHIC_T PHIL | 39 XATU: Prescience, Cauchemar, Tenebres, Bec Vrille | 39 ALAKAZAM: Psyko, Soin, Mur Lumiere, Poing De Feu | 40 GIRAFARIG: Ecrasement, Choc Mental, Ball'Ombre, Hate
+PSYCHIC_T PHIL/B | 43 XATU: Prescience, Onde Folie, Tenebres, Bec Vrille | 43 ALAKAZAM: Psyko, Soin, Mur Lumiere, Poing De Feu | 44 GIRAFARIG: Ecrasement, Rafale Psy, Ball'Ombre, Hate
+PSYCHIC_T PHIL/C | 47 XATU: Prescience, Onde Folie, Tenebres, Bec Vrille | 47 ALAKAZAM: Psyko, Soin, Mur Lumiere, Poing De Feu | 48 GIRAFARIG: Ecrasement, Rafale Psy, Ball'Ombre, Hate
+FISHER WILTON1 | 39 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 39 OCTILLERY: Verrouillage, Octazooka, Rafale Psy, Onde Boreale | 40 SEAKING: Surf, Koud'Korne, Ultrason, Fleau
+FISHER WILTON1/B | 43 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 43 OCTILLERY: Verrouillage, Octazooka, Rafale Psy, Onde Boreale | 44 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau
+FISHER WILTON1/C | 47 QWILFISH: Picots, Bomb-Beurk, Surf, Ultrason | 47 OCTILLERY: Verrouillage, Octazooka, Laser Glace, Onde Boreale | 48 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau
+FISHER EDGAR | 39 OCTILLERY: Verrouillage, Octazooka, Rafale Psy, Onde Boreale | 40 GYARADOS: Mania, Surf, Ouragan, Groz'Yeux
+FISHER EDGAR/B | 43 OCTILLERY: Verrouillage, Octazooka, Rafale Psy, Onde Boreale | 44 GYARADOS: Mania, Hydrocanon, Ouragan, Groz'Yeux
+FISHER EDGAR/C | 47 OCTILLERY: Verrouillage, Octazooka, Laser Glace, Onde Boreale | 48 GYARADOS: Mania, Hydrocanon, Ouragan, Groz'Yeux
+COOLTRAINERF CYBIL | 40 BUTTERFREE: Poudre Dodo, Rafale Psy, Tornade, Poudre Toxik | 40 BELLOSSOM: Danse-Fleur, Poudre Dodo, Rayon Lune, Acide | 40 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace
+COOLTRAINERF CYBIL/B | 44 BUTTERFREE: Poudre Dodo, Rafale Psy, Tornade, Poudre Toxik | 44 BELLOSSOM: Danse-Fleur, Poudre Dodo, Rayon Lune, Acide | 44 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace
+COOLTRAINERF CYBIL/C | 48 BUTTERFREE: Poudre Dodo, Rafale Psy, Tornade, Poudre Toxik | 48 BELLOSSOM: Danse-Fleur, Poudre Dodo, Rayon Lune, Acide | 48 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace
+POKEMANIAC ZACH | 39 RHYDON: Empal'Korne, Eboulement, Tunnel, Poing De Feu | 40 HERACROSS: Tenacite, Belier, Furie, Eclate-Roc
+POKEMANIAC ZACH/B | 43 RHYDON: Empal'Korne, Eboulement, Tunnel, Poing De Feu | 44 HERACROSS: Tenacite, Belier, Contre, Eclate-Roc
+POKEMANIAC ZACH/C | 47 RHYDON: Empal'Korne, Eboulement, Tunnel, Poing De Feu | 48 HERACROSS: Tenacite, Belier, Contre, Eclate-Roc
+COOLTRAINERM ALLEN | 40 CHARIZARD: Lance-Flamme, Cru-Aile, Tranche, Eboulement | 40 ELECTABUZZ: Poing-Eclair, Coup-Croix, Poing De Feu, Poinglace
+COOLTRAINERM ALLEN/B | 44 CHARIZARD: Lance-Flamme, Vol, Tranche, Eboulement | 44 ELECTABUZZ: Tonnerre, Coup-Croix, Poing De Feu, Poinglace
+COOLTRAINERM ALLEN/C | 48 CHARIZARD: Lance-Flamme, Vol, Tranche, Eboulement | 48 ELECTABUZZ: Tonnerre, Coup-Croix, Poing De Feu, Poinglace

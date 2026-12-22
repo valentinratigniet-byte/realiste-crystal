@@ -88,3 +88,9 @@ if _NARG == 0
 	sine_table 32
 endc
 ENDM
+
+MACRO realiste_rule_off
+; Réaliste Crystal : nz si l'événement \1 est posé (règle désactivée au début de la partie). N'écrase que a et f.
+	ld a, [wEventFlags + (\1) / 8]
+	bit (\1) % 8, a
+ENDM

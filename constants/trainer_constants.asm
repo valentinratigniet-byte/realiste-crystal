@@ -30,27 +30,35 @@ DEF NUM_NONTRAINER_PHONECONTACTS EQU const_value - 1
 DEF KRIS EQU __trainer_class__
 	trainerclass FALKNER ; 1
 	const FALKNER1
+	const FALKNER2 ; Réaliste : revanche après Red
 
 	trainerclass WHITNEY ; 2
 	const WHITNEY1
+	const WHITNEY2 ; Réaliste : revanche après Red
 
 	trainerclass BUGSY ; 3
 	const BUGSY1
+	const BUGSY2 ; Réaliste : revanche après Red
 
 	trainerclass MORTY ; 4
 	const MORTY1
+	const MORTY2 ; Réaliste : revanche après Red
 
 	trainerclass PRYCE ; 5
 	const PRYCE1
+	const PRYCE2 ; Réaliste : revanche après Red
 
 	trainerclass JASMINE ; 6
 	const JASMINE1
+	const JASMINE2 ; Réaliste : revanche après Red
 
 	trainerclass CHUCK ; 7
 	const CHUCK1
+	const CHUCK2 ; Réaliste : revanche après Red
 
 	trainerclass CLAIR ; 8
 	const CLAIR1
+	const CLAIR2 ; Réaliste : revanche après Red
 
 	trainerclass RIVAL1 ; 9
 	const RIVAL1_1_CHIKORITA
@@ -73,6 +81,7 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass WILL ; b
 	const WILL1
+	const WILL2 ; Réaliste : niveau 100 (fin du jeu)
 
 	trainerclass CAL ; c
 	const CAL1 ; unused
@@ -81,24 +90,31 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass BRUNO ; d
 	const BRUNO1
+	const BRUNO2 ; Réaliste : niveau 100 (fin du jeu)
 
 	trainerclass KAREN ; e
 	const KAREN1
+	const KAREN2 ; Réaliste : niveau 100 (fin du jeu)
 
 	trainerclass KOGA ; f
 	const KOGA1
+	const KOGA2 ; Réaliste : niveau 100 (fin du jeu)
 
 	trainerclass CHAMPION ; 10
 	const LANCE
+	const LANCE2 ; Réaliste : revanche après Red
 
 	trainerclass BROCK ; 11
 	const BROCK1
+	const BROCK2 ; Réaliste : revanche après Red
 
 	trainerclass MISTY ; 12
 	const MISTY1
+	const MISTY2 ; Réaliste : revanche après Red
 
 	trainerclass LT_SURGE ; 13
 	const LT_SURGE1
+	const LT_SURGE2 ; Réaliste : revanche après Red
 
 	trainerclass SCIENTIST ; 14
 	const ROSS
@@ -109,6 +125,7 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass ERIKA ; 15
 	const ERIKA1
+	const ERIKA2 ; Réaliste : revanche après Red
 
 	trainerclass YOUNGSTER ; 16
 	const JOEY1
@@ -194,6 +211,7 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass JANINE ; 1a
 	const JANINE1
+	const JANINE2 ; Réaliste : revanche après Red
 
 	trainerclass COOLTRAINERM ; 1b
 	const NICK
@@ -327,6 +345,7 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass SABRINA ; 23
 	const SABRINA1
+	const SABRINA2 ; Réaliste : revanche après Red
 
 	trainerclass BUG_CATCHER ; 24
 	const DON
@@ -500,6 +519,7 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass BLAINE ; 2e
 	const BLAINE1
+	const BLAINE2 ; Réaliste : revanche après Red
 
 	trainerclass BURGLAR ; 2f
 	const DUNCAN
@@ -685,9 +705,11 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass RED ; 3f
 	const RED1
+	const RED2 ; Réaliste : niveau 100 (fin du jeu)
 
 	trainerclass BLUE ; 40
 	const BLUE1
+	const BLUE2 ; Réaliste : revanche après Red
 
 	trainerclass OFFICER ; 41
 	const KEITH
@@ -703,4 +725,5 @@ DEF KRIS EQU __trainer_class__
 	trainerclass MYSTICALMAN ; 43
 	const EUSINE
 
+DEF REALISTE_TOTAL_BADGES EQU $80 ; Réaliste : variantes A/B/C selon le total des badges (realiste_variants.asm)
 DEF NUM_TRAINER_CLASSES EQU __trainer_class__ - 1

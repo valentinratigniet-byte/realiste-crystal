@@ -20,6 +20,15 @@ AI_SwitchOrTryItem:
 	and a
 	jr nz, DontSwitch
 
+; Réaliste : changement calculé quand le Pokémon adverse ne peut rien faire (RealisteOffensiveSwitch)
+	callfar RealisteOffensiveSwitch
+	ld a, [wEnemySwitchMonParam]
+	and a
+	jr z, .no_realiste_switch
+	ld [wEnemySwitchMonIndex], a
+	jp AI_TrySwitch
+.no_realiste_switch
+
 	; always load the first trainer class in wTrainerClass for Battle Tower trainers
 	ld hl, TrainerClassAttributes + TRNATTR_AI_ITEM_SWITCH
 	ld a, [wInBattleTowerBattle]

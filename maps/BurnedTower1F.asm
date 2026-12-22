@@ -98,6 +98,7 @@ BurnedTowerRivalBattleScript:
 	closetext
 	setscene SCENE_BURNEDTOWER1F_NOOP
 	setevent EVENT_RIVAL_BURNED_TOWER
+	setevent EVENT_REALISTE_BEAT_RIVAL3
 	special FadeOutMusic
 	pause 15
 	earthquake 50

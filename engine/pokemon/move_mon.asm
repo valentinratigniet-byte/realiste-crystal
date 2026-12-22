@@ -1820,3 +1820,424 @@ InitNickname:
 	ld hl, ExitAllMenus
 	rst FarCall
 	ret
+
+BossStatExp:
+; Réaliste Crystal : champions, rival, Conseil 4, Red et Blue ont l'expérience de stats au maximum (EV parfaits).
+	ld a, [wOtherTrainerClass]
+	ld hl, .classes
+	ld de, 1
+	call IsInArray
+	ret nc
+	ld a, [wOTPartyCount]
+	and a
+	ret z
+	ld b, a
+	ld hl, wOTPartyMon1
+.loop
+	push bc
+	push hl
+	ld a, [hl] ; MON_SPECIES
+	ld [wCurSpecies], a
+	call GetBaseData
+	pop hl
+	push hl
+	ld bc, MON_LEVEL
+	add hl, bc
+	ld a, [hl]
+	ld [wCurPartyLevel], a
+	pop hl
+	push hl
+	ld bc, MON_STAT_EXP
+	add hl, bc
+	ld a, $ff
+	ld bc, MON_DVS - MON_STAT_EXP
+	call ByteFill
+	pop hl
+	push hl
+	ld bc, MON_MAXHP
+	add hl, bc
+	ld d, h
+	ld e, l
+	pop hl
+	push hl
+	ld bc, MON_STAT_EXP - 1
+	add hl, bc
+	ld b, TRUE
+	call CalcMonStats
+	pop hl
+	push hl
+	ld bc, MON_MAXHP
+	add hl, bc
+	ld a, [hli]
+	ld d, a
+	ld e, [hl]
+	dec hl
+	dec hl
+	ld [hl], e ; PV = PV max
+	dec hl
+	ld [hl], d
+	pop hl
+	ld bc, PARTYMON_STRUCT_LENGTH
+	add hl, bc
+	pop bc
+	dec b
+	jr nz, .loop
+	ret
+
+.classes
+	db FALKNER, WHITNEY, BUGSY, MORTY, PRYCE, JASMINE, CHUCK, CLAIR
+	db BROCK, MISTY, LT_SURGE, ERIKA, JANINE, SABRINA, BLAINE, BLUE
+	db WILL, KOGA, BRUNO, KAREN, CHAMPION, RIVAL1, RIVAL2, RED
+	db -1
+
+RealisteZoneCheck:
+; Réaliste Crystal (Nuzlocke) : seule la première rencontre sauvage d'une zone peut être capturée.
+; Hautes herbes, pêche et coups d'boule seulement ; les rencontres fixes (légendaires, Celebi...) restent libres.
+; La règle commence quand le joueur a des Balls.
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	jr nz, .allowed
+	xor a
+	ld [wRealisteCatchAllowed], a
+	ld a, [wBattleType]
+	cp BATTLETYPE_NORMAL
+	jr z, .rule
+	cp BATTLETYPE_FISH
+	jr z, .rule
+	cp BATTLETYPE_TREE
+	jr z, .rule
+	jr .allowed
+.rule
+	ld a, [wNumBalls]
+	and a
+	ret z
+	ld a, [wMapGroup]
+	ld b, a
+	ld a, [wMapNumber]
+	ld c, a
+	call GetWorldMapLocation
+	ld e, a
+	ld d, 0
+	push de
+	ld hl, wRealisteZones
+	ld b, CHECK_FLAG
+	call FlagAction
+	pop de
+	ld a, c
+	and a
+	ret nz ; zone déjà utilisée
+	ld hl, wRealisteZones
+	ld b, SET_FLAG
+	call FlagAction
+.allowed
+	ld a, 1
+	ld [wRealisteCatchAllowed], a
+	ret
+
+RealisteLevelCap:
+; Réaliste : appelée par farcall, renvoie aussi la limite dans b (farcall ne garde pas a).
+	realiste_rule_off EVENT_REALISTE_NO_LEVEL_CAP
+	jr z, .capped
+	ld a, MAX_LEVEL
+	ld b, a
+	ret
+.capped
+	call .go
+	ld b, a
+	ret
+
+.go
+; Réaliste Crystal : niveau maximum selon le nombre de badges (niveau du Pokémon le plus fort du prochain champion).
+; Renvoie la limite dans a. Écrase bc, de, hl.
+	ld hl, wBadges
+	ld b, 2
+	call CountSetBits
+	and a
+	jr nz, .badges
+; avant le 1er badge : 8 tant que le rival n'est pas affronté, 11 tant que Joachim (Tour Chétiflor) n'est pas battu, puis 13
+	ld de, EVENT_REALISTE_BEAT_RIVAL1
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 8
+	ret z
+	ld de, EVENT_BEAT_SAGE_LI
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 11
+	ret z
+	ld a, 13
+	ret
+
+.badges
+	cp 1
+	jr nz, .table
+; 1 badge : 18 tant que le Puits Ramoloss n'est pas libéré, puis 21 jusqu'à Hector
+	ld de, EVENT_CLEARED_SLOWPOKE_WELL
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 18
+	ret z
+	ld a, 21
+	ret
+
+.table
+	cp 2
+	jr nz, .table2
+; 2 badges : 23 tant que le rival d'Écorcia n'est pas affronté, puis 27 jusqu'à Blanche
+	ld de, EVENT_REALISTE_BEAT_RIVAL2
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 23
+	ret z
+	ld a, 27
+	ret
+
+.table2
+	cp 3
+	jr nz, .table3
+; 3 badges : 31 tant que le rival de la Tour Cendrée n'est pas affronté, puis 34 jusqu'à Mortimer
+	ld de, EVENT_REALISTE_BEAT_RIVAL3
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 31
+	ret z
+	ld a, 34
+	ret
+
+.table3
+	cp 4
+	jr nz, .table4
+; 4 badges (équipes A) : 40 tant que Peter n'a pas été rencontré au Lac Colère, puis 42
+	ld de, EVENT_DECIDED_TO_HELP_LANCE
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 40
+	ret z
+	ld a, 42
+	ret
+
+.table4
+	cp 7
+	jr nz, .table7
+; 7 badges (zone 8) : 50 tant que la Tour Radio n'est pas libérée, puis 53 jusqu'à Sandra
+	ld de, EVENT_CLEARED_RADIO_TOWER
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 50
+	ret z
+	ld a, 53
+	ret
+
+.table7
+	cp 8
+	jr c, .table8
+; Kanto (Ligue battue) : 70 + 2 par badge de Kanto (86 avec les 8), 92 après Blue
+	push af
+	ld de, EVENT_BEAT_ELITE_FOUR
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	jr z, .johto8
+	ld de, EVENT_REALISTE_BEAT_RED
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 100
+	jr nz, .pop_ret
+	ld de, EVENT_BEAT_BLUE
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	pop bc
+	ld a, 92
+	ret nz
+	jr .kanto_formula
+.pop_ret
+	pop bc
+	ret
+.kanto_formula
+	ld a, b
+	sub 8
+	add a
+	add 70
+	ret
+.johto8
+	pop af
+; 8 badges (zone 9) : 57 tant que le rival de la Route Victoire n'est pas affronté, puis 62 pour la Ligue
+	ld de, EVENT_REALISTE_BEAT_RIVAL5
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 57
+	ret z
+	ld a, 62
+	ret
+
+.table8
+	ld e, a
+	ld d, 0
+	ld hl, RealisteLevelCaps
+	add hl, de
+	ld a, [hl]
+	ret
+
+RealisteLevelCaps:
+; badges : 0 (voir plus haut)  1    2    3    4    5    6    7    8 (Conseil 4)
+	db       13,  21,  19,  25,  40,  44,  48,  53,  62 ; 5 badges = équipes B, 6 = équipes C ; 7 et 8 = voir plus haut (50/53, 57/62)
+; 9 badges et plus : voir plus haut (Kanto)
+
+RealisteBadgeLevel::
+; Réaliste Crystal : combat sauvage fixe des zones 5 à 7 (Léviator rouge, pièges de la Planque Rocket) :
+; +4 niveaux par badge Minéral/Tempête/Glacier, comme les équipes A/B/C (2 badges au plus comptés).
+; À appeler après loadwildmon. Modifie a, b, c.
+	ld c, 3
+	jr RealisteBadgeLevelC
+
+RealisteBadgeLevel3:
+; Réaliste : zone 8 (Route de Glace, Tourb'Îles...) : +4 par badge Minéral/Tempête/Glacier, les 3 comptés.
+	ld c, 4
+RealisteBadgeLevelC:
+	ld a, [wJohtoBadges]
+	and (1 << (ENGINE_MINERALBADGE - ENGINE_ZEPHYRBADGE)) | (1 << (ENGINE_STORMBADGE - ENGINE_ZEPHYRBADGE)) | (1 << (ENGINE_GLACIERBADGE - ENGINE_ZEPHYRBADGE))
+.loop
+	and a
+	ret z
+	dec c
+	ret z
+	ld b, a
+	ld a, [wCurPartyLevel]
+	add 4
+	ld [wCurPartyLevel], a
+	ld a, b
+	dec a
+	and b
+	jr .loop
+
+RealisteWildZoneBonus::
+; Réaliste Crystal : sauvages des zones 5 à 7 (repères Route 38 à Route 44 : Oliville, Irisia,
+; Mont Creuset, Acajou, Lac Colère, Tourb'Îles) : wCurPartyLevel + 4 par badge, via RealisteBadgeLevel.
+; Préserve bc, de et hl.
+	push bc
+	push de
+	push hl
+	ld a, [wMapGroup]
+	ld b, a
+	ld a, [wMapNumber]
+	ld c, a
+; Route 27 (zone 9, accessible dès le 4e badge) : niveau selon le total des badges de Johto
+	ld a, b
+	cp GROUP_ROUTE_27
+	jr nz, .not_route27
+	ld a, c
+	cp MAP_ROUTE_27
+	jr nz, .not_route27
+	call RealisteRoute27Level
+	jr .done
+.not_route27
+; zone 8 d'abord (certains lieux partagent un repère avec les zones 5-7 ou 1-3)
+	ld hl, RealisteZone8Maps
+.zone8
+	ld a, [hli]
+	cp -1
+	jr z, .not_zone8
+	cp b
+	ld a, [hli]
+	jr nz, .zone8
+	cp c
+	jr nz, .zone8
+	call RealisteBadgeLevel3
+	jr .done
+.not_zone8
+	call GetWorldMapLocation
+; Kanto (Bourg Palette -> Route 22) : + 2 par badge de Kanto
+	cp KANTO_LANDMARK
+	jr c, .johto
+	cp LANDMARK_ROUTE_22 + 1
+	jr nc, .done
+	ld hl, wKantoBadges
+	ld b, 1
+	call CountSetBits
+	add a
+	ld b, a
+	ld a, [wCurPartyLevel]
+	add b
+	ld [wCurPartyLevel], a
+	jr .done
+.johto
+	cp LANDMARK_ROUTE_38
+	jr c, .done
+	cp LANDMARK_ROUTE_44 + 1
+	call c, RealisteBadgeLevel
+.done
+	pop hl
+	pop de
+	pop bc
+	ret
+
+RealisteRoute27Level:
+; Réaliste : sauvages de la Route 27 (données pour 8 badges) : -6 niveaux avec 7 badges de Johto, -12 avec 6 ou moins.
+	ld a, [wJohtoBadges]
+	ld b, 0
+.count
+	and a
+	jr z, .counted
+	ld c, a
+	dec a
+	and c
+	inc b
+	jr .count
+.counted
+	ld a, b
+	cp 8
+	ret nc
+	ld a, [wCurPartyLevel]
+	sub 6
+	ld [wCurPartyLevel], a
+	ld a, b
+	cp 7
+	ret nc
+	ld a, [wCurPartyLevel]
+	sub 6
+	ld [wCurPartyLevel], a
+	ret
+
+RealisteZone8Maps:
+; Réaliste : lieux sauvages de la zone 8 (niveau de base 34, +4 par badge Minéral/Tempête/Glacier -> 46 avec les 3)
+	map_id ICE_PATH_1F
+	map_id ICE_PATH_B1F
+	map_id ICE_PATH_B2F_MAHOGANY_SIDE
+	map_id ICE_PATH_B2F_BLACKTHORN_SIDE
+	map_id ICE_PATH_B3F
+	map_id WHIRL_ISLAND_NW
+	map_id WHIRL_ISLAND_NE
+	map_id WHIRL_ISLAND_SW
+	map_id WHIRL_ISLAND_CAVE
+	map_id WHIRL_ISLAND_SE
+	map_id WHIRL_ISLAND_B1F
+	map_id WHIRL_ISLAND_B2F
+	map_id WHIRL_ISLAND_LUGIA_CHAMBER
+	map_id MOUNT_MORTAR_2F_INSIDE
+	map_id DARK_CAVE_BLACKTHORN_ENTRANCE
+	map_id DRAGONS_DEN_1F
+	map_id DRAGONS_DEN_B1F
+	map_id ROUTE_45
+	map_id BLACKTHORN_CITY
+	db -1
+

@@ -87,6 +87,7 @@ VictoryRoadRivalNext:
 	sjump .AfterBattle
 
 .AfterBattle:
+	setevent EVENT_REALISTE_BEAT_RIVAL5 ; Réaliste : la limite passe de 57 à 62
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
 	writetext VictoryRoadRivalAfterText

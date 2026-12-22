@@ -160,6 +160,10 @@ AddHallOfFameEntry:
 	ld de, sHallOfFame
 	ld bc, wHallOfFamePokemonListEnd - wHallOfFamePokemonList + 1
 	call CopyBytes
+; Active l'evenement GS Ball (Celebi) comme la Console Virtuelle 3DS
+	ld a, GS_BALL_AVAILABLE
+	ld [sGSBallFlag], a
+	ld [sGSBallFlagBackup], a
 	call CloseSRAM
 ; This vc_hook causes the Virtual Console to set [sGSBallFlag] and [sGSBallFlagBackup]
 ; to GS_BALL_AVAILABLE, which enables you to get the GS Ball, take it to Kurt, and

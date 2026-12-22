@@ -50,6 +50,10 @@ KogaScript_Battle:
 	closetext
 	winlosstext KogaScript_KogaBeatenText, 0
 	loadtrainer KOGA, KOGA1
+	checkevent EVENT_REALISTE_BEAT_RED ; Réaliste : niveau 100 après Red
+	iffalse .RealisteE4First
+	loadtrainer KOGA, KOGA2
+.RealisteE4First:
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_BEAT_ELITE_4_KOGA
