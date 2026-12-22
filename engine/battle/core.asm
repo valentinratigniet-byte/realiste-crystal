@@ -3478,7 +3478,11 @@ CheckWhetherToAskSwitch:
 	ld a, [wLinkMode]
 	and a
 	jp nz, .return_nc
-	jp .return_nc ; Réaliste : mode défini forcé
+	realiste_rule_off EVENT_REALISTE_SHIFT_MODE
+	jp z, .return_nc ; Réaliste : mode défini forcé (sauf choix du début)
+	ld a, [wOptions]
+	bit BATTLE_SHIFT, a
+	jp nz, .return_nc
 	ld a, [wCurPartyMon]
 	push af
 	ld a, [wCurBattleMon]

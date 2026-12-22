@@ -1507,8 +1507,9 @@ ReviveEffect:
 	jp StatusHealer_Jumptable
 
 RevivePokemon:
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
 	ld a, TRUE ; Réaliste Crystal (Nuzlocke) : aucun rappel possible
-	ret
+	ret z
 	call IsMonFainted
 	ld a, TRUE
 	ret nz
@@ -2529,7 +2530,8 @@ BasementKeyEffect:
 	ret
 
 SacredAshEffect:
-	jp NoEffectMessage ; Réaliste Crystal (Nuzlocke) : aucun rappel possible
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	jp z, NoEffectMessage ; Réaliste Crystal (Nuzlocke) : aucun rappel possible
 	farcall _SacredAsh
 	ld a, [wItemEffectSucceeded]
 	cp $1

@@ -1637,6 +1637,11 @@ BillsPC_CheckMail_PreventBlackout:
 
 BillsPC_NoFaintedToBox:
 ; Réaliste Crystal (Nuzlocke) : un Pokémon K.O. de l'équipe ne va pas au PC (il en ressortirait soigné).
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	jr z, .rule
+	and a ; carry nul : autorisé
+	ret
+.rule
 	ld a, [wBillsPC_LoadedBox]
 	and a
 	ret nz ; pas l'équipe

@@ -1483,7 +1483,11 @@
 	const EVENT_REALISTE_BEAT_LEAGUE100 ; Réaliste : Ligue niveau 100 gagnée après Red
 	const EVENT_REALISTE_BEAT_RED_FINAL ; Réaliste : Red (Mewtwo, niveau 100) battu : fin du jeu
 	const EVENT_REALISTE_KANTO_STARTER ; Réaliste : starter de Kanto reçu au Port de Carmin
-; Unused: next 24 events
+	const EVENT_REALISTE_NO_NUZLOCKE ; Réaliste : règle Nuzlocke désactivée (choix du début)
+	const EVENT_REALISTE_NO_LEVEL_CAP ; Réaliste : limite de niveau désactivée
+	const EVENT_REALISTE_BATTLE_ITEMS ; Réaliste : objets autorisés en combat
+	const EVENT_REALISTE_SHIFT_MODE ; Réaliste : style de combat CHOIX autorisé
+; Unused: next 20 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

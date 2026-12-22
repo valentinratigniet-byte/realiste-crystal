@@ -14,7 +14,12 @@ HealParty:
 	call GetPartyParamLocation
 	ld a, [hli]
 	or [hl]
-	call nz, HealPartyMon
+	jr nz, .heal
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	jr z, .no_heal
+.heal
+	call HealPartyMon
+.no_heal
 	pop hl
 
 .next

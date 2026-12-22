@@ -172,6 +172,12 @@ for kb, bb, cap in [(0, 0, 70), (0x07, 0, 76), (0xFF, 0, 86), (0xFF, 1, 92), (0x
     rf = call('RealisteLevelCap', ram)
     check(f'limite Kanto badges={kb:#04x} Blue={bb}', rf.B == cap, f'obtenu {rf.B}')
 
+nocap = evflag('EVENT_REALISTE_NO_LEVEL_CAP')  # choix du début : limite désactivée -> 100 ; puis remise à zéro
+base = pb.memory[nocap[0]]
+rf = call('RealisteLevelCap', {A('wJohtoBadges'): 0x0F, nocap[0]: base | nocap[1]}); check('limite désactivée au début', rf.B == 100, f'obtenu {rf.B}')
+pb.memory[nocap[0]] = base & ~nocap[1] & 0xFF
+rf = call('RealisteLevelCap', {A('wJohtoBadges'): 0x0F}); check('limite réactivée', rf.B < 100, f'obtenu {rf.B}')
+
 # 3. Bonus des sauvages (RealisteWildZoneBonus) : Route 38 = +4 par badge (2 au plus), Route 37 = rien
 for mp, b, want in [('ROUTE_38', 0x0F, 35), ('ROUTE_38', 0x1F, 39), ('ROUTE_38', 0x3F, 43), ('ROUTE_38', 0x7F, 43), ('LAKE_OF_RAGE', 0x2F, 39), ('ROUTE_37', 0x3F, 35),
                       # zone 8 : +4 par badge, les 3 comptés ; Caverne Sombre côté Mauville et Mont Creuset 1F inchangés

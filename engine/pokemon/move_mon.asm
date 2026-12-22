@@ -1897,6 +1897,8 @@ RealisteZoneCheck:
 ; Réaliste Crystal (Nuzlocke) : seule la première rencontre sauvage d'une zone peut être capturée.
 ; Hautes herbes, pêche et coups d'boule seulement ; les rencontres fixes (légendaires, Celebi...) restent libres.
 ; La règle commence quand le joueur a des Balls.
+	realiste_rule_off EVENT_REALISTE_NO_NUZLOCKE
+	jr nz, .allowed
 	xor a
 	ld [wRealisteCatchAllowed], a
 	ld a, [wBattleType]
@@ -1936,6 +1938,12 @@ RealisteZoneCheck:
 
 RealisteLevelCap:
 ; Réaliste : appelée par farcall, renvoie aussi la limite dans b (farcall ne garde pas a).
+	realiste_rule_off EVENT_REALISTE_NO_LEVEL_CAP
+	jr z, .capped
+	ld a, MAX_LEVEL
+	ld b, a
+	ret
+.capped
 	call .go
 	ld b, a
 	ret

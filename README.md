@@ -12,11 +12,56 @@ L'idée : un Cristal pensé pour le **Nuzlocke**, où chaque dresseur a une vrai
 
 ## Ce qui change
 
-### Règles de la partie
-- **Limite de niveau** selon les badges : au-delà, plus d'expérience ni de Super Bonbon.
-- **Nuzlocke intégré** : une capture par zone (la première rencontre), un Pokémon K.O. est perdu, pas de soin au Centre pour lui.
-- **Aucun objet en combat** pour le joueur, **mode Défini** imposé.
-- Objets de soin deux fois plus chers ; course en maintenant B.
+### Règles du défi : 4 choix au début de la partie
+
+Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« RÈGLES DU DÉFI RÉALISTE »** et pose 4 questions, **OUI** pour activer la règle, **NON** pour la désactiver. Le choix vaut pour toute la partie. Tout le reste de la difficulté (équipes, IA, sauvages, objets tenus, prix) s'applique dans tous les cas.
+
+#### 1. Nuzlocke : une capture par zone, K.O. = perdu
+| Si tu actives | Si tu désactives |
+|---|---|
+| **Seule la première rencontre sauvage d'une zone** peut être capturée (hautes herbes, pêche, Coup d'Boule). La règle commence dès que tu as des Poké Balls. Les rencontres fixes (Simularbre, Léviator rouge, légendaires…) restent libres. | Capture libre, partout. |
+| Un Pokémon K.O. **n'est plus soigné** au Centre Pokémon, **ne peut pas être ranimé** (Rappel, Rappel Max, Cendre Sacrée sans effet) et **ne peut pas être déposé au PC** (il en ressortirait soigné). | Rappels, Centre et PC fonctionnent comme dans le jeu d'origine. |
+
+> **Exemple** : sur la Route 30, tu rencontres d'abord un Roucool, que tu mets K.O. Le Wattouat que tu croises ensuite ne peut plus être capturé : le jeu affiche « Une seule capture par zone ! » et la Ball n'est pas utilisée. Plus tard, ton Héricendre tombe K.O. contre Albert : il reste à 0 PV pour le reste de la partie.
+>
+> Garde-fou : si toute ton équipe est K.O., le premier Pokémon revient avec ses PV, sinon la partie resterait bloquée.
+
+#### 2. Limite de niveau selon les badges
+| Si tu actives | Si tu désactives |
+|---|---|
+| Au niveau de la limite, un Pokémon **ne gagne plus d'expérience** et le **Super Bonbon est refusé**. La limite monte avec les badges et certains combats clés. | Aucune limite (niveau 100). |
+
+| Moment | Limite |
+|---|---|
+| Début → rival de Ville Griotte → Tour Chetiflor → Albert | 8 → 11 → 13 |
+| Puits Ramoloss → Hector | 18 → 21 |
+| Rival d'Écorcia → Blanche | 23 → 27 |
+| Rival de la Tour Cendrée → Mortimer | 31 → 34 |
+| Chuck / Jasmine / Frédo (ordre libre) | 40 (42 après Peter au Lac Colère), 44, 48 |
+| Tour Radio → Sandra | 50 → 53 |
+| Rival de la Route Victoire → Ligue | 57 → 62 |
+| Kanto | 70 + 2 par badge de Kanto (86 avec les 8) |
+| Après Blue → après Red | 92 → 100 |
+
+> **Exemple** : avant Albert, la limite est à 13. Ton Germignon niveau 13 ne gagne plus d'expérience en battant des dresseurs : tu dois faire monter les autres membres de l'équipe. Une fois Albert battu, la limite passe à 18, puis à 21 après le Puits Ramoloss.
+
+#### 3. Aucun objet en combat
+| Si tu actives | Si tu désactives |
+|---|---|
+| En combat, **seules les Poké Balls** sont utilisables dans le Sac. Hors combat, tout s'utilise normalement (Potions, Rappels selon la règle 1…). | Tout le Sac s'utilise en combat, comme dans le jeu d'origine. |
+
+> **Exemple** : contre Blanche, ton Pokémon est à 5 PV. Tu ne peux pas lui donner de Super Potion pendant le combat : il faut changer de Pokémon ou tenter le tout pour le tout. Après le combat, tu peux le soigner avec la même Super Potion.
+
+#### 4. Style de combat DÉFINI imposé
+| Si tu actives | Si tu désactives |
+|---|---|
+| Quand tu mets K.O. un Pokémon adverse, le jeu **ne te propose pas de changer** de Pokémon avant que le dresseur envoie le suivant. L'option est verrouillée sur DÉFINI. | Style CHOIX disponible dans les Options : le jeu annonce le prochain Pokémon adverse et te laisse changer gratuitement. |
+
+> **Exemple** : tu mets K.O. le Roucool d'Albert. En DÉFINI, Albert envoie aussitôt son Hoothoot face à ton Pokémon actuel : pas de changement gratuit pour l'avantage de type.
+
+### Autres règles (toujours actives)
+- Objets de soin deux fois plus chers en boutique.
+- Course en maintenant B.
 
 ### Dresseurs
 - **Toutes les équipes refaites** zone par zone, à la main : plus de 400 dresseurs, chacun avec ses 4 attaques.

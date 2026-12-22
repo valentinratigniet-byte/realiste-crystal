@@ -836,10 +836,13 @@ TMHMSubmenu:
 	dw .Quit
 
 .Use:
+	realiste_rule_off EVENT_REALISTE_BATTLE_ITEMS
+	jr nz, .realiste_items_ok
 	farcall CheckItemPocket ; Réaliste : aucun objet en combat, sauf les Balls
 	ld a, [wItemAttributeValue]
 	cp BALL
 	jr nz, .Oak
+.realiste_items_ok
 	farcall CheckItemContext
 	ld a, [wItemAttributeValue]
 	ld hl, .ItemFunctionJumptable

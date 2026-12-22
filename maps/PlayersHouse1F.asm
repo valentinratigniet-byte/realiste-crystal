@@ -34,6 +34,7 @@ MeetMomRightScript:
 	applymovement PLAYERSHOUSE1F_MOM1, MomWalksToPlayerMovement
 MeetMomScript:
 	opentext
+	scall RealisteRulesScript ; Réaliste : règles du défi
 	writetext ElmsLookingForYouText
 	promptbutton
 	getstring STRING_BUFFER_4, PokegearName
@@ -424,3 +425,60 @@ PlayersHouse1F_MapEvents:
 	object_event  7,  4, SPRITE_MOM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, DAY, 0, OBJECTTYPE_SCRIPT, 0, MomScript, EVENT_PLAYERS_HOUSE_MOM_2
 	object_event  0,  2, SPRITE_MOM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, NITE, 0, OBJECTTYPE_SCRIPT, 0, MomScript, EVENT_PLAYERS_HOUSE_MOM_2
 	object_event  4,  4, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, NeighborScript, EVENT_PLAYERS_HOUSE_1F_NEIGHBOR
+
+RealisteRulesScript:
+	writetext RealisteRulesIntroText
+	promptbutton
+	writetext RealisteRule0Text
+	yesorno
+	iftrue .Rule0On
+	setevent EVENT_REALISTE_NO_NUZLOCKE
+.Rule0On:
+	writetext RealisteRule1Text
+	yesorno
+	iftrue .Rule1On
+	setevent EVENT_REALISTE_NO_LEVEL_CAP
+.Rule1On:
+	writetext RealisteRule2Text
+	yesorno
+	iftrue .Rule2On
+	setevent EVENT_REALISTE_BATTLE_ITEMS
+.Rule2On:
+	writetext RealisteRule3Text
+	yesorno
+	iftrue .Rule3On
+	setevent EVENT_REALISTE_SHIFT_MODE
+.Rule3On:
+	end
+
+RealisteRulesIntroText:
+	text "REGLES DU DEFI"
+	line "REALISTE."
+	para "Choisis celles"
+	line "que tu actives."
+	done
+
+RealisteRule0Text:
+	text "NUZLOCKE: une"
+	line "capture par zone,"
+	cont "K.O. = perdu."
+	para "Activer?"
+	done
+
+RealisteRule1Text:
+	text "LIMITE DE NIVEAU"
+	line "selon les badges."
+	para "Activer?"
+	done
+
+RealisteRule2Text:
+	text "OBJETS interdits"
+	line "en combat."
+	para "Activer?"
+	done
+
+RealisteRule3Text:
+	text "Style de combat"
+	line "DEFINI imposé."
+	para "Activer?"
+	done
