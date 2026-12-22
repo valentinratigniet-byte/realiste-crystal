@@ -316,6 +316,9 @@ ChooseWildEncounter:
 ; BUG: ChooseWildEncounter doesn't really validate the wild Pokemon species (see docs/bugs_and_glitches.md)
 	ld a, b
 	ld [wCurPartyLevel], a
+	push hl
+	farcall RealisteWildZoneBonus ; Réaliste : +4 niveaux par badge en zones 5-7
+	pop hl
 	ld b, [hl]
 	call ValidateTempWildMonSpecies
 	jr c, .nowildbattle

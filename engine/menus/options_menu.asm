@@ -250,10 +250,7 @@ Options_BattleStyle:
 	bit BATTLE_SHIFT, [hl]
 	jr nz, .ToggleSet
 
-.ToggleShift:
-	res BATTLE_SHIFT, [hl]
-	ld de, .Shift
-	jr .Display
+.ToggleShift: ; Réaliste : le style de combat reste toujours sur DEFINI
 
 .ToggleSet:
 	set BATTLE_SHIFT, [hl]

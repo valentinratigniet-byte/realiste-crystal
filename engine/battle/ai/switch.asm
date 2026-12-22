@@ -173,6 +173,83 @@ CheckPlayerMoveTypeMatchups:
 	ld [wEnemyAISwitchScore], a
 	ret
 
+RealisteOffensiveSwitch:
+; Réaliste Crystal : si aucune attaque du Pokémon adverse ne fait au moins des dégâts normaux au Pokémon
+; du joueur (immunité ou « pas très efficace ») et qu'un coéquipier en vie a une attaque efficace
+; (super efficace de préférence), l'IA change. Une seule fois par Pokémon (wRealisteSwitchedOut).
+; Sortie : wEnemySwitchMonParam = numéro (1-6) du Pokémon à envoyer, ou 0.
+	xor a
+	ld [wEnemySwitchMonParam], a
+; déjà retiré une fois ?
+	ld a, [wCurOTMon]
+	call .bit
+	ld hl, wRealisteSwitchedOut
+	and [hl]
+	ret nz
+; meilleure efficacité des attaques actuelles
+	ld hl, wEnemyMonMoves
+	ld b, NUM_MOVES
+	ld c, 0 ; attaques offensives trouvées
+.move
+	ld a, [hli]
+	and a
+	jr z, .moves_done
+	push hl
+	push bc
+	dec a
+	ld hl, Moves + MOVE_POWER
+	call GetMoveAttr
+	and a
+	jr z, .next_move
+	pop bc
+	inc c
+	push bc
+	inc hl
+	call GetMoveByte
+	ld hl, wBattleMonType1
+	call CheckTypeMatchup
+	ld a, [wTypeMatchup]
+	cp EFFECTIVE
+	jr c, .next_move
+	pop bc
+	pop hl
+	ret ; une attaque au moins normalement efficace : on reste
+.next_move
+	pop bc
+	pop hl
+	dec b
+	jr nz, .move
+.moves_done
+	ld a, c
+	and a
+	ret z ; Pokémon sans attaque offensive : pas de changement
+; un coéquipier fait mieux ?
+	call FindAliveEnemyMons
+	ret c
+	call FindEnemyMonsWithASuperEffectiveMove
+	ld a, [wEnemyAISwitchScore]
+	cp $ff
+	ret z
+	inc a
+	ld [wEnemySwitchMonParam], a
+	ld a, [wCurOTMon]
+	call .bit
+	ld hl, wRealisteSwitchedOut
+	or [hl]
+	ld [hl], a
+	ret
+
+.bit
+; a = numéro (0-5) -> a = 1 << numéro
+	ld b, a
+	ld a, 1
+	inc b
+.shift
+	dec b
+	ret z
+	add a
+	jr .shift
+
 CheckAbleToSwitch:
 	xor a
 	ld [wEnemySwitchMonParam], a

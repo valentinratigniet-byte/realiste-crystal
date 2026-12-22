@@ -13,6 +13,25 @@ MahoganyGym_MapScripts:
 	def_callbacks
 
 MahoganyGymPryceScript:
+; Réaliste : revanche au niveau 100 après Red (EVENT_REALISTE_BEAT_RED), à volonté
+	checkevent EVENT_REALISTE_BEAT_RED
+	iffalse .RealisteNoRematch
+	faceplayer
+	opentext
+	writetext MahoganyGymRealisteRematchText
+	yesorno
+	iffalse .RealisteRematchNo
+	closetext
+	winlosstext PryceText_Impressed, 0
+	loadtrainer PRYCE, PRYCE2
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_REALISTE_REMATCH_PRYCE
+	end
+.RealisteRematchNo:
+	closetext
+	end
+.RealisteNoRematch:
 	faceplayer
 	opentext
 	checkevent EVENT_BEAT_PRYCE
@@ -411,3 +430,9 @@ MahoganyGym_MapEvents:
 	object_event  5,  9, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerBoarderBrad, -1
 	object_event  2,  4, SPRITE_ROCKER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerBoarderDouglas, -1
 	object_event  7, 15, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, MahoganyGymGuideScript, -1
+
+MahoganyGymRealisteRematchText: ; Réaliste
+	text "Tu as vaincu RED!"
+	line "Une revanche sans"
+	cont "retenue?"
+	done

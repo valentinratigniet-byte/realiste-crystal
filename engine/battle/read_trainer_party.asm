@@ -37,8 +37,13 @@ ReadTrainerParty:
 	ld h, [hl]
 	ld l, a
 
-	ld a, [wOtherTrainerID]
-	ld b, a
+	push hl ; Réaliste : farcall écrase hl à l'entrée
+	farcall RealisteTrainerVariant ; Réaliste : b = ID de l'équipe A ; carry = équipe copiée en SRAM (hl = sRealisteParty)
+	jr nc, .not_realiste
+	pop de
+	jr .realiste_party
+.not_realiste
+	pop hl
 .skip_trainer
 	dec b
 	jr z, .got_trainer
@@ -54,6 +59,7 @@ ReadTrainerParty:
 	cp '@'
 	jr nz, .skip_name
 
+.realiste_party
 	ld a, [hli]
 	ld c, a
 	ld b, 0
@@ -70,6 +76,8 @@ ReadTrainerParty:
 	jp hl
 
 .done
+	call CloseSRAM ; Réaliste : referme la SRAM ouverte pour une équipe B/C
+	farcall BossStatExp ; Réaliste Crystal
 	jp ComputeTrainerReward
 
 .cal2
@@ -96,13 +104,14 @@ TrainerType1:
 	cp $ff
 	ret z
 
-	ld [wCurPartyLevel], a
+	call RealisteKantoLevel ; Réaliste : + 2 par badge de Kanto
 	ld a, [hli]
 	ld [wCurPartySpecies], a
 	ld a, OTPARTYMON
 	ld [wMonType], a
 	push hl
 	predef TryAddMonToParty
+	farcall RealisteGiveHeldItem ; Réaliste : objet tenu
 	pop hl
 	jr .loop
 
@@ -115,7 +124,7 @@ TrainerType2:
 	cp $ff
 	ret z
 
-	ld [wCurPartyLevel], a
+	call RealisteKantoLevel ; Réaliste : + 2 par badge de Kanto
 	ld a, [hli]
 	ld [wCurPartySpecies], a
 	ld a, OTPARTYMON
@@ -179,6 +188,7 @@ TrainerType2:
 	jr nz, .copy_pp
 .copied_pp
 
+	farcall RealisteGiveHeldItem ; Réaliste : objet tenu
 	pop hl
 	jr .loop
 
@@ -191,7 +201,7 @@ TrainerType3:
 	cp $ff
 	ret z
 
-	ld [wCurPartyLevel], a
+	call RealisteKantoLevel ; Réaliste : + 2 par badge de Kanto
 	ld a, [hli]
 	ld [wCurPartySpecies], a
 	ld a, OTPARTYMON
@@ -219,7 +229,7 @@ TrainerType4:
 	cp $ff
 	ret z
 
-	ld [wCurPartyLevel], a
+	call RealisteKantoLevel ; Réaliste : + 2 par badge de Kanto
 	ld a, [hli]
 	ld [wCurPartySpecies], a
 
@@ -389,3 +399,83 @@ IncompleteCopyNameFunction: ; unreferenced
 	ret
 
 INCLUDE "data/trainers/parties.asm"
+
+RealisteKantoLevel:
+; Réaliste Crystal : a = niveau lu -> wCurPartyLevel = niveau + 2 par badge de Kanto pour les dresseurs
+; de Kanto (repères Bourg Palette -> Route 22, sauf Blue et Red) et les revanches « courant de Kanto ».
+; Préserve bc, de, hl. Niveau 100 (revanches après Red) : jamais modifié.
+	ld [wCurPartyLevel], a
+	cp 100
+	ret nc
+	push bc
+	push de
+	push hl
+	ld a, [wOtherTrainerClass]
+	cp BLUE
+	jr z, .done
+	cp RED
+	jr z, .done
+	ld b, a
+	ld a, [wOtherTrainerID]
+	ld c, a
+	ld hl, RealisteKantoRematches
+.rematch
+	ld a, [hli]
+	cp -1
+	jr z, .map
+	cp b
+	ld a, [hli]
+	jr nz, .rematch
+	cp c
+	jr z, .scale
+	jr .rematch
+.map
+	ld a, [wMapGroup]
+	ld b, a
+	ld a, [wMapNumber]
+	ld c, a
+	call GetWorldMapLocation ; b = groupe, c = numéro de carte
+	cp KANTO_LANDMARK
+	jr c, .done
+	cp LANDMARK_ROUTE_22 + 1
+	jr nc, .done
+.scale
+	ld hl, wKantoBadges
+	ld b, 1
+	call CountSetBits
+	add a
+	ld b, a
+	ld a, [wCurPartyLevel]
+	add b
+	ld [wCurPartyLevel], a
+.done
+	pop hl
+	pop de
+	pop bc
+	ret
+
+RealisteKantoRematches:
+; Réaliste : revanches par téléphone débloquées par le courant de Kanto (niveaux + 2 par badge de Kanto)
+	db FISHER, RALPH5
+	db HIKER, ANTHONY5
+	db CAMPER, TODD5
+	db PICNICKER, GINA5
+	db BUG_CATCHER, ARNIE5
+	db SCHOOLBOY, ALAN5
+	db LASS, DANA5
+	db SCHOOLBOY, CHAD5
+	db SCHOOLBOY, JACK5
+	db SAILOR, HUEY4
+	db FISHER, TULLY4
+	db POKEMANIAC, BRENT4
+	db PICNICKER, TIFFANY4
+	db BIRD_KEEPER, VANCE3
+	db FISHER, WILTON3
+	db HIKER, PARRY2
+	db PICNICKER, ERIN3
+	db COOLTRAINERM, GAVEN2
+	db COOLTRAINERF, BETH3
+	db BIRD_KEEPER, JOSE3
+	db COOLTRAINERF, REENA3
+	db -1
+

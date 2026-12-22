@@ -1,0 +1,31 @@
+# Sets zone 5-7 partie 4 (générés par realiste_zone5d_sets.py)
+CAMPER SPENCER | 37 SANDSLASH: Tranche, Tunnel, Griffe Acier, Jet De Sable | 38 CROBAT: Cru-Aile, Onde Folie, Morsure, Vampirisme
+CAMPER SPENCER/B | 41 SANDSLASH: Tranche, Tunnel, Griffe Acier, Queue De Fer | 42 CROBAT: Cru-Aile, Onde Folie, Morsure, Vampirisme
+CAMPER SPENCER/C | 45 SANDSLASH: Tranche, Tunnel, Griffe Acier, Queue De Fer | 46 CROBAT: Vol, Onde Folie, Morsure, Vampirisme
+POKEMANIAC BEN | 37 SLOWBRO: Repli, Surf, Choc Mental, Malediction | 38 RHYDON: Machouille, Eboulement, Tunnel, Fatal-Foudre
+POKEMANIAC BEN/B | 41 SLOWBRO: Repli, Surf, Choc Mental, Malediction | 42 RHYDON: Machouille, Eboulement, Tunnel, Queue De Fer
+POKEMANIAC BEN/C | 45 SLOWBRO: Repli, Surf, Choc Mental, Amnesie | 46 RHYDON: Machouille, Eboulement, Tunnel, Queue De Fer
+POKEMANIAC BRENT1 | 37 LICKITUNG: Cognobidon, Plaquage, Ultrason, Ligotage | 38 KANGASKHAN: Ultimapoing, Morsure, Poing De Feu, Ecrasement
+POKEMANIAC BRENT1/B | 41 LICKITUNG: Cognobidon, Plaquage, Ultrason, Ligotage | 42 KANGASKHAN: Ultimapoing, Morsure, Poing De Feu, Ecrasement
+POKEMANIAC BRENT1/C | 45 LICKITUNG: Cognobidon, Plaquage, Ultrason, Ligotage | 46 KANGASKHAN: Ultimapoing, Uppercut, Poing De Feu, Ecrasement
+POKEMANIAC RON | 37 NIDOKING: Mania, Ball'Ombre, Fatal-Foudre, Poing De Feu | 37 NIDOQUEEN: Plaquage, Surf, Poinglace, Morsure
+POKEMANIAC RON/B | 41 NIDOKING: Mania, Empal'Korne, Fatal-Foudre, Poing De Feu | 41 NIDOQUEEN: Plaquage, Surf, Poinglace, Morsure
+POKEMANIAC RON/C | 45 NIDOKING: Mania, Empal'Korne, Fatal-Foudre, Poing De Feu | 45 NIDOQUEEN: Plaquage, Surf, Poinglace, Morsure
+FISHER MARVIN | 37 GYARADOS: Mania, Surf, Ouragan, Groz'Yeux | 38 GYARADOS: Morsure, Surf, Fatal-Foudre, Draco-Rage
+FISHER MARVIN/B | 41 GYARADOS: Mania, Surf, Ouragan, Groz'Yeux | 42 GYARADOS: Morsure, Hydrocanon, Fatal-Foudre, Draco-Rage
+FISHER MARVIN/C | 45 GYARADOS: Mania, Surf, Ouragan, Danse Pluie | 46 GYARADOS: Morsure, Hydrocanon, Fatal-Foudre, Draco-Rage
+PICNICKER TIFFANY3 | 37 CLEFABLE: Berceuse, Rayon Lune, Fatal-Foudre, Poinglace | 37 WIGGLYTUFF: Berceuse, Plaquage, Repos, Ronflement
+PICNICKER TIFFANY3/B | 41 CLEFABLE: Berceuse, Rayon Lune, Fatal-Foudre, Poinglace | 41 WIGGLYTUFF: Berceuse, Plaquage, Repos, Ronflement
+PICNICKER TIFFANY3/C | 45 CLEFABLE: Berceuse, Rayon Lune, Fatal-Foudre, Poinglace | 45 WIGGLYTUFF: Berceuse, Damocles, Repos, Ronflement
+FISHER ANDRE | 37 SEADRA: Surf, Octazooka, Ouragan, Brouillard | 38 GYARADOS: Mania, Surf, Ouragan, Groz'Yeux
+FISHER ANDRE/B | 41 KINGDRA: Surf, Octazooka, Ouragan, Hate | 42 GYARADOS: Mania, Hydrocanon, Ouragan, Groz'Yeux
+FISHER ANDRE/C | 45 KINGDRA: Surf, Octazooka, Ouragan, Hate | 46 GYARADOS: Mania, Hydrocanon, Ouragan, Groz'Yeux
+FISHER RAYMOND | 37 SEAKING: Surf, Koud'Korne, Ultrason, Fleau | 38 VAPOREON: Surf, Onde Boreale, Morsure, Jet De Sable
+FISHER RAYMOND/B | 41 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau | 42 VAPOREON: Surf, Onde Boreale, Morsure, Buee Noire
+FISHER RAYMOND/C | 45 SEAKING: Cascade, Koud'Korne, Ultrason, Fleau | 46 VAPOREON: Surf, Onde Boreale, Morsure, Buee Noire
+COOLTRAINERM AARON | 38 VENUSAUR: Vampigraine, Poudre Dodo, Tranch'Herbe, Poudre Toxik | 38 CHARIZARD: Lance-Flamme, Cru-Aile, Tranche, Eboulement | 38 BLASTOISE: Danse Pluie, Surf, Morsure, Poinglace
+COOLTRAINERM AARON/B | 42 VENUSAUR: Vampigraine, Poudre Dodo, Tranch'Herbe, Synthese | 42 CHARIZARD: Lance-Flamme, Vol, Tranche, Eboulement | 42 BLASTOISE: Danse Pluie, Surf, Morsure, Poinglace
+COOLTRAINERM AARON/C | 46 VENUSAUR: Vampigraine, Poudre Dodo, Tranch'Herbe, Synthese | 46 CHARIZARD: Lance-Flamme, Vol, Tranche, Eboulement | 46 BLASTOISE: Danse Pluie, Surf, Morsure, Poinglace
+COOLTRAINERF LOIS | 38 JUMPLUFF: Vampigraine, Poudre Dodo, Mega-Sangsue, Protection | 38 NINETALES: Lance-Flamme, Onde Folie, Rune Protect, Hypnose | 38 ESPEON: Rafale Psy, Ball'Ombre, Vive-Attaque, Morsure
+COOLTRAINERF LOIS/B | 42 JUMPLUFF: Vampigraine, Poudre Dodo, Mega-Sangsue, Protection | 42 NINETALES: Lance-Flamme, Onde Folie, Rune Protect, Hypnose | 42 ESPEON: Rafale Psy, Ball'Ombre, Vive-Attaque, Queue De Fer
+COOLTRAINERF LOIS/C | 46 JUMPLUFF: Vampigraine, Poudre Dodo, Mega-Sangsue, Protection | 46 NINETALES: Lance-Flamme, Onde Folie, Rune Protect, Hypnose | 46 ESPEON: Rafale Psy, Ball'Ombre, Vive-Attaque, Queue De Fer

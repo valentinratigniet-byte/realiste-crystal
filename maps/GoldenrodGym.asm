@@ -20,6 +20,25 @@ GoldenrodGymNoop2Scene:
 	end
 
 GoldenrodGymWhitneyScript:
+; Réaliste : revanche au niveau 100 après Red (EVENT_REALISTE_BEAT_RED), à volonté
+	checkevent EVENT_REALISTE_BEAT_RED
+	iffalse .RealisteNoRematch
+	faceplayer
+	opentext
+	writetext GoldenrodGymRealisteRematchText
+	yesorno
+	iffalse .RealisteRematchNo
+	closetext
+	winlosstext WhitneyShouldntBeSoSeriousText, 0
+	loadtrainer WHITNEY, WHITNEY2
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_REALISTE_REMATCH_WHITNEY
+	end
+.RealisteRematchNo:
+	closetext
+	end
+.RealisteNoRematch:
 	faceplayer
 	checkevent EVENT_BEAT_WHITNEY
 	iftrue .FightDone
@@ -425,3 +444,9 @@ GoldenrodGym_MapEvents:
 	object_event  0,  2, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerBeautyVictoria, -1
 	object_event 19,  5, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerBeautySamantha, -1
 	object_event  5, 15, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GoldenrodGymGuideScript, -1
+
+GoldenrodGymRealisteRematchText: ; Réaliste
+	text "Tu as vaincu RED!"
+	line "Une revanche sans"
+	cont "retenue?"
+	done

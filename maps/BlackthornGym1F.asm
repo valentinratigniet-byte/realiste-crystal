@@ -27,6 +27,25 @@ BlackthornGym1FBouldersCallback:
 	endcallback
 
 BlackthornGymClairScript:
+; Réaliste : revanche au niveau 100 après Red (EVENT_REALISTE_BEAT_RED), à volonté
+	checkevent EVENT_REALISTE_BEAT_RED
+	iffalse .RealisteNoRematch
+	faceplayer
+	opentext
+	writetext BlackthornGym1FRealisteRematchText
+	yesorno
+	iffalse .RealisteRematchNo
+	closetext
+	winlosstext ClairWinText, 0
+	loadtrainer CLAIR, CLAIR2
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_REALISTE_REMATCH_CLAIR
+	end
+.RealisteRematchNo:
+	closetext
+	end
+.RealisteNoRematch:
 	faceplayer
 	opentext
 	checkflag ENGINE_RISINGBADGE
@@ -402,3 +421,9 @@ BlackthornGym1F_MapEvents:
 	object_event  1, 14, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerCooltrainermPaul, -1
 	object_event  9,  2, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 1, TrainerCooltrainerfLola, -1
 	object_event  7, 15, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, BlackthornGymGuideScript, -1
+
+BlackthornGym1FRealisteRematchText: ; Réaliste
+	text "Tu as vaincu RED!"
+	line "Une revanche sans"
+	cont "retenue?"
+	done

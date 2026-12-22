@@ -451,7 +451,8 @@ VoltorbExplodingTrap:
 	special FadeInFromWhite
 	setlasttalked -1
 	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
-	loadwildmon VOLTORB, 23
+	loadwildmon VOLTORB, 39 ; Réaliste : 39 / 43 / 47 selon les badges
+	callasm RealisteBadgeLevel
 	startbattle
 	end
 
@@ -461,7 +462,8 @@ GeodudeExplodingTrap:
 	special FadeInFromWhite
 	setlasttalked -1
 	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
-	loadwildmon GEODUDE, 21
+	loadwildmon GEODUDE, 39 ; Réaliste : 39 / 43 / 47 selon les badges
+	callasm RealisteBadgeLevel
 	startbattle
 	end
 
@@ -471,7 +473,8 @@ KoffingExplodingTrap:
 	special FadeInFromWhite
 	setlasttalked -1
 	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
-	loadwildmon KOFFING, 21
+	loadwildmon KOFFING, 39 ; Réaliste : 39 / 43 / 47 selon les badges
+	callasm RealisteBadgeLevel
 	startbattle
 	end
 

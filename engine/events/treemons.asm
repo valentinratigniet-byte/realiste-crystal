@@ -187,6 +187,7 @@ SelectTreeMon:
 	ld [wTempWildMonSpecies], a
 	ld a, [hl]
 	ld [wCurPartyLevel], a
+	farcall RealisteWildZoneBonus ; Réaliste : +4 niveaux par badge en zones 5-7
 	scf
 	ret
 

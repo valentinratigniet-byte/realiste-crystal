@@ -1395,20 +1395,28 @@ BattleCommand_Stab:
 	ld [wTypeModifier], a
 	ret
 
+RealisteEnemyMoveVsOwnType:
+; Réaliste : remplace « predef CheckTypeMatchup » de l'IA (le predef écrase a) : attaque adverse contre ses propres types.
+	ld a, [wEnemyMoveStruct + MOVE_TYPE]
+	ld hl, wEnemyMonType1
+	jp CheckTypeMatchup
+
 BattleCheckTypeMatchup:
 	ld hl, wEnemyMonType1
 	ldh a, [hBattleTurn]
 	and a
-	jr z, CheckTypeMatchup
+	jr z, .get_type
 	ld hl, wBattleMonType1
+.get_type
+; Réaliste : correctif pret « AI makes a false assumption about CheckTypeMatchup » (type de l'attaque dans a)
+	ld a, BATTLE_VARS_MOVE_TYPE
+	call GetBattleVar ; preserves hl, de, and bc
 	; fallthrough
 CheckTypeMatchup:
-; BUG: AI makes a false assumption about CheckTypeMatchup (see docs/bugs_and_glitches.md)
+; Entrée : a = type de l'attaque, hl = types du défenseur.
 	push hl
 	push de
 	push bc
-	ld a, BATTLE_VARS_MOVE_TYPE
-	call GetBattleVar
 	ld d, a
 	ld b, [hl]
 	inc hl

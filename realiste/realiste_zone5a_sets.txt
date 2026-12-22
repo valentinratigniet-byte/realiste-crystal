@@ -1,0 +1,61 @@
+# Sets zone 5-7 partie 1 (générés par realiste_zone5a_sets.py)
+BIRD_KEEPER TOBY | 37 DODRIO: Bec Vrille, Triplattaque, Hate, Vive-Attaque | 37 PIDGEOT: Cru-Aile, Vive-Attaque, Jet De Sable, Retour | 37 NOCTOWL: Hypnose, Cauchemar, Choc Mental, Cru-Aile
+BIRD_KEEPER TOBY/B | 41 DODRIO: Bec Vrille, Triplattaque, Hate, Vive-Attaque | 41 PIDGEOT: Vol, Vive-Attaque, Jet De Sable, Retour | 41 NOCTOWL: Hypnose, Cauchemar, Choc Mental, Cru-Aile
+BIRD_KEEPER TOBY/C | 45 DODRIO: Bec Vrille, Triplattaque, Hate, Vive-Attaque | 45 PIDGEOT: Vol, Vive-Attaque, Jet De Sable, Retour | 45 NOCTOWL: Hypnose, Cauchemar, Choc Mental, Cru-Aile
+SAILOR HARRY | 37 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace | 37 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage
+SAILOR HARRY/B | 41 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace | 41 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage
+SAILOR HARRY/C | 45 QUAGSIRE: Seisme, Surf, Amnesie, Poinglace | 45 TENTACRUEL: Surf, Bomb-Beurk, Bouclier, Ligotage
+LASS DANA1 | 37 AMPHAROS: Tonnerre, Cage-Eclair, Poing De Feu, Mur Lumiere | 37 GOLDUCK: Surf, Psyko, Laser Glace, Entrave
+LASS DANA1/B | 41 AMPHAROS: Tonnerre, Cage-Eclair, Poing De Feu, Mur Lumiere | 41 GOLDUCK: Surf, Psyko, Laser Glace, Entrave
+LASS DANA1/C | 45 AMPHAROS: Tonnerre, Cage-Eclair, Poing De Feu, Mur Lumiere | 45 GOLDUCK: Surf, Psyko, Laser Glace, Entrave
+SCHOOLBOY CHAD1 | 37 MR__MIME: Rafale Psy, Mur Lumiere, Protection, Ball'Ombre | 37 MAGNETON: Fatal-Foudre, Cage-Eclair, Triplattaque, Ultrason | 37 PORYGON: Triplattaque, Soin, Adaptation2, Blizzard
+SCHOOLBOY CHAD1/B | 41 MR__MIME: Rafale Psy, Mur Lumiere, Protection, Ball'Ombre | 41 MAGNETON: Fatal-Foudre, Cage-Eclair, Triplattaque, Ultrason | 41 PORYGON2: Triplattaque, Soin, Adaptation2, Blizzard
+SCHOOLBOY CHAD1/C | 45 MR__MIME: Rafale Psy, Mur Lumiere, Protection, Ball'Ombre | 45 MAGNETON: Fatal-Foudre, Cage-Eclair, Triplattaque, Ultrason | 45 PORYGON2: Verrouillage, Elecanon, Triplattaque, Soin
+BEAUTY VALERIE | 37 JUMPLUFF: Vampigraine, Poudre Dodo, Mega-Sangsue, Protection | 37 BELLOSSOM: Danse-Fleur, Poudre Dodo, Rayon Lune, Acide
+BEAUTY VALERIE/B | 41 JUMPLUFF: Vampigraine, Poudre Dodo, Mega-Sangsue, Protection | 41 BELLOSSOM: Danse-Fleur, Poudre Dodo, Rayon Lune, Acide
+BEAUTY VALERIE/C | 45 JUMPLUFF: Vampigraine, Poudre Dodo, Mega-Sangsue, Protection | 45 BELLOSSOM: Danse-Fleur, Poudre Dodo, Rayon Lune, Acide
+BEAUTY OLIVIA | 37 CORSOLA: Surf, Soin, Voile Miroir, Picanon | 37 JYNX: Grobisou, Psyko, Poinglace, Cauchemar
+BEAUTY OLIVIA/B | 41 CORSOLA: Surf, Soin, Voile Miroir, Pouv.Antique | 41 JYNX: Grobisou, Psyko, Poinglace, Cauchemar
+BEAUTY OLIVIA/C | 45 CORSOLA: Surf, Soin, Voile Miroir, Pouv.Antique | 45 JYNX: Grobisou, Psyko, Poinglace, Cauchemar
+POKEFANM DEREK1 | 37 RAICHU: Tonnerre, Vive-Attaque, Cage-Eclair, Reflet | 38 RAICHU: Tonnerre, Coud'Boue, Vive-Attaque, Cage-Eclair
+POKEFANM DEREK1/B | 41 RAICHU: Tonnerre, Vive-Attaque, Cage-Eclair, Reflet | 42 RAICHU: Tonnerre, Coud'Boue, Queue De Fer, Cage-Eclair
+POKEFANM DEREK1/C | 45 RAICHU: Tonnerre, Coud'Boue, Queue De Fer, Cage-Eclair | 46 RAICHU: Fatal-Foudre, Reflet, Coud'Boue, Vive-Attaque
+POKEFANF RUTH | 37 RAICHU: Tonnerre, Doux Baiser, Vive-Attaque, Reflet | 37 TOGETIC: Doux Baiser, Encore, Meteores, Rune Protect
+POKEFANF RUTH/B | 41 RAICHU: Tonnerre, Doux Baiser, Vive-Attaque, Reflet | 41 TOGETIC: Doux Baiser, Encore, Vol, Rune Protect
+POKEFANF RUTH/C | 45 RAICHU: Tonnerre, Doux Baiser, Vive-Attaque, Queue De Fer | 45 TOGETIC: Doux Baiser, Encore, Vol, Rune Protect
+SAILOR EUGENE | 37 POLIWRATH: Hypnose, Surf, Plaquage, Poinglace | 37 RATICATE: Croc Fatal, Croc De Mort, Vive-Attaque, Tunnel | 37 KINGLER: Ecrasement, Surf, Guillotine, Armure
+SAILOR EUGENE/B | 41 POLIWRATH: Hypnose, Surf, Plaquage, Poinglace | 41 RATICATE: Croc Fatal, Croc De Mort, Vive-Attaque, Tunnel | 41 KINGLER: Pince-Masse, Surf, Guillotine, Armure
+SAILOR EUGENE/C | 45 POLIWRATH: Hypnose, Surf, Sacrifice, Poinglace | 45 RATICATE: Croc Fatal, Croc De Mort, Vive-Attaque, Tunnel | 45 KINGLER: Pince-Masse, Surf, Guillotine, Armure
+PSYCHIC_T NORMAN | 37 SLOWBRO: Malediction, Surf, Choc Mental, Coup D'Boule | 38 SLOWBRO: Repli, Surf, Choc Mental, Malediction
+PSYCHIC_T NORMAN/B | 41 SLOWBRO: Malediction, Surf, Choc Mental, Coup D'Boule | 42 SLOWBRO: Repli, Surf, Choc Mental, Malediction
+PSYCHIC_T NORMAN/C | 45 SLOWKING: Malediction, Surf, Choc Mental, Amnesie | 46 SLOWBRO: Amnesie, Surf, Choc Mental, Repli
+POKEFANF JAIME | 37 PERSIAN: Hypnose, Morsure, Feinte, Ball'Ombre | 37 UMBREON: Onde Folie, Poursuite, Feinte, Charme
+POKEFANF JAIME/B | 41 PERSIAN: Hypnose, Morsure, Feinte, Ball'Ombre | 41 UMBREON: Onde Folie, Regard Noir, Feinte, Charme
+POKEFANF JAIME/C | 45 PERSIAN: Hypnose, Morsure, Feinte, Ball'Ombre | 45 UMBREON: Onde Folie, Regard Noir, Feinte, Charme
+GENTLEMAN ALFRED | 37 NOCTOWL: Hypnose, Cauchemar, Choc Mental, Protection | 37 RAPIDASH: Deflagration, Ecrasement, Hypnose, Double Pied
+GENTLEMAN ALFRED/B | 41 NOCTOWL: Hypnose, Cauchemar, Choc Mental, Protection | 41 RAPIDASH: Deflagration, Ecrasement, Hypnose, Double Pied
+GENTLEMAN ALFRED/C | 45 NOCTOWL: Hypnose, Cauchemar, Choc Mental, Protection | 45 RAPIDASH: Deflagration, Ecrasement, Hypnose, Double Pied
+SAILOR HUEY1 | 37 POLIWRATH: Danse Pluie, Surf, Hypnose, Plaquage | 37 TENTACRUEL: Surf, Bomb-Beurk, Ligotage, Onde Boreale
+SAILOR HUEY1/B | 41 POLIWRATH: Danse Pluie, Surf, Hypnose, Plaquage | 41 TENTACRUEL: Surf, Bomb-Beurk, Ligotage, Onde Boreale
+SAILOR HUEY1/C | 45 POLIWRATH: Danse Pluie, Surf, Hypnose, Sacrifice | 45 TENTACRUEL: Surf, Bomb-Beurk, Ligotage, Onde Boreale
+BIRD_KEEPER THEO | 37 MURKROW: Bec Vrille, Feinte, Poursuite, Tenebres | 37 FEAROW: Bec Vrille, Triplattaque, Vive-Attaque, Coud'Boue | 38 PIDGEOT: Cru-Aile, Vive-Attaque, Jet De Sable, Retour
+BIRD_KEEPER THEO/B | 41 MURKROW: Bec Vrille, Feinte, Poursuite, Tenebres | 41 FEAROW: Bec Vrille, Triplattaque, Vive-Attaque, Coud'Boue | 42 PIDGEOT: Vol, Vive-Attaque, Jet De Sable, Retour
+BIRD_KEEPER THEO/C | 45 MURKROW: Bec Vrille, Feinte, Poursuite, Tenebres | 45 FEAROW: Bec Vrille, Triplattaque, Vive-Attaque, Coud'Boue | 46 PIDGEOT: Vol, Vive-Attaque, Jet De Sable, Retour
+GENTLEMAN PRESTON | 37 NINETALES: Lance-Flamme, Onde Folie, Rune Protect, Hypnose | 38 ARCANINE: Roue De Feu, Machouille, Plaquage, Groz'Yeux
+GENTLEMAN PRESTON/B | 41 NINETALES: Lance-Flamme, Onde Folie, Rune Protect, Hypnose | 42 ARCANINE: Roue De Feu, Machouille, Plaquage, Hate
+GENTLEMAN PRESTON/C | 45 NINETALES: Lance-Flamme, Onde Folie, Rune Protect, Hypnose | 46 ARCANINE: Roue De Feu, Machouille, Plaquage, Hate
+SAILOR TERRELL | 37 LAPRAS: Laser Glace, Surf, Plaquage, Onde Folie | 38 POLIWRATH: Hypnose, Surf, Cognobidon, Plaquage
+SAILOR TERRELL/B | 41 LAPRAS: Laser Glace, Surf, Plaquage, Onde Folie | 42 POLIWRATH: Hypnose, Surf, Cognobidon, Plaquage
+SAILOR TERRELL/C | 45 LAPRAS: Laser Glace, Surf, Plaquage, Onde Folie | 46 POLIWRATH: Hypnose, Cognobidon, Sacrifice, Surf
+LASS CONNIE1 | 37 AZUMARILL: Boul'Armure, Roulade, Surf, Damocles | 37 RAPIDASH: Danseflamme, Ecrasement, Belier, Vive-Attaque
+LASS CONNIE1/B | 41 AZUMARILL: Boul'Armure, Roulade, Surf, Damocles | 41 RAPIDASH: Danseflamme, Ecrasement, Hate, Vive-Attaque
+LASS CONNIE1/C | 45 AZUMARILL: Boul'Armure, Roulade, Surf, Damocles | 45 RAPIDASH: Danseflamme, Ecrasement, Hate, Vive-Attaque
+SAILOR KENT | 37 KINGLER: Ecrasement, Guillotine, Abri, Surf | 37 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair
+SAILOR KENT/B | 41 KINGLER: Pince-Masse, Guillotine, Abri, Surf | 41 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair
+SAILOR KENT/C | 45 KINGLER: Pince-Masse, Guillotine, Abri, Surf | 45 LANTURN: Surf, Etincelle, Onde Folie, Cage-Eclair
+BIRD_KEEPER DENIS | 37 DODRIO: Bec Vrille, Triplattaque, Hate, Fleau | 37 MURKROW: Feinte, Poursuite, Tenebres, Bec Vrille | 38 FEAROW: Bec Vrille, Triplattaque, Vive-Attaque, Feinte
+BIRD_KEEPER DENIS/B | 41 DODRIO: Bec Vrille, Triplattaque, Hate, Fleau | 41 MURKROW: Feinte, Poursuite, Tenebres, Bec Vrille | 42 FEAROW: Bec Vrille, Triplattaque, Vive-Attaque, Hate
+BIRD_KEEPER DENIS/C | 45 DODRIO: Bec Vrille, Triplattaque, Hate, Fleau | 45 MURKROW: Feinte, Poursuite, Tenebres, Bec Vrille | 46 FEAROW: Bec Vrille, Triplattaque, Vive-Attaque, Hate
+SAILOR ERNEST | 37 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Puissance | 37 POLIWRATH: Hypnose, Surf, Plaquage, Poinglace | 37 QUAGSIRE: Seisme, Surf, Amnesie, Plaquage
+SAILOR ERNEST/B | 41 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Dynamopoing | 41 POLIWRATH: Hypnose, Surf, Plaquage, Poinglace | 41 QUAGSIRE: Seisme, Surf, Amnesie, Plaquage
+SAILOR ERNEST/C | 45 MACHAMP: Coup-Croix, Frappe Atlas, Poing De Feu, Dynamopoing | 45 POLIWRATH: Hypnose, Surf, Sacrifice, Plaquage | 45 QUAGSIRE: Seisme, Surf, Amnesie, Plaquage

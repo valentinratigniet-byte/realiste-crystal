@@ -1,0 +1,18 @@
+# Zone 1 : du rival de Ville Griotte à Albert (validée par Valentin le 21/12)
+RIVAL1 RIVAL1_1_CHIKORITA | 6 PIDGEY: Charge, Jet de Sable, Poursuite, Coud'Boue | 8 CHIKORITA: Tranch'Herbe, Vampigraine, Charge, Rugissement
+RIVAL1 RIVAL1_1_CYNDAQUIL | 6 PIDGEY: Charge, Jet de Sable, Poursuite, Coud'Boue | 8 CYNDAQUIL: Vive-Attaque, Charge, Brouillard, Groz'Yeux
+RIVAL1 RIVAL1_1_TOTODILE | 6 PIDGEY: Charge, Jet de Sable, Poursuite, Coud'Boue | 8 TOTODILE: Griffe, Frénésie, Pouv.Antique, Groz'Yeux
+YOUNGSTER JOEY1 | 7 RATTATA: Vive-Attaque, Morsure, Mimi-Queue, Charge | 5 SENTRET: Charge, Boul'Armure, Poursuite
+YOUNGSTER MIKEY | 7 PIDGEY: Charge, Jet de Sable, Feinte, Coud'Boue | 5 RATTATA: Charge, Mimi-Queue, Morsure
+BUG_CATCHER DON | 6 CATERPIE: Charge, Sécrétion | 6 WEEDLE: Dard-Venin, Sécrétion
+BUG_CATCHER WADE1 | 6 CATERPIE: Charge, Sécrétion | 6 WEEDLE: Dard-Venin, Sécrétion | 7 METAPOD: Armure, Charge, Sécrétion | 7 KAKUNA: Armure, Dard-Venin, Sécrétion
+SAGE CHOW | 8 BELLSPROUT: Fouet Lianes, Vampirisme, Synthèse, Croissance | 8 BELLSPROUT: Fouet Lianes, Encore, Croissance, Vampirisme
+SAGE NICO | 8 BELLSPROUT: Fouet Lianes, Synthèse, Croissance, Vampirisme | 8 SENTRET: Charge, Poursuite, Boul'Armure, Contre
+SAGE EDMOND | 8 BELLSPROUT: Fouet Lianes, Croissance, Protection, Vampirisme | 8 RATTATA: Vive-Attaque, Morsure, Mimi-Queue, Charge
+SAGE JIN | 9 BELLSPROUT: Fouet Lianes, Vampirisme, Synthèse, Croissance | 9 BELLSPROUT: Fouet Lianes, Encore, Croissance, Protection | 9 GASTLY: Léchouille, Hypnose, Dépit, Vague Psy
+SAGE TROY | 9 BELLSPROUT: Fouet Lianes, Vampirisme, Croissance, Encore | 9 HOOTHOOT: Charge, Clairvoyance, Feinte, Ultrason | 9 LEDYBA: Charge, Ultrason, Rafale Psy, Mur Lumière
+SAGE NEAL | 10 BELLSPROUT: Fouet Lianes, Vampirisme, Synthèse, Croissance | 10 SPINARAK: Dard-Venin, Grimace, Rafale Psy, Sécrétion
+SAGE LI | 11 BELLSPROUT: Fouet Lianes, Croissance, Synthèse, Vampirisme | 11 BEEDRILL: Furie, Dard-Venin, Armure, Sécrétion | 11 BUTTERFREE: Choc Mental, Charge, Armure, Sécrétion | 11 ZUBAT: Vampirisme, Ultrason, Feinte, Vive-Attaque
+BIRD_KEEPER ROD | 11 PIDGEY: Tornade, Jet de Sable, Feinte, Coud'Boue | 11 PIDGEY: Tornade, Poursuite, Charge, Jet de Sable
+BIRD_KEEPER ABE | 11 SPEAROW: Picpic, Groz'Yeux, Vive-Attaque, Feinte | 11 ZUBAT: Vampirisme, Ultrason, Vive-Attaque, Feinte
+FALKNER FALKNER1 | 13 PIDGEY: Cru-Aile, Coud'Boue, Jet de Sable, Feinte | 13 HOOTHOOT: Cru-Aile, Feinte, Ultrason, Clairvoyance | 13 NATU: Ténèbres, Picpic, Vive-Attaque, Feinte | 13 ZUBAT: Morsure, Vampirisme, Ultrason, Vive-Attaque | 13 SPEAROW: Furie, Vive-Attaque, Feinte, Groz'Yeux | 16 PIDGEOTTO: Cru-Aile, Coud'Boue, Feinte, Jet de Sable

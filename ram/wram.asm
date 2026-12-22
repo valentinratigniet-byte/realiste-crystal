@@ -612,6 +612,9 @@ wSomeoneIsRampaging:: db
 
 wPlayerJustGotFrozen:: db
 wEnemyJustGotFrozen:: db
+wRealisteSwitchedOut:: db ; Réaliste : Pokémon adverses déjà retirés par l'IA (bit 0 = 1er de l'équipe)
+wRealisteBestDamage:: dw ; Réaliste : meilleurs dégâts (choix du remplaçant)
+wRealisteSavedMove:: ds MOVE_LENGTH ; Réaliste : sauvegarde de wPlayerMoveStruct (menace)
 wBattleEnd::
 
 
@@ -3246,7 +3249,10 @@ wKenjiFightCount::   db ; unreferenced
 wParryFightCount::   db
 wErinFightCount::    db
 
-	ds 100
+; Réaliste Crystal (Nuzlocke) : zones où la première rencontre a déjà eu lieu, et droit de capture du combat en cours
+wRealisteZones:: flag_array NUM_LANDMARKS
+wRealisteCatchAllowed:: db
+	ds 100 - (NUM_LANDMARKS + 7) / 8 - 1
 
 wEventFlags:: flag_array NUM_EVENTS
 
@@ -3746,3 +3752,4 @@ wWindowStack:: ds $1000 - 1
 wWindowStackBottom:: ds 1
 
 ENDSECTION
+

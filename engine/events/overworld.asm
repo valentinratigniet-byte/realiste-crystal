@@ -1474,6 +1474,7 @@ FishFunction:
 	ld [wTempWildMonSpecies], a
 	ld a, e
 	ld [wCurPartyLevel], a
+	farcall RealisteWildZoneBonus ; Réaliste : +4 niveaux par badge en zones 5-7
 	ld a, BATTLETYPE_FISH
 	ld [wBattleType], a
 	ld a, $2

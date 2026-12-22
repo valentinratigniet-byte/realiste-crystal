@@ -836,6 +836,10 @@ TMHMSubmenu:
 	dw .Quit
 
 .Use:
+	farcall CheckItemPocket ; Réaliste : aucun objet en combat, sauf les Balls
+	ld a, [wItemAttributeValue]
+	cp BALL
+	jr nz, .Oak
 	farcall CheckItemContext
 	ld a, [wItemAttributeValue]
 	ld hl, .ItemFunctionJumptable

@@ -3238,6 +3238,14 @@ AddBattleParticipant:
 	predef_jump SmallFarFlagAction
 
 FindMonInOTPartyToSwitchIntoBattle:
+; Réaliste : le remplaçant qui fait le plus de dégâts au Pokémon du joueur (RealisteBestReplacement)
+	farcall RealisteBestReplacement
+	ld a, [wEnemyAISwitchScore]
+	cp $ff
+	jr z, .vanilla
+	ld b, a
+	ret
+.vanilla
 	ld b, -1
 	ld a, %000001
 	ld [wEnemyEffectivenessVsPlayerMons], a
@@ -3470,9 +3478,7 @@ CheckWhetherToAskSwitch:
 	ld a, [wLinkMode]
 	and a
 	jp nz, .return_nc
-	ld a, [wOptions]
-	bit BATTLE_SHIFT, a
-	jr nz, .return_nc
+	jp .return_nc ; Réaliste : mode défini forcé
 	ld a, [wCurPartyMon]
 	push af
 	ld a, [wCurBattleMon]
@@ -7015,6 +7021,18 @@ GiveExperiencePoints:
 	pop bc
 	jp z, .next_mon
 
+; Réaliste Crystal : pas d'expérience au-delà de la limite de niveau
+	push bc
+	ld hl, MON_LEVEL
+	add hl, bc
+	ld a, [hl]
+	push af
+	farcall RealisteLevelCap ; limite dans b
+	pop af
+	cp b
+	pop bc
+	jp nc, .next_mon
+
 ; give stat exp
 	ld hl, MON_STAT_EXP + 1
 	add hl, bc
@@ -8183,6 +8201,7 @@ InitEnemyTrainer:
 InitEnemyWildmon:
 	ld a, WILD_BATTLE
 	ld [wBattleMode], a
+	farcall RealisteZoneCheck
 	farcall StubbedTrainerRankings_WildBattles
 	call LoadEnemyMon
 	ld hl, wEnemyMonMoves

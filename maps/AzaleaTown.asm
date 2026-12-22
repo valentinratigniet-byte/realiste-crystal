@@ -100,6 +100,7 @@ AzaleaTownRivalBattleScript:
 	applymovement AZALEATOWN_RIVAL, AzaleaTownRivalBattleExitMovement
 	playsound SFX_EXIT_BUILDING
 	disappear AZALEATOWN_RIVAL
+	setevent EVENT_REALISTE_BEAT_RIVAL2
 	setscene SCENE_AZALEATOWN_NOOP
 	waitsfx
 	playmapmusic

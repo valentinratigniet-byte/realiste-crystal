@@ -54,6 +54,18 @@ DEF NUM_MAP_PALETTES EQU const_value
 	const FISHGROUP_QWILFISH
 	const FISHGROUP_REMORAID
 	const FISHGROUP_QWILFISH_NO_SWARM
+	const FISHGROUP_R_SEA ; Réaliste
+	const FISHGROUP_R_FRESH ; Réaliste
+	const FISHGROUP_R_ROUTE32 ; Réaliste
+	const FISHGROUP_R_ZONE3 ; Réaliste
+	const FISHGROUP_R_ZONE4 ; Réaliste
+	const FISHGROUP_R_Z5_SEA ; Réaliste
+	const FISHGROUP_R_Z5_FRESH ; Réaliste
+	const FISHGROUP_R_Z9_SEA ; Réaliste
+	const FISHGROUP_R_Z9_FRESH ; Réaliste
+	const FISHGROUP_R_KANTO_SEA ; Réaliste
+	const FISHGROUP_R_KANTO_FRESH ; Réaliste
+	const FISHGROUP_R_SILVER ; Réaliste
 DEF NUM_FISHGROUPS EQU const_value - 1
 
 ; wMapConnections

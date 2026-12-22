@@ -50,6 +50,10 @@ BrunoScript_Battle:
 	closetext
 	winlosstext BrunoScript_BrunoBeatenText, 0
 	loadtrainer BRUNO, BRUNO1
+	checkevent EVENT_REALISTE_BEAT_RED ; Réaliste : niveau 100 après Red
+	iffalse .RealisteE4First
+	loadtrainer BRUNO, BRUNO2
+.RealisteE4First:
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_BEAT_ELITE_4_BRUNO

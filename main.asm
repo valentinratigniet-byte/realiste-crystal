@@ -147,11 +147,22 @@ SECTION "Effect Commands", ROMX
 INCLUDE "engine/battle/effect_commands.asm"
 
 
-SECTION "Enemy Trainers", ROMX
+SECTION "Enemy Trainers AI", ROMX ; Réaliste : séparé pour laisser la place aux équipes A/B/C
 
 INCLUDE "engine/battle/ai/items.asm"
 INCLUDE "engine/battle/ai/scoring.asm"
-INCLUDE "engine/battle/read_trainer_attributes.asm"
+INCLUDE "engine/battle/read_trainer_attributes.asm" ; Réaliste : avec l'IA, qui lit TrainerClassAttributes dans sa banque
+
+
+SECTION "Realiste Trainer Parties", ROMX ; Réaliste : équipes B/C (zones 5-7)
+
+RealisteParties:
+INCLUDE "data/trainers/realiste_parties.asm"
+INCLUDE "engine/battle/realiste_variant.asm"
+
+
+SECTION "Enemy Trainers", ROMX
+
 INCLUDE "engine/battle/read_trainer_party.asm"
 
 

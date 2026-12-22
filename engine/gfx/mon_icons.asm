@@ -1,6 +1,7 @@
 LoadOverworldMonIcon:
 	ld a, e
 	call ReadMonMenuIcon
+	ld [wCurIcon], a
 	ld l, a
 	ld h, 0
 	add hl, hl
@@ -9,8 +10,93 @@ LoadOverworldMonIcon:
 	ld a, [hli]
 	ld e, a
 	ld d, [hl]
-	ld b, BANK(Icons)
-	ld c, 8
+	jp GetIconBank
+
+; Réaliste : couleurs des icônes par espèce (repris de Crystal Legacy)
+LoadPartyMenuMonIconColors:
+; colore les 4 sprites de l'icône n° [hObjectStructIndex] du menu d'équipe
+	push hl
+	push de
+	push bc
+	push af
+	ld a, [wCurPartyMon]
+	push af
+	ld a, [wCurPartySpecies]
+	push af
+	ldh a, [hObjectStructIndex]
+	ld [wCurPartyMon], a
+	ld e, a
+	ld d, 0
+	ld hl, wPartySpecies
+	add hl, de
+	ld a, [hl]
+	ld [wCurPartySpecies], a
+	ld a, MON_DVS
+	call GetPartyParamLocation
+	call GetMenuMonIconPalette
+	ldh a, [hObjectStructIndex]
+	swap a
+	ld c, a
+	ld b, 0
+	ld hl, wShadowOAMSprite00Attributes
+	add hl, bc
+	jr _ApplyMenuMonIconColor
+
+SetMenuMonIconColor:
+; colore l'icône du sprite 0 ; hl = DVs, espèce dans wTempIconSpecies
+	push hl
+	push de
+	push bc
+	push af
+	ld a, [wCurPartyMon]
+	push af
+	ld a, [wCurPartySpecies]
+	push af
+	ld a, [wTempIconSpecies]
+	ld [wCurPartySpecies], a
+	call GetMenuMonIconPalette
+	ld hl, wShadowOAMSprite00Attributes
+	; fallthrough
+
+_ApplyMenuMonIconColor:
+	ld a, e
+	ld c, 4
+	ld de, 4
+.loop
+	ld [hl], a
+	add hl, de
+	dec c
+	jr nz, .loop
+	pop af
+	ld [wCurPartySpecies], a
+	pop af
+	ld [wCurPartyMon], a
+	pop af
+	pop bc
+	pop de
+	pop hl
+	ret
+
+GetMenuMonIconPalette:
+; hl = DVs ; renvoie e = palette (PAL_ICON_*) de wCurPartySpecies
+	ld c, l
+	ld b, h
+	farcall CheckShininess
+	push af
+	ld a, [wCurPartySpecies]
+	dec a
+	ld c, a
+	ld b, 0
+	ld hl, MonMenuIconPals
+	add hl, bc
+	ld e, [hl]
+	pop af
+	ld a, e
+	jr c, .shiny
+	swap a
+.shiny
+	and $f
+	ld e, a
 	ret
 
 LoadMenuMonIcon:
@@ -152,6 +238,7 @@ PartyMenu_InitAnimatedMonIcon:
 	ret
 
 InitPartyMenuIcon:
+	call LoadPartyMenuMonIconColors
 	ld a, [wCurIconTile]
 	push af
 	ldh a, [hObjectStructIndex]
@@ -215,6 +302,8 @@ SetPartyMonIconAnimSpeed:
 	db $80 ; HP_RED
 
 NamingScreen_InitAnimatedMonIcon:
+	ld hl, wTempMonDVs
+	call SetMenuMonIconColor
 	ld a, [wTempIconSpecies]
 	call ReadMonMenuIcon
 	ld [wCurIcon], a
@@ -229,6 +318,9 @@ NamingScreen_InitAnimatedMonIcon:
 	ret
 
 MoveList_InitAnimatedMonIcon:
+	ld a, MON_DVS
+	call GetPartyParamLocation
+	call SetMenuMonIconColor
 	ld a, [wTempIconSpecies]
 	call ReadMonMenuIcon
 	ld [wCurIcon], a
@@ -255,6 +347,9 @@ Trade_LoadMonIconGFX:
 GetSpeciesIcon:
 ; Load species icon into VRAM at tile a
 	push de
+	ld a, MON_DVS
+	call GetPartyParamLocation
+	call SetMenuMonIconColor
 	ld a, [wTempIconSpecies]
 	call ReadMonMenuIcon
 	ld [wCurIcon], a
@@ -337,10 +432,19 @@ endr
 	ld d, [hl]
 	pop hl
 
-	lb bc, BANK(Icons), 8
+	call GetIconBank
 	call GetGFXUnlessMobile
 
 	pop hl
+	ret
+
+GetIconBank:
+; Réaliste : icônes réparties sur 2 banques
+	ld a, [wCurIcon]
+	cp ICON_MAGIKARP ; première icône de « Mon Icons 2 »
+	lb bc, BANK("Mon Icons 1"), 8
+	ret c
+	ld b, BANK("Mon Icons 2")
 	ret
 
 GetGFXUnlessMobile:
@@ -449,6 +553,8 @@ ReadMonMenuIcon:
 	ret
 
 INCLUDE "data/pokemon/menu_icons.asm"
+
+INCLUDE "data/pokemon/menu_icon_pals.asm"
 
 INCLUDE "data/icon_pointers.asm"
 

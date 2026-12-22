@@ -58,10 +58,18 @@ LancesRoomLanceScript:
 	winlosstext LanceBattleWinText, 0
 	setlasttalked LANCESROOM_LANCE
 	loadtrainer CHAMPION, LANCE
+	checkevent EVENT_REALISTE_BEAT_RED ; Réaliste : Peter au niveau 100 après Red
+	iffalse .RealisteLance1
+	loadtrainer CHAMPION, LANCE2
+.RealisteLance1:
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
 	setevent EVENT_BEAT_CHAMPION_LANCE
+	checkevent EVENT_REALISTE_BEAT_RED ; Réaliste : Ligue niveau 100 gagnée
+	iffalse .RealisteLeagueFirst
+	setevent EVENT_REALISTE_BEAT_LEAGUE100
+.RealisteLeagueFirst:
 	opentext
 	writetext LanceBattleAfterText
 	waitbutton

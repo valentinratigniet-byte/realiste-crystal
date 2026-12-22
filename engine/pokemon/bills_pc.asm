@@ -155,6 +155,8 @@ BillsPCDepositJumptable:
 BillsPCDepositFuncDeposit:
 	call BillsPC_CheckMail_PreventBlackout
 	jp c, BillsPCDepositFuncCancel
+	call BillsPC_NoFaintedToBox
+	jp c, BillsPCDepositFuncCancel
 	call DepositPokemon
 	jr c, .box_full
 	ld a, $0
@@ -661,6 +663,8 @@ _MovePKMNWithoutMail:
 
 .Move:
 	call BillsPC_CheckMail_PreventBlackout
+	jp c, .Cancel
+	call BillsPC_NoFaintedToBox
 	jp c, .Cancel
 	ld a, [wBillsPC_ScrollPosition]
 	ld [wBillsPC_BackupScrollPosition], a
@@ -1631,6 +1635,30 @@ BillsPC_CheckMail_PreventBlackout:
 	scf
 	ret
 
+BillsPC_NoFaintedToBox:
+; Réaliste Crystal (Nuzlocke) : un Pokémon K.O. de l'équipe ne va pas au PC (il en ressortirait soigné).
+	ld a, [wBillsPC_LoadedBox]
+	and a
+	ret nz ; pas l'équipe
+	ld a, [wBillsPC_CursorPosition]
+	ld hl, wBillsPC_ScrollPosition
+	add [hl]
+	ld hl, wPartyMon1HP
+	ld bc, PARTYMON_STRUCT_LENGTH
+	call AddNTimes
+	ld a, [hli]
+	or [hl]
+	ret nz ; carry nul : vivant
+	ld de, PCString_Fainted
+	call BillsPC_PlaceString
+	ld de, SFX_WRONG
+	call WaitPlaySFX
+	call WaitSFX
+	ld c, 50
+	call DelayFrames
+	scf
+	ret
+
 BillsPC_IsMonAnEgg:
 	ld a, [wCurPartySpecies]
 	cp EGG
@@ -2214,6 +2242,7 @@ PCString_Got: db " obtenu!@"
 PCString_Non: db "Non@" ; unreferenced
 PCString_BoxFull: db "BOITE pleine.@"
 PCString_PartyFull: db "EQUIPE pleine!@"
+PCString_Fainted: db "#MON K.O.!@"
 PCString_NoReleasingEGGS: db "Impos. jeter OEUFS@"
 
 _ChangeBox:

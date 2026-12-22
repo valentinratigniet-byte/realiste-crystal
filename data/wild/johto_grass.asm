@@ -2,63 +2,63 @@
 
 JohtoGrassWildMons:
 
-	def_grass_wildmons SPROUT_TOWER_2F
+	def_grass_wildmons SPROUT_TOWER_2F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 3, RATTATA
-	db 4, RATTATA
-	db 5, RATTATA
-	db 3, RATTATA
-	db 6, RATTATA
-	db 5, RATTATA
-	db 5, RATTATA
+	db 7, RATTATA
+	db 7, GASTLY
+	db 7, RATTATA
+	db 7, NATU
+	db 7, GASTLY
+	db 7, ABRA
+	db 7, NATU
 	; day
-	db 3, RATTATA
-	db 4, RATTATA
-	db 5, RATTATA
-	db 3, RATTATA
-	db 6, RATTATA
-	db 5, RATTATA
-	db 5, RATTATA
+	db 7, RATTATA
+	db 7, GASTLY
+	db 7, RATTATA
+	db 7, NATU
+	db 7, GASTLY
+	db 7, ABRA
+	db 7, NATU
 	; nite
-	db 3, GASTLY
-	db 4, GASTLY
-	db 5, GASTLY
-	db 3, RATTATA
-	db 6, GASTLY
-	db 5, RATTATA
-	db 5, RATTATA
+	db 7, RATTATA
+	db 7, GASTLY
+	db 7, RATTATA
+	db 7, NATU
+	db 7, GASTLY
+	db 7, ABRA
+	db 7, MISDREAVUS
 	end_grass_wildmons
 
-	def_grass_wildmons SPROUT_TOWER_3F
+	def_grass_wildmons SPROUT_TOWER_3F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 3, RATTATA
-	db 4, RATTATA
-	db 5, RATTATA
-	db 3, RATTATA
-	db 6, RATTATA
-	db 5, RATTATA
-	db 5, RATTATA
+	db 7, RATTATA
+	db 7, GASTLY
+	db 7, RATTATA
+	db 7, NATU
+	db 7, GASTLY
+	db 7, ABRA
+	db 7, NATU
 	; day
-	db 3, RATTATA
-	db 4, RATTATA
-	db 5, RATTATA
-	db 3, RATTATA
-	db 6, RATTATA
-	db 5, RATTATA
-	db 5, RATTATA
+	db 7, RATTATA
+	db 7, GASTLY
+	db 7, RATTATA
+	db 7, NATU
+	db 7, GASTLY
+	db 7, ABRA
+	db 7, NATU
 	; nite
-	db 3, GASTLY
-	db 4, GASTLY
-	db 5, GASTLY
-	db 3, RATTATA
-	db 6, GASTLY
-	db 5, RATTATA
-	db 5, RATTATA
+	db 7, RATTATA
+	db 7, GASTLY
+	db 7, RATTATA
+	db 7, NATU
+	db 7, GASTLY
+	db 7, ABRA
+	db 7, MISDREAVUS
 	end_grass_wildmons
 
-	def_grass_wildmons TIN_TOWER_2F
+	def_grass_wildmons TIN_TOWER_2F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
 	db 20, RATTATA
@@ -66,7 +66,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, IVYSAUR ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; day
 	db 20, RATTATA
@@ -74,7 +74,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, IVYSAUR ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; nite
 	db 20, GASTLY
@@ -82,11 +82,11 @@ JohtoGrassWildMons:
 	db 22, GASTLY
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, IVYSAUR ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	end_grass_wildmons
 
-	def_grass_wildmons TIN_TOWER_3F
+	def_grass_wildmons TIN_TOWER_3F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
 	db 20, RATTATA
@@ -94,7 +94,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, CHARMELEON ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; day
 	db 20, RATTATA
@@ -102,7 +102,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, CHARMELEON ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; nite
 	db 20, GASTLY
@@ -110,11 +110,11 @@ JohtoGrassWildMons:
 	db 22, GASTLY
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, CHARMELEON ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	end_grass_wildmons
 
-	def_grass_wildmons TIN_TOWER_4F
+	def_grass_wildmons TIN_TOWER_4F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
 	db 20, RATTATA
@@ -122,7 +122,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, WARTORTLE ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; day
 	db 20, RATTATA
@@ -130,7 +130,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, WARTORTLE ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; nite
 	db 20, GASTLY
@@ -138,11 +138,11 @@ JohtoGrassWildMons:
 	db 22, GASTLY
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, WARTORTLE ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	end_grass_wildmons
 
-	def_grass_wildmons TIN_TOWER_5F
+	def_grass_wildmons TIN_TOWER_5F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
 	db 20, RATTATA
@@ -150,7 +150,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, KADABRA ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; day
 	db 20, RATTATA
@@ -158,7 +158,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, KADABRA ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; nite
 	db 20, GASTLY
@@ -166,11 +166,11 @@ JohtoGrassWildMons:
 	db 22, GASTLY
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, KADABRA ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	end_grass_wildmons
 
-	def_grass_wildmons TIN_TOWER_6F
+	def_grass_wildmons TIN_TOWER_6F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
 	db 20, RATTATA
@@ -178,7 +178,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, PORYGON ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; day
 	db 20, RATTATA
@@ -186,7 +186,7 @@ JohtoGrassWildMons:
 	db 22, RATTATA
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, PORYGON ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	; nite
 	db 20, GASTLY
@@ -194,7 +194,7 @@ JohtoGrassWildMons:
 	db 22, GASTLY
 	db 22, RATTATA
 	db 23, RATTATA
-	db 24, RATTATA
+	db 24, PORYGON ; Réaliste : trouvable (était RATTATA)
 	db 24, RATTATA
 	end_grass_wildmons
 
@@ -282,200 +282,200 @@ JohtoGrassWildMons:
 	db 24, RATTATA
 	end_grass_wildmons
 
-	def_grass_wildmons BURNED_TOWER_1F
+	def_grass_wildmons BURNED_TOWER_1F ; Réaliste
 	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
 	; morn
-	db 13, RATTATA
-	db 14, KOFFING
-	db 15, RATTATA
-	db 14, ZUBAT
-	db 15, RATTATA
-	db 15, RATICATE
-	db 15, RATICATE
+	db 27, RATICATE
+	db 27, KOFFING
+	db 27, GOLBAT
+	db 27, MAGBY
+	db 27, SLUGMA
+	db 27, HAUNTER ; Réaliste : trouvable (était GASTLY)
+	db 28, WEEZING
 	; day
-	db 13, RATTATA
-	db 14, KOFFING
-	db 15, RATTATA
-	db 14, ZUBAT
-	db 15, RATTATA
-	db 15, RATICATE
-	db 15, RATICATE
+	db 27, RATICATE
+	db 27, KOFFING
+	db 27, GOLBAT
+	db 27, MAGBY
+	db 27, SLUGMA
+	db 27, HAUNTER ; Réaliste : trouvable (était GASTLY)
+	db 28, WEEZING
 	; nite
-	db 13, RATTATA
-	db 14, KOFFING
-	db 15, RATTATA
-	db 14, ZUBAT
-	db 15, RATTATA
-	db 15, RATICATE
-	db 15, RATICATE
+	db 27, RATICATE
+	db 27, KOFFING
+	db 27, GOLBAT
+	db 27, MAGBY
+	db 27, SLUGMA
+	db 27, HAUNTER ; Réaliste : trouvable (était GASTLY)
+	db 28, WEEZING
 	end_grass_wildmons
 
-	def_grass_wildmons BURNED_TOWER_B1F
+	def_grass_wildmons BURNED_TOWER_B1F ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 14, RATTATA
-	db 14, KOFFING
-	db 16, KOFFING
-	db 15, ZUBAT
-	db 12, KOFFING
-	db 16, KOFFING
-	db 16, WEEZING
+	db 27, KOFFING
+	db 27, SLUGMA
+	db 27, RATICATE
+	db 27, GOLBAT
+	db 27, MAGBY
+	db 27, GASTLY
+	db 28, WEEZING
 	; day
-	db 14, RATTATA
-	db 14, KOFFING
-	db 16, KOFFING
-	db 15, ZUBAT
-	db 12, KOFFING
-	db 16, KOFFING
-	db 16, WEEZING
+	db 27, KOFFING
+	db 27, SLUGMA
+	db 27, RATICATE
+	db 27, GOLBAT
+	db 27, MAGBY
+	db 27, GASTLY
+	db 28, WEEZING
 	; nite
-	db 14, RATTATA
-	db 14, KOFFING
-	db 16, KOFFING
-	db 15, ZUBAT
-	db 12, KOFFING
-	db 16, KOFFING
-	db 16, WEEZING
+	db 27, KOFFING
+	db 27, SLUGMA
+	db 27, RATICATE
+	db 27, GOLBAT
+	db 27, MAGBY
+	db 27, GASTLY
+	db 28, WEEZING
 	end_grass_wildmons
 
-	def_grass_wildmons NATIONAL_PARK
+	def_grass_wildmons NATIONAL_PARK ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 12, NIDORAN_M
-	db 12, NIDORAN_F
-	db 14, LEDYBA
-	db 13, PIDGEY
-	db 10, CATERPIE
-	db 10, WEEDLE
-	db 10, WEEDLE
+	db 23, SUNKERN
+	db 23, LEDIAN
+	db 23, NIDORINO
+	db 23, NIDORINA
+	db 23, PIDGEOTTO
+	db 23, BAYLEEF ; Réaliste : trouvable (était SUNKERN)
+	db 24, SCYTHER
 	; day
-	db 12, NIDORAN_F
-	db 12, NIDORAN_M
-	db 14, SUNKERN
-	db 13, PIDGEY
-	db 10, CATERPIE
-	db 10, WEEDLE
-	db 10, WEEDLE
+	db 23, SUNKERN
+	db 23, LEDIAN
+	db 23, NIDORINO
+	db 23, NIDORINA
+	db 23, PIDGEOTTO
+	db 23, BAYLEEF ; Réaliste : trouvable (était SUNKERN)
+	db 24, SCYTHER
 	; nite
-	db 12, PSYDUCK
-	db 13, HOOTHOOT
-	db 14, SPINARAK
-	db 15, HOOTHOOT
-	db 10, VENONAT
-	db 12, VENONAT
-	db 12, VENONAT
+	db 23, ARIADOS
+	db 23, VENONAT
+	db 23, MURKROW
+	db 23, NIDORINO
+	db 23, NIDORINA
+	db 23, BAYLEEF ; Réaliste : trouvable (était ARIADOS)
+	db 24, PINSIR
 	end_grass_wildmons
 
-	def_grass_wildmons RUINS_OF_ALPH_OUTSIDE
+	def_grass_wildmons RUINS_OF_ALPH_OUTSIDE ; Réaliste
 	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
 	; morn
-	db 20, NATU
-	db 22, NATU
-	db 18, NATU
-	db 24, NATU
-	db 20, SMEARGLE
-	db 22, SMEARGLE
-	db 22, SMEARGLE
+	db 12, NATU
+	db 12, SMEARGLE
+	db 12, WOOPER
+	db 12, NATU
+	db 12, TOGEPI ; Réaliste : trouvable (était SMEARGLE)
+	db 12, OMANYTE
+	db 13, KABUTO
 	; day
-	db 20, NATU
-	db 22, NATU
-	db 18, NATU
-	db 24, NATU
-	db 20, SMEARGLE
-	db 22, SMEARGLE
-	db 22, SMEARGLE
+	db 12, NATU
+	db 12, SMEARGLE
+	db 12, WOOPER
+	db 12, NATU
+	db 12, TOGEPI ; Réaliste : trouvable (était SMEARGLE)
+	db 12, OMANYTE
+	db 13, KABUTO
 	; nite
-	db 20, NATU
-	db 22, NATU
-	db 18, NATU
-	db 24, NATU
-	db 22, WOOPER
-	db 22, QUAGSIRE
-	db 22, QUAGSIRE
+	db 12, NATU
+	db 12, SMEARGLE
+	db 12, WOOPER
+	db 12, NATU
+	db 12, TOGEPI ; Réaliste : trouvable (était SMEARGLE)
+	db 12, KABUTO
+	db 13, OMANYTE
 	end_grass_wildmons
 
-	def_grass_wildmons RUINS_OF_ALPH_INNER_CHAMBER
+	def_grass_wildmons RUINS_OF_ALPH_INNER_CHAMBER ; Réaliste : Zarbi niveau 12 (zone 2)
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
 	; day
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
 	; nite
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
-	db 5, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
+	db 12, UNOWN
 	end_grass_wildmons
 
-	def_grass_wildmons UNION_CAVE_1F
+	def_grass_wildmons UNION_CAVE_1F ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 6, GEODUDE
-	db 6, SANDSHREW
-	db 5, ZUBAT
-	db 4, RATTATA
-	db 7, ZUBAT
-	db 6, ONIX
-	db 6, ONIX
+	db 14, GEODUDE
+	db 14, SANDSHREW
+	db 14, ZUBAT
+	db 14, CUBONE
+	db 14, ONIX
+	db 14, DIGLETT
+	db 14, KOFFING
 	; day
-	db 6, GEODUDE
-	db 6, SANDSHREW
-	db 5, ZUBAT
-	db 4, RATTATA
-	db 7, ZUBAT
-	db 6, ONIX
-	db 6, ONIX
+	db 14, GEODUDE
+	db 14, SANDSHREW
+	db 14, ZUBAT
+	db 14, CUBONE
+	db 14, ONIX
+	db 14, DIGLETT
+	db 14, KOFFING
 	; nite
-	db 6, GEODUDE
-	db 6, RATTATA
-	db 5, WOOPER
-	db 4, RATTATA
-	db 7, ZUBAT
-	db 6, ONIX
-	db 6, ONIX
+	db 14, GEODUDE
+	db 14, SANDSHREW
+	db 14, ZUBAT
+	db 14, CUBONE
+	db 14, ONIX
+	db 14, DIGLETT
+	db 14, KOFFING
 	end_grass_wildmons
 
-	def_grass_wildmons UNION_CAVE_B1F
+	def_grass_wildmons UNION_CAVE_B1F ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 8, GEODUDE
-	db 6, ZUBAT
-	db 8, ZUBAT
-	db 8, ONIX
-	db 6, RATTATA
-	db 8, RATTATA
-	db 8, RATTATA
+	db 14, GEODUDE
+	db 14, SANDSHREW
+	db 14, ZUBAT
+	db 14, CUBONE
+	db 14, ONIX
+	db 14, DIGLETT
+	db 14, KOFFING
 	; day
-	db 8, GEODUDE
-	db 6, ZUBAT
-	db 8, ZUBAT
-	db 8, ONIX
-	db 6, RATTATA
-	db 8, RATTATA
-	db 8, RATTATA
+	db 14, GEODUDE
+	db 14, SANDSHREW
+	db 14, ZUBAT
+	db 14, CUBONE
+	db 14, ONIX
+	db 14, DIGLETT
+	db 14, KOFFING
 	; nite
-	db 8, GEODUDE
-	db 6, ZUBAT
-	db 8, WOOPER
-	db 8, ONIX
-	db 6, RATTATA
-	db 8, RATTATA
-	db 8, RATTATA
+	db 14, GEODUDE
+	db 14, SANDSHREW
+	db 14, ZUBAT
+	db 14, CUBONE
+	db 14, ONIX
+	db 14, DIGLETT
+	db 14, KOFFING
 	end_grass_wildmons
 
 	def_grass_wildmons UNION_CAVE_B2F
@@ -506,32 +506,32 @@ JohtoGrassWildMons:
 	db 23, ONIX
 	end_grass_wildmons
 
-	def_grass_wildmons SLOWPOKE_WELL_B1F
+	def_grass_wildmons SLOWPOKE_WELL_B1F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 5, ZUBAT
-	db 6, ZUBAT
-	db 7, ZUBAT
-	db 6, SLOWPOKE
-	db 8, ZUBAT
-	db 8, SLOWPOKE
-	db 8, SLOWPOKE
+	db 16, SLOWPOKE
+	db 16, ZUBAT
+	db 16, GRIMER
+	db 16, KOFFING
+	db 16, SLOWPOKE
+	db 16, ZUBAT
+	db 16, GRIMER
 	; day
-	db 5, ZUBAT
-	db 6, ZUBAT
-	db 7, ZUBAT
-	db 6, SLOWPOKE
-	db 8, ZUBAT
-	db 8, SLOWPOKE
-	db 8, SLOWPOKE
+	db 16, SLOWPOKE
+	db 16, ZUBAT
+	db 16, GRIMER
+	db 16, KOFFING
+	db 16, SLOWPOKE
+	db 16, ZUBAT
+	db 16, GRIMER
 	; nite
-	db 5, ZUBAT
-	db 6, ZUBAT
-	db 7, ZUBAT
-	db 6, SLOWPOKE
-	db 8, ZUBAT
-	db 8, SLOWPOKE
-	db 8, SLOWPOKE
+	db 16, SLOWPOKE
+	db 16, ZUBAT
+	db 16, GRIMER
+	db 16, KOFFING
+	db 16, SLOWPOKE
+	db 16, ZUBAT
+	db 16, GRIMER
 	end_grass_wildmons
 
 	def_grass_wildmons SLOWPOKE_WELL_B2F
@@ -562,1152 +562,1152 @@ JohtoGrassWildMons:
 	db 23, SLOWPOKE
 	end_grass_wildmons
 
-	def_grass_wildmons ILEX_FOREST
+	def_grass_wildmons ILEX_FOREST ; Réaliste
 	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
 	; morn
-	db 5, CATERPIE
-	db 5, WEEDLE
-	db 7, METAPOD
-	db 7, KAKUNA
-	db 7, PIDGEY
-	db 6, PARAS
-	db 6, PARAS
+	db 18, PARAS
+	db 18, ODDISH
+	db 18, PSYDUCK
+	db 18, PINECO
+	db 18, PIDGEOTTO
+	db 18, SKIPLOOM ; Réaliste : trouvable (était PARAS)
+	db 19, SCYTHER
 	; day
-	db 5, CATERPIE
-	db 5, WEEDLE
-	db 7, METAPOD
-	db 7, KAKUNA
-	db 7, PIDGEY
-	db 6, PARAS
-	db 6, PARAS
+	db 18, PARAS
+	db 18, ODDISH
+	db 18, PSYDUCK
+	db 18, PINECO
+	db 18, PIDGEOTTO
+	db 18, SKIPLOOM ; Réaliste : trouvable (était PARAS)
+	db 19, SCYTHER
 	; nite
-	db 5, ODDISH
-	db 5, VENONAT
-	db 7, ODDISH
-	db 7, PSYDUCK
-	db 7, HOOTHOOT
-	db 6, PARAS
-	db 6, PARAS
+	db 18, VENONAT
+	db 18, NOCTOWL
+	db 18, PARAS
+	db 18, PSYDUCK
+	db 18, VENONAT
+	db 18, SKIPLOOM ; Réaliste : trouvable (était ODDISH)
+	db 19, SCYTHER
 	end_grass_wildmons
 
-	def_grass_wildmons MOUNT_MORTAR_1F_OUTSIDE
+	def_grass_wildmons MOUNT_MORTAR_1F_OUTSIDE ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 14, RATTATA
-	db 13, ZUBAT
-	db 14, MACHOP
-	db 13, GOLBAT
-	db 14, GEODUDE
-	db 16, RATICATE
-	db 16, RATICATE
+	db 35, GEODUDE
+	db 35, MACHOP
+	db 35, ZUBAT
+	db 35, MARILL
+	db 35, PRIMEAPE ; Réaliste : trouvable (était GRAVELER)
+	db 35, RATICATE
+	db 35, MANKEY
 	; day
-	db 14, RATTATA
-	db 13, ZUBAT
-	db 14, MACHOP
-	db 13, GOLBAT
-	db 14, GEODUDE
-	db 16, RATICATE
-	db 16, RATICATE
+	db 35, GEODUDE
+	db 35, MACHOP
+	db 35, ZUBAT
+	db 35, MARILL
+	db 35, PRIMEAPE ; Réaliste : trouvable (était GRAVELER)
+	db 35, RATICATE
+	db 35, MANKEY
 	; nite
-	db 14, RATTATA
-	db 13, ZUBAT
-	db 14, MARILL
-	db 13, GOLBAT
-	db 14, GEODUDE
-	db 16, RATICATE
-	db 16, RATICATE
+	db 35, GEODUDE
+	db 35, MACHOP
+	db 35, ZUBAT
+	db 35, MARILL
+	db 35, PRIMEAPE ; Réaliste : trouvable (était GRAVELER)
+	db 35, RATICATE
+	db 35, MANKEY
 	end_grass_wildmons
 
-	def_grass_wildmons MOUNT_MORTAR_1F_INSIDE
+	def_grass_wildmons MOUNT_MORTAR_1F_INSIDE ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 13, GEODUDE
-	db 14, RATTATA
-	db 15, MACHOP
-	db 14, RATICATE
-	db 15, ZUBAT
-	db 15, GOLBAT
-	db 15, GOLBAT
+	db 35, GEODUDE
+	db 35, MACHOP
+	db 35, ZUBAT
+	db 35, GOLBAT
+	db 35, GRAVELER
+	db 35, HITMONLEE ; Réaliste : trouvable (était MACHOKE)
+	db 35, ONIX
 	; day
-	db 13, GEODUDE
-	db 14, RATTATA
-	db 15, MACHOP
-	db 14, RATICATE
-	db 15, ZUBAT
-	db 15, GOLBAT
-	db 15, GOLBAT
+	db 35, GEODUDE
+	db 35, MACHOP
+	db 35, ZUBAT
+	db 35, GOLBAT
+	db 35, GRAVELER
+	db 35, HITMONLEE ; Réaliste : trouvable (était MACHOKE)
+	db 35, ONIX
 	; nite
-	db 13, GEODUDE
-	db 14, RATTATA
-	db 15, RATICATE
-	db 14, ZUBAT
-	db 15, MARILL
-	db 15, GOLBAT
-	db 15, GOLBAT
+	db 35, GEODUDE
+	db 35, MACHOP
+	db 35, ZUBAT
+	db 35, GOLBAT
+	db 35, GRAVELER
+	db 35, HITMONLEE ; Réaliste : trouvable (était MACHOKE)
+	db 35, ONIX
 	end_grass_wildmons
 
-	def_grass_wildmons MOUNT_MORTAR_2F_INSIDE
+	def_grass_wildmons MOUNT_MORTAR_2F_INSIDE ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 31, GRAVELER
-	db 32, MACHOKE
-	db 31, GEODUDE
-	db 30, RATICATE
-	db 28, MACHOP
-	db 30, GOLBAT
-	db 30, GOLBAT
+	db 34, GRAVELER
+	db 34, MACHOKE
+	db 34, GOLBAT
+	db 34, AZUMARILL
+	db 34, HITMONCHAN ; Réaliste : trouvable (était ONIX)
+	db 34, GOLEM
+	db 34, MACHAMP
 	; day
-	db 31, GRAVELER
-	db 32, MACHOKE
-	db 31, GEODUDE
-	db 30, RATICATE
-	db 28, MACHOP
-	db 30, GOLBAT
-	db 30, GOLBAT
+	db 34, GRAVELER
+	db 34, MACHOKE
+	db 34, GOLBAT
+	db 34, AZUMARILL
+	db 34, HITMONCHAN ; Réaliste : trouvable (était ONIX)
+	db 34, GOLEM
+	db 34, MACHAMP
 	; nite
-	db 31, GRAVELER
-	db 31, GEODUDE
-	db 30, RATICATE
-	db 30, GOLBAT
-	db 28, MARILL
-	db 32, GOLBAT
-	db 32, GOLBAT
+	db 34, GRAVELER
+	db 34, MACHOKE
+	db 34, GOLBAT
+	db 34, AZUMARILL
+	db 34, HITMONCHAN ; Réaliste : trouvable (était ONIX)
+	db 34, GOLEM
+	db 34, MACHAMP
 	end_grass_wildmons
 
-	def_grass_wildmons MOUNT_MORTAR_B1F
+	def_grass_wildmons MOUNT_MORTAR_B1F ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 15, ZUBAT
-	db 17, ZUBAT
-	db 17, GOLBAT
-	db 16, MACHOP
-	db 16, GEODUDE
-	db 18, RATICATE
-	db 18, RATICATE
+	db 35, GRAVELER
+	db 35, MACHOKE
+	db 35, GOLBAT
+	db 35, MARILL
+	db 35, GEODUDE
+	db 35, HITMONTOP ; Réaliste : trouvable (était MACHOP)
+	db 35, DUNSPARCE
 	; day
-	db 15, ZUBAT
-	db 17, ZUBAT
-	db 17, GOLBAT
-	db 16, MACHOP
-	db 16, GEODUDE
-	db 18, RATICATE
-	db 18, RATICATE
+	db 35, GRAVELER
+	db 35, MACHOKE
+	db 35, GOLBAT
+	db 35, MARILL
+	db 35, GEODUDE
+	db 35, HITMONTOP ; Réaliste : trouvable (était MACHOP)
+	db 35, DUNSPARCE
 	; nite
-	db 15, ZUBAT
-	db 17, ZUBAT
-	db 17, GOLBAT
-	db 16, MARILL
-	db 16, GEODUDE
-	db 18, RATICATE
-	db 18, RATICATE
+	db 35, GRAVELER
+	db 35, MACHOKE
+	db 35, GOLBAT
+	db 35, MARILL
+	db 35, GEODUDE
+	db 35, HITMONTOP ; Réaliste : trouvable (était MACHOP)
+	db 35, DUNSPARCE
 	end_grass_wildmons
 
-	def_grass_wildmons ICE_PATH_1F
+	def_grass_wildmons ICE_PATH_1F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 21, SWINUB
-	db 22, ZUBAT
-	db 22, GOLBAT
-	db 23, SWINUB
-	db 24, GOLBAT
-	db 22, GOLBAT
-	db 22, GOLBAT
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; day
-	db 21, SWINUB
-	db 22, ZUBAT
-	db 22, GOLBAT
-	db 23, SWINUB
-	db 24, GOLBAT
-	db 22, GOLBAT
-	db 22, GOLBAT
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; nite
-	db 21, DELIBIRD
-	db 22, ZUBAT
-	db 22, GOLBAT
-	db 23, DELIBIRD
-	db 24, GOLBAT
-	db 22, GOLBAT
-	db 22, GOLBAT
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	end_grass_wildmons
 
-	def_grass_wildmons ICE_PATH_B1F
+	def_grass_wildmons ICE_PATH_B1F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 22, SWINUB
-	db 23, ZUBAT
-	db 23, GOLBAT
-	db 24, SWINUB
-	db 25, GOLBAT
-	db 23, GOLBAT
-	db 22, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; day
-	db 22, SWINUB
-	db 23, ZUBAT
-	db 23, GOLBAT
-	db 24, SWINUB
-	db 25, GOLBAT
-	db 23, GOLBAT
-	db 22, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; nite
-	db 22, DELIBIRD
-	db 23, ZUBAT
-	db 23, GOLBAT
-	db 24, DELIBIRD
-	db 25, GOLBAT
-	db 23, GOLBAT
-	db 22, SNEASEL
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	end_grass_wildmons
 
-	def_grass_wildmons ICE_PATH_B2F_MAHOGANY_SIDE
+	def_grass_wildmons ICE_PATH_B2F_MAHOGANY_SIDE ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 23, SWINUB
-	db 24, ZUBAT
-	db 24, GOLBAT
-	db 25, SWINUB
-	db 26, GOLBAT
-	db 22, JYNX
-	db 24, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; day
-	db 23, SWINUB
-	db 24, ZUBAT
-	db 24, GOLBAT
-	db 25, SWINUB
-	db 26, GOLBAT
-	db 22, JYNX
-	db 24, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; nite
-	db 23, DELIBIRD
-	db 24, ZUBAT
-	db 24, GOLBAT
-	db 25, DELIBIRD
-	db 26, GOLBAT
-	db 22, SNEASEL
-	db 24, SNEASEL
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	end_grass_wildmons
 
-	def_grass_wildmons ICE_PATH_B2F_BLACKTHORN_SIDE
+	def_grass_wildmons ICE_PATH_B2F_BLACKTHORN_SIDE ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 23, SWINUB
-	db 24, ZUBAT
-	db 24, GOLBAT
-	db 25, SWINUB
-	db 26, GOLBAT
-	db 22, JYNX
-	db 24, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; day
-	db 23, SWINUB
-	db 24, ZUBAT
-	db 24, GOLBAT
-	db 25, SWINUB
-	db 26, GOLBAT
-	db 22, JYNX
-	db 24, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; nite
-	db 23, DELIBIRD
-	db 24, ZUBAT
-	db 24, GOLBAT
-	db 25, DELIBIRD
-	db 26, GOLBAT
-	db 22, SNEASEL
-	db 24, SNEASEL
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	end_grass_wildmons
 
-	def_grass_wildmons ICE_PATH_B3F
+	def_grass_wildmons ICE_PATH_B3F ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 24, SWINUB
-	db 25, ZUBAT
-	db 25, GOLBAT
-	db 26, SWINUB
-	db 22, JYNX
-	db 24, JYNX
-	db 26, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; day
-	db 24, SWINUB
-	db 25, ZUBAT
-	db 25, GOLBAT
-	db 26, SWINUB
-	db 22, JYNX
-	db 24, JYNX
-	db 26, JYNX
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	; nite
-	db 24, DELIBIRD
-	db 25, ZUBAT
-	db 25, GOLBAT
-	db 26, DELIBIRD
-	db 22, SNEASEL
-	db 24, SNEASEL
-	db 26, SNEASEL
+	db 34, PILOSWINE
+	db 34, GOLBAT
+	db 34, SNEASEL
+	db 34, JYNX
+	db 34, DELIBIRD
+	db 34, SWINUB
+	db 34, DEWGONG
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_NW
+	def_grass_wildmons WHIRL_ISLAND_NW ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, KRABBY
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, GOLBAT
-	db 24, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_NE
+	def_grass_wildmons WHIRL_ISLAND_NE ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, KRABBY
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, GOLBAT
-	db 24, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_SW
+	def_grass_wildmons WHIRL_ISLAND_SW ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, KRABBY
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, GOLBAT
-	db 24, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_CAVE
+	def_grass_wildmons WHIRL_ISLAND_CAVE ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, KRABBY
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, GOLBAT
-	db 24, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_SE
+	def_grass_wildmons WHIRL_ISLAND_SE ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, SEEL
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, SEEL
-	db 24, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 22, KRABBY
-	db 23, ZUBAT
-	db 22, KRABBY
-	db 24, KRABBY
-	db 25, GOLBAT
-	db 24, GOLBAT
-	db 24, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_B1F
+	def_grass_wildmons WHIRL_ISLAND_B1F ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 23, KRABBY
-	db 24, ZUBAT
-	db 23, SEEL
-	db 25, KRABBY
-	db 26, GOLBAT
-	db 25, SEEL
-	db 25, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 23, KRABBY
-	db 24, ZUBAT
-	db 23, SEEL
-	db 25, KRABBY
-	db 26, GOLBAT
-	db 25, SEEL
-	db 25, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 23, KRABBY
-	db 24, ZUBAT
-	db 23, KRABBY
-	db 25, KRABBY
-	db 26, GOLBAT
-	db 25, GOLBAT
-	db 25, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_B2F
+	def_grass_wildmons WHIRL_ISLAND_B2F ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 24, KRABBY
-	db 25, ZUBAT
-	db 24, SEEL
-	db 26, KRABBY
-	db 27, GOLBAT
-	db 26, SEEL
-	db 26, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 24, KRABBY
-	db 25, ZUBAT
-	db 24, SEEL
-	db 26, KRABBY
-	db 27, GOLBAT
-	db 26, SEEL
-	db 26, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 24, KRABBY
-	db 25, ZUBAT
-	db 24, KRABBY
-	db 26, KRABBY
-	db 27, GOLBAT
-	db 26, GOLBAT
-	db 26, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons WHIRL_ISLAND_LUGIA_CHAMBER
+	def_grass_wildmons WHIRL_ISLAND_LUGIA_CHAMBER ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 25, KRABBY
-	db 26, ZUBAT
-	db 25, SEEL
-	db 27, KRABBY
-	db 28, GOLBAT
-	db 27, SEEL
-	db 27, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; day
-	db 25, KRABBY
-	db 26, ZUBAT
-	db 25, SEEL
-	db 27, KRABBY
-	db 28, GOLBAT
-	db 27, SEEL
-	db 27, SEEL
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	; nite
-	db 25, KRABBY
-	db 26, ZUBAT
-	db 25, KRABBY
-	db 27, KRABBY
-	db 28, GOLBAT
-	db 27, GOLBAT
-	db 27, GOLBAT
+	db 34, GOLBAT
+	db 34, KRABBY
+	db 34, SEEL
+	db 34, KINGLER
+	db 34, DEWGONG
+	db 34, SLOWPOKE
+	db 34, SLOWKING
 	end_grass_wildmons
 
-	def_grass_wildmons SILVER_CAVE_ROOM_1
+	def_grass_wildmons SILVER_CAVE_ROOM_1 ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 43, GRAVELER
-	db 44, URSARING
-	db 42, ONIX
-	db 45, MAGMAR
-	db 45, GOLBAT
-	db 20, LARVITAR
-	db 15, LARVITAR
+	db 86, GOLEM
+	db 86, URSARING
+	db 87, STEELIX
+	db 88, MAGMAR
+	db 88, CROBAT
+	db 89, TYRANITAR
+	db 90, TYRANITAR
 	; day
-	db 43, GRAVELER
-	db 44, URSARING
-	db 42, ONIX
-	db 45, MAGMAR
-	db 45, GOLBAT
-	db 20, LARVITAR
-	db 15, LARVITAR
+	db 86, GOLEM
+	db 86, URSARING
+	db 87, STEELIX
+	db 88, MAGMAR
+	db 88, CROBAT
+	db 89, TYRANITAR
+	db 90, TYRANITAR
 	; nite
-	db 43, GRAVELER
-	db 44, GOLBAT
-	db 42, ONIX
-	db 42, GOLBAT
-	db 45, GOLDUCK
-	db 46, GOLBAT
-	db 46, GOLBAT
+	db 86, GOLEM
+	db 86, CROBAT
+	db 87, STEELIX
+	db 88, CROBAT
+	db 88, GOLDUCK
+	db 89, CROBAT
+	db 90, CROBAT
 	end_grass_wildmons
 
-	def_grass_wildmons SILVER_CAVE_ROOM_2
+	def_grass_wildmons SILVER_CAVE_ROOM_2 ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 48, GOLBAT
-	db 48, MACHOKE
-	db 47, URSARING
-	db 46, PARASECT
-	db 48, PARASECT
-	db 15, LARVITAR
-	db 20, LARVITAR
+	db 86, CROBAT
+	db 86, MACHAMP
+	db 87, URSARING
+	db 88, PARASECT
+	db 88, PARASECT
+	db 89, TYRANITAR
+	db 90, TYRANITAR
 	; day
-	db 48, GOLBAT
-	db 48, MACHOKE
-	db 47, URSARING
-	db 46, PARASECT
-	db 48, PARASECT
-	db 15, LARVITAR
-	db 20, LARVITAR
+	db 86, CROBAT
+	db 86, MACHAMP
+	db 87, URSARING
+	db 88, PARASECT
+	db 88, PARASECT
+	db 89, TYRANITAR
+	db 90, TYRANITAR
 	; nite
-	db 48, GOLBAT
-	db 48, GOLDUCK
-	db 46, GOLBAT
-	db 46, PARASECT
-	db 48, PARASECT
-	db 45, MISDREAVUS
-	db 45, MISDREAVUS
+	db 86, CROBAT
+	db 86, GOLDUCK
+	db 87, CROBAT
+	db 88, PARASECT
+	db 88, PARASECT
+	db 89, MISDREAVUS
+	db 90, MISDREAVUS
 	end_grass_wildmons
 
-	def_grass_wildmons SILVER_CAVE_ROOM_3
+	def_grass_wildmons SILVER_CAVE_ROOM_3 ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 51, GOLBAT
-	db 48, ONIX
-	db 48, GRAVELER
-	db 50, URSARING
-	db 20, LARVITAR
-	db 15, LARVITAR
-	db 20, PUPITAR
+	db 86, CROBAT
+	db 86, STEELIX
+	db 87, GOLEM
+	db 88, URSARING
+	db 88, TYRANITAR
+	db 89, TYRANITAR
+	db 90, TYRANITAR
 	; day
-	db 51, GOLBAT
-	db 48, ONIX
-	db 48, GRAVELER
-	db 50, URSARING
-	db 20, LARVITAR
-	db 15, LARVITAR
-	db 20, PUPITAR
+	db 86, CROBAT
+	db 86, STEELIX
+	db 87, GOLEM
+	db 88, URSARING
+	db 88, TYRANITAR
+	db 89, TYRANITAR
+	db 90, TYRANITAR
 	; nite
-	db 51, GOLBAT
-	db 48, ONIX
-	db 48, GRAVELER
-	db 49, GOLBAT
-	db 45, GOLDUCK
-	db 53, GOLBAT
-	db 53, GOLBAT
+	db 86, CROBAT
+	db 86, STEELIX
+	db 87, GOLEM
+	db 88, CROBAT
+	db 88, GOLDUCK
+	db 89, CROBAT
+	db 90, CROBAT
 	end_grass_wildmons
 
-	def_grass_wildmons SILVER_CAVE_ITEM_ROOMS
+	def_grass_wildmons SILVER_CAVE_ITEM_ROOMS ; Réaliste
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 48, GOLBAT
-	db 46, GOLBAT
-	db 50, GOLBAT
-	db 46, PARASECT
-	db 48, PARASECT
-	db 50, PARASECT
-	db 52, PARASECT
+	db 86, CROBAT
+	db 86, CROBAT
+	db 87, CROBAT
+	db 88, PARASECT
+	db 88, PARASECT
+	db 89, PARASECT
+	db 90, PARASECT
 	; day
-	db 48, GOLBAT
-	db 46, GOLBAT
-	db 50, GOLBAT
-	db 46, PARASECT
-	db 48, PARASECT
-	db 50, PARASECT
-	db 52, PARASECT
+	db 86, CROBAT
+	db 86, CROBAT
+	db 87, CROBAT
+	db 88, PARASECT
+	db 88, PARASECT
+	db 89, PARASECT
+	db 90, PARASECT
 	; nite
-	db 45, MISDREAVUS
-	db 48, GOLBAT
-	db 50, GOLBAT
-	db 46, PARASECT
-	db 48, PARASECT
-	db 50, PARASECT
-	db 52, PARASECT
+	db 86, MISDREAVUS
+	db 86, CROBAT
+	db 87, CROBAT
+	db 88, PARASECT
+	db 88, PARASECT
+	db 89, PARASECT
+	db 90, PARASECT
 	end_grass_wildmons
 
-	def_grass_wildmons DARK_CAVE_VIOLET_ENTRANCE
+	def_grass_wildmons DARK_CAVE_VIOLET_ENTRANCE ; Réaliste
 	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
 	; morn
-	db 3, GEODUDE
-	db 2, ZUBAT
-	db 2, GEODUDE
-	db 4, GEODUDE
-	db 2, TEDDIURSA
-	db 4, ZUBAT
-	db 4, DUNSPARCE
+	db 7, GEODUDE
+	db 7, ZUBAT
+	db 7, TEDDIURSA
+	db 7, MACHOP
+	db 7, TYROGUE ; Réaliste : trouvable (était DUNSPARCE)
+	db 7, PHANPY
+	db 7, LARVITAR
 	; day
-	db 3, GEODUDE
-	db 2, ZUBAT
-	db 2, GEODUDE
-	db 4, GEODUDE
-	db 2, ZUBAT
-	db 4, ZUBAT
-	db 4, DUNSPARCE
+	db 7, GEODUDE
+	db 7, ZUBAT
+	db 7, TEDDIURSA
+	db 7, MACHOP
+	db 7, TYROGUE ; Réaliste : trouvable (était DUNSPARCE)
+	db 7, PHANPY
+	db 7, LARVITAR
 	; nite
-	db 3, GEODUDE
-	db 2, ZUBAT
-	db 2, GEODUDE
-	db 4, GEODUDE
-	db 2, ZUBAT
-	db 4, ZUBAT
-	db 4, DUNSPARCE
+	db 7, GEODUDE
+	db 7, ZUBAT
+	db 7, TEDDIURSA
+	db 7, MACHOP
+	db 7, TYROGUE ; Réaliste : trouvable (était DUNSPARCE)
+	db 7, PHANPY
+	db 7, LARVITAR
 	end_grass_wildmons
 
-	def_grass_wildmons DARK_CAVE_BLACKTHORN_ENTRANCE
+	def_grass_wildmons DARK_CAVE_BLACKTHORN_ENTRANCE ; Réaliste
 	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
 	; morn
-	db 23, GEODUDE
-	db 23, ZUBAT
-	db 25, GRAVELER
-	db 25, URSARING
-	db 20, TEDDIURSA
-	db 23, GOLBAT
-	db 23, GOLBAT
+	db 34, GRAVELER
+	db 34, GOLBAT
+	db 34, URSARING
+	db 34, DONPHAN
+	db 34, DUNSPARCE
+	db 34, WOBBUFFET
+	db 34, PUPITAR
 	; day
-	db 23, GEODUDE
-	db 23, ZUBAT
-	db 25, GRAVELER
-	db 25, URSARING
-	db 30, URSARING
-	db 23, GOLBAT
-	db 23, GOLBAT
+	db 34, GRAVELER
+	db 34, GOLBAT
+	db 34, URSARING
+	db 34, DONPHAN
+	db 34, DUNSPARCE
+	db 34, WOBBUFFET
+	db 34, PUPITAR
 	; nite
-	db 23, GEODUDE
-	db 23, ZUBAT
-	db 25, GRAVELER
-	db 20, WOBBUFFET
-	db 25, WOBBUFFET
-	db 23, GOLBAT
-	db 23, GOLBAT
+	db 34, GRAVELER
+	db 34, GOLBAT
+	db 34, URSARING
+	db 34, DONPHAN
+	db 34, DUNSPARCE
+	db 34, WOBBUFFET
+	db 34, PUPITAR
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_29
+	def_grass_wildmons ROUTE_29 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
 	db 2, PIDGEY
 	db 2, SENTRET
-	db 3, PIDGEY
-	db 3, SENTRET
-	db 2, RATTATA
-	db 3, HOPPIP
-	db 3, HOPPIP
+	db 2, HOPPIP
+	db 2, CATERPIE
+	db 2, SUNKERN
+	db 2, SQUIRTLE ; Réaliste : trouvable (était RATTATA)
+	db 2, PICHU
 	; day
 	db 2, PIDGEY
 	db 2, SENTRET
-	db 3, PIDGEY
-	db 3, SENTRET
-	db 2, RATTATA
-	db 3, HOPPIP
-	db 3, HOPPIP
+	db 2, HOPPIP
+	db 2, CATERPIE
+	db 2, SUNKERN
+	db 2, SQUIRTLE ; Réaliste : trouvable (était RATTATA)
+	db 2, PICHU
 	; nite
 	db 2, HOOTHOOT
 	db 2, RATTATA
-	db 3, HOOTHOOT
-	db 3, RATTATA
-	db 2, RATTATA
-	db 3, HOOTHOOT
-	db 3, HOOTHOOT
+	db 2, IGGLYBUFF
+	db 2, SENTRET
+	db 2, PIDGEY
+	db 2, SQUIRTLE ; Réaliste : trouvable (était HOOTHOOT)
+	db 2, CLEFFA
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_30
-	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
-	; morn
-	db 3, LEDYBA
-	db 3, CATERPIE
-	db 4, CATERPIE
-	db 4, PIDGEY
-	db 3, WEEDLE
-	db 4, HOPPIP
-	db 4, HOPPIP
-	; day
-	db 3, PIDGEY
-	db 3, CATERPIE
-	db 4, CATERPIE
-	db 4, PIDGEY
-	db 3, WEEDLE
-	db 4, HOPPIP
-	db 4, HOPPIP
-	; nite
-	db 3, SPINARAK
-	db 3, HOOTHOOT
-	db 4, POLIWAG
-	db 4, HOOTHOOT
-	db 3, ZUBAT
-	db 4, HOOTHOOT
-	db 4, HOOTHOOT
-	end_grass_wildmons
-
-	def_grass_wildmons ROUTE_31
+	def_grass_wildmons ROUTE_30 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
 	db 4, LEDYBA
-	db 4, CATERPIE
-	db 5, BELLSPROUT
-	db 5, PIDGEY
 	db 4, WEEDLE
-	db 5, HOPPIP
-	db 5, HOPPIP
-	; day
 	db 4, PIDGEY
-	db 4, CATERPIE
-	db 5, BELLSPROUT
-	db 5, PIDGEY
+	db 4, MAREEP
+	db 4, ELEKID ; Réaliste : trouvable (était WEEDLE)
+	db 4, BULBASAUR ; Réaliste : trouvable (était PIDGEY)
+	db 4, PIKACHU
+	; day
+	db 4, LEDYBA
 	db 4, WEEDLE
-	db 5, HOPPIP
-	db 5, HOPPIP
+	db 4, PIDGEY
+	db 4, MAREEP
+	db 4, ELEKID ; Réaliste : trouvable (était WEEDLE)
+	db 4, BULBASAUR ; Réaliste : trouvable (était PIDGEY)
+	db 4, PIKACHU
 	; nite
 	db 4, SPINARAK
-	db 4, POLIWAG
-	db 5, BELLSPROUT
-	db 5, HOOTHOOT
+	db 4, HOOTHOOT
 	db 4, ZUBAT
-	db 5, GASTLY
-	db 5, GASTLY
+	db 4, RATTATA
+	db 4, ELEKID ; Réaliste : trouvable (était SPINARAK)
+	db 4, BULBASAUR ; Réaliste : trouvable (était HOOTHOOT)
+	db 4, MEOWTH
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_32
+	def_grass_wildmons ROUTE_31 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 4, EKANS
-	db 5, RATTATA
-	db 7, BELLSPROUT
-	db 6, HOPPIP
-	db 7, PIDGEY
-	db 7, HOPPIP
-	db 7, HOPPIP
+	db 6, BELLSPROUT
+	db 6, ODDISH
+	db 6, GROWLITHE
+	db 6, VULPIX
+	db 6, BELLSPROUT
+	db 6, CYNDAQUIL ; Réaliste : trouvable (était ODDISH)
+	db 6, EEVEE
 	; day
-	db 4, EKANS
-	db 5, RATTATA
-	db 7, BELLSPROUT
-	db 6, HOPPIP
-	db 7, PIDGEY
-	db 7, HOPPIP
-	db 7, HOPPIP
+	db 6, BELLSPROUT
+	db 6, ODDISH
+	db 6, GROWLITHE
+	db 6, VULPIX
+	db 6, BELLSPROUT
+	db 6, CYNDAQUIL ; Réaliste : trouvable (était ODDISH)
+	db 6, EEVEE
 	; nite
-	db 4, WOOPER
-	db 5, RATTATA
-	db 7, BELLSPROUT
-	db 6, ZUBAT
-	db 7, HOOTHOOT
-	db 7, GASTLY
-	db 7, GASTLY
+	db 6, GASTLY
+	db 6, HOUNDOUR
+	db 6, HOOTHOOT
+	db 6, ODDISH
+	db 6, GASTLY
+	db 6, CYNDAQUIL ; Réaliste : trouvable (était HOUNDOUR)
+	db 6, EEVEE
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_33
+	def_grass_wildmons ROUTE_32 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 6, RATTATA
-	db 6, SPEAROW
-	db 6, GEODUDE
-	db 6, HOPPIP
-	db 7, EKANS
-	db 7, HOPPIP
-	db 7, HOPPIP
+	db 12, MAREEP
+	db 12, EKANS
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 12, HOPPIP
+	db 12, TOTODILE ; Réaliste : trouvable (était SPEAROW)
+	db 12, WOOPER
 	; day
-	db 6, RATTATA
-	db 6, SPEAROW
-	db 6, GEODUDE
-	db 6, HOPPIP
-	db 7, EKANS
-	db 7, HOPPIP
-	db 7, HOPPIP
+	db 12, MAREEP
+	db 12, EKANS
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 12, HOPPIP
+	db 12, TOTODILE ; Réaliste : trouvable (était SPEAROW)
+	db 12, WOOPER
 	; nite
-	db 6, RATTATA
-	db 6, ZUBAT
-	db 6, GEODUDE
-	db 6, ZUBAT
-	db 7, RATTATA
-	db 7, RATTATA
-	db 7, RATTATA
-	end_grass_wildmons
-
-	def_grass_wildmons ROUTE_34
-	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
-	; morn
-	db 10, SNUBBULL
-	db 11, RATTATA
-	db 12, PIDGEY
-	db 10, ABRA
-	db 12, JIGGLYPUFF
-	db 10, DITTO
-	db 10, DITTO
-	; day
-	db 10, SNUBBULL
-	db 11, RATTATA
-	db 12, PIDGEY
-	db 10, ABRA
-	db 12, JIGGLYPUFF
-	db 10, DITTO
-	db 10, DITTO
-	; nite
-	db 12, DROWZEE
-	db 11, RATTATA
+	db 12, ZUBAT
+	db 12, GASTLY
 	db 12, HOOTHOOT
-	db 10, ABRA
-	db 12, JIGGLYPUFF
-	db 10, DITTO
-	db 10, DITTO
+	db 12, EKANS
+	db 12, ZUBAT
+	db 12, TOTODILE ; Réaliste : trouvable (était MAREEP)
+	db 12, WOOPER
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_35
+	def_grass_wildmons ROUTE_33 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 12, SNUBBULL
-	db 14, PIDGEY
-	db 13, GROWLITHE
-	db 10, ABRA
-	db 12, JIGGLYPUFF
-	db 10, DITTO
-	db 12, YANMA
+	db 15, MACHOP
+	db 15, SPEAROW
+	db 15, EKANS
+	db 15, HOPPIP
+	db 15, NIDORAN_M
+	db 15, NIDORAN_F
+	db 15, MARILL
 	; day
-	db 12, SNUBBULL
-	db 14, PIDGEY
-	db 13, GROWLITHE
-	db 10, ABRA
-	db 12, JIGGLYPUFF
-	db 10, DITTO
-	db 12, YANMA
+	db 15, MACHOP
+	db 15, SPEAROW
+	db 15, EKANS
+	db 15, HOPPIP
+	db 15, NIDORAN_M
+	db 15, NIDORAN_F
+	db 15, MARILL
 	; nite
-	db 12, DROWZEE
-	db 14, HOOTHOOT
-	db 13, PSYDUCK
-	db 10, ABRA
-	db 12, JIGGLYPUFF
-	db 10, DITTO
-	db 12, YANMA
-	end_grass_wildmons
-
-	def_grass_wildmons ROUTE_36
-	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
-	; morn
-	db 4, LEDYBA
-	db 4, PIDGEY
-	db 5, BELLSPROUT
-	db 5, GROWLITHE
-	db 5, PIDGEY
-	db 6, PIDGEY
-	db 6, PIDGEY
-	; day
-	db 4, PIDGEY
-	db 4, PIDGEY
-	db 5, BELLSPROUT
-	db 5, GROWLITHE
-	db 5, PIDGEY
-	db 6, PIDGEY
-	db 6, PIDGEY
-	; nite
-	db 4, SPINARAK
-	db 4, HOOTHOOT
-	db 5, BELLSPROUT
-	db 5, HOOTHOOT
-	db 5, HOOTHOOT
-	db 5, GASTLY
-	db 5, GASTLY
-	end_grass_wildmons
-
-	def_grass_wildmons ROUTE_37
-	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
-	; morn
-	db 13, LEDYBA
-	db 14, GROWLITHE
-	db 15, PIDGEY
-	db 16, GROWLITHE
-	db 15, PIDGEOTTO
-	db 15, LEDIAN
-	db 15, LEDIAN
-	; day
-	db 13, PIDGEY
-	db 14, GROWLITHE
-	db 15, PIDGEY
-	db 16, GROWLITHE
-	db 15, PIDGEOTTO
-	db 15, PIDGEY
-	db 15, PIDGEY
-	; nite
-	db 13, SPINARAK
-	db 14, STANTLER
+	db 15, RATTATA
 	db 15, HOOTHOOT
-	db 16, STANTLER
-	db 15, NOCTOWL
-	db 15, ARIADOS
-	db 15, ARIADOS
+	db 15, EKANS
+	db 15, MACHOP
+	db 15, NIDORAN_M
+	db 15, NIDORAN_F
+	db 15, MARILL
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_38
+	def_grass_wildmons ROUTE_34 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 16, RATTATA
-	db 16, RATICATE
-	db 16, MAGNEMITE
-	db 16, PIDGEOTTO
-	db 13, TAUROS
-	db 13, MILTANK
-	db 13, MILTANK
+	db 20, SNUBBULL
+	db 20, ABRA
+	db 20, JIGGLYPUFF
+	db 20, MANKEY
+	db 20, MEOWTH
+	db 20, CLEFAIRY ; Réaliste : trouvable (était SNUBBULL)
+	db 21, DITTO
 	; day
-	db 16, RATTATA
-	db 16, RATICATE
-	db 16, MAGNEMITE
-	db 16, PIDGEOTTO
-	db 13, TAUROS
-	db 13, MILTANK
-	db 13, MILTANK
+	db 20, SNUBBULL
+	db 20, ABRA
+	db 20, JIGGLYPUFF
+	db 20, MANKEY
+	db 20, MEOWTH
+	db 20, CLEFAIRY ; Réaliste : trouvable (était SNUBBULL)
+	db 21, DITTO
 	; nite
-	db 16, MEOWTH
-	db 16, RATICATE
-	db 16, MAGNEMITE
-	db 16, NOCTOWL
-	db 16, MEOWTH
-	db 16, MEOWTH
-	db 16, MEOWTH
+	db 20, DROWZEE
+	db 20, NOCTOWL
+	db 20, JIGGLYPUFF
+	db 20, MEOWTH
+	db 20, ABRA
+	db 20, CLEFAIRY ; Réaliste : trouvable (était DROWZEE)
+	db 21, DITTO
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_39
+	def_grass_wildmons ROUTE_35 ; Réaliste
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 22, GROWLITHE
+	db 22, VULPIX
+	db 22, PONYTA
+	db 22, YANMA
+	db 22, PSYDUCK
+	db 22, CROCONAW ; Réaliste : trouvable (était GROWLITHE)
+	db 23, MR__MIME
+	; day
+	db 22, GROWLITHE
+	db 22, VULPIX
+	db 22, PONYTA
+	db 22, YANMA
+	db 22, PSYDUCK
+	db 22, CROCONAW ; Réaliste : trouvable (était GROWLITHE)
+	db 23, MR__MIME
+	; nite
+	db 22, MURKROW
+	db 22, NOCTOWL
+	db 22, PSYDUCK
+	db 22, VULPIX
+	db 22, MURKROW
+	db 22, CROCONAW ; Réaliste : trouvable (était YANMA)
+	db 23, MR__MIME
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_36 ; Réaliste
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 7, PONYTA
+	db 7, NIDORAN_M
+	db 7, NIDORAN_F
+	db 7, GROWLITHE
+	db 7, PONYTA
+	db 7, CHIKORITA ; Réaliste : trouvable (était VULPIX)
+	db 7, NIDORAN_F
+	; day
+	db 7, PONYTA
+	db 7, NIDORAN_M
+	db 7, NIDORAN_F
+	db 7, GROWLITHE
+	db 7, PONYTA
+	db 7, CHIKORITA ; Réaliste : trouvable (était VULPIX)
+	db 7, NIDORAN_F
+	; nite
+	db 7, HOUNDOUR
+	db 7, HOOTHOOT
+	db 7, NIDORAN_M
+	db 7, NIDORAN_F
+	db 7, HOUNDOUR
+	db 7, CHIKORITA ; Réaliste : trouvable (était HOOTHOOT)
+	db 7, VULPIX
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_37 ; Réaliste
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 26, PIDGEOTTO
+	db 26, GROWLITHE
+	db 26, LEDIAN
+	db 26, FLAAFFY ; Réaliste : trouvable (était PONYTA)
+	db 26, VULPIX
+	db 26, QUILAVA ; Réaliste : trouvable (était GROWLITHE)
+	db 27, GIRAFARIG
+	; day
+	db 26, PIDGEOTTO
+	db 26, GROWLITHE
+	db 26, LEDIAN
+	db 26, FLAAFFY ; Réaliste : trouvable (était PONYTA)
+	db 26, VULPIX
+	db 26, QUILAVA ; Réaliste : trouvable (était GROWLITHE)
+	db 27, GIRAFARIG
+	; nite
+	db 26, STANTLER
+	db 26, NOCTOWL
+	db 26, ARIADOS
+	db 26, FLAAFFY ; Réaliste : trouvable (était HOUNDOUR)
+	db 26, STANTLER
+	db 26, QUILAVA ; Réaliste : trouvable (était VENONAT)
+	db 27, SNEASEL
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_38 ; Réaliste
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 35, PIDGEOTTO
+	db 35, RATICATE
+	db 35, TAUROS
+	db 35, MILTANK
+	db 35, MAGNEMITE
+	db 35, PONYTA
+	db 35, KANGASKHAN
+	; day
+	db 35, PIDGEOTTO
+	db 35, RATICATE
+	db 35, TAUROS
+	db 35, MILTANK
+	db 35, MAGNEMITE
+	db 35, PONYTA
+	db 35, KANGASKHAN
+	; nite
+	db 35, NOCTOWL
+	db 35, MEOWTH
+	db 35, RATICATE
+	db 35, MAGNEMITE
+	db 35, PERSIAN
+	db 35, HOUNDOUR
+	db 35, MURKROW
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_39 ; Réaliste
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
-	db 16, RATTATA
-	db 16, RATICATE
-	db 16, MAGNEMITE
-	db 16, PIDGEOTTO
-	db 15, MILTANK
-	db 15, TAUROS
-	db 15, TAUROS
+	db 35, MILTANK
+	db 35, TAUROS
+	db 35, PONYTA
+	db 35, DODUO
+	db 35, PIDGEOTTO
+	db 35, RAPIDASH
+	db 35, KANGASKHAN
 	; day
-	db 16, RATTATA
-	db 16, RATICATE
-	db 16, MAGNEMITE
-	db 16, PIDGEOTTO
-	db 15, MILTANK
-	db 15, TAUROS
-	db 15, TAUROS
+	db 35, MILTANK
+	db 35, TAUROS
+	db 35, PONYTA
+	db 35, DODUO
+	db 35, PIDGEOTTO
+	db 35, RAPIDASH
+	db 35, KANGASKHAN
 	; nite
-	db 16, MEOWTH
-	db 16, RATICATE
-	db 16, MAGNEMITE
-	db 16, NOCTOWL
-	db 18, MEOWTH
-	db 18, MEOWTH
-	db 18, MEOWTH
+	db 35, MEOWTH
+	db 35, NOCTOWL
+	db 35, HOUNDOUR
+	db 35, MURKROW
+	db 35, PERSIAN
+	db 35, DODUO
+	db 35, SNEASEL
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_42
+	def_grass_wildmons ROUTE_42 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 13, EKANS
-	db 14, SPEAROW
-	db 15, RATTATA
-	db 16, RATICATE
-	db 15, ARBOK
-	db 16, FEAROW
-	db 16, FEAROW
+	db 35, SPEAROW
+	db 35, EKANS
+	db 35, MANKEY
+	db 35, MARILL
+	db 35, FEAROW
+	db 35, ARBOK
+	db 35, SKARMORY
 	; day
-	db 13, EKANS
-	db 14, SPEAROW
-	db 15, RATTATA
-	db 16, RATICATE
-	db 15, ARBOK
-	db 16, FEAROW
-	db 16, FEAROW
+	db 35, SPEAROW
+	db 35, EKANS
+	db 35, MANKEY
+	db 35, MARILL
+	db 35, FEAROW
+	db 35, ARBOK
+	db 35, SKARMORY
 	; nite
-	db 13, RATTATA
-	db 14, ZUBAT
-	db 15, RATICATE
-	db 16, GOLBAT
-	db 15, MARILL
-	db 16, GOLBAT
-	db 16, GOLBAT
+	db 35, ZUBAT
+	db 35, RATICATE
+	db 35, GOLBAT
+	db 35, MARILL
+	db 35, GLOOM
+	db 35, HOOTHOOT
+	db 35, GLIGAR
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_43
+	def_grass_wildmons ROUTE_43 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 15, SENTRET
-	db 16, PIDGEOTTO
-	db 16, FARFETCH_D
-	db 15, FURRET
-	db 17, RATICATE
-	db 17, FURRET
-	db 17, FURRET
+	db 35, GIRAFARIG
+	db 35, FURRET
+	db 35, PIDGEOTTO
+	db 35, FARFETCH_D
+	db 35, TOGETIC ; Réaliste : trouvable (était SENTRET)
+	db 35, VENONAT
+	db 35, PINSIR
 	; day
-	db 15, SENTRET
-	db 16, PIDGEOTTO
-	db 16, FARFETCH_D
-	db 15, FURRET
-	db 17, RATICATE
-	db 17, FURRET
-	db 17, FURRET
+	db 35, GIRAFARIG
+	db 35, FURRET
+	db 35, PIDGEOTTO
+	db 35, FARFETCH_D
+	db 35, TOGETIC ; Réaliste : trouvable (était SENTRET)
+	db 35, VENONAT
+	db 35, PINSIR
 	; nite
-	db 15, VENONAT
-	db 16, NOCTOWL
-	db 16, RATICATE
-	db 17, VENONAT
-	db 17, RATICATE
-	db 17, VENOMOTH
-	db 17, VENOMOTH
+	db 35, VENONAT
+	db 35, NOCTOWL
+	db 35, VENOMOTH
+	db 35, RATICATE
+	db 35, TOGETIC ; Réaliste : trouvable (était FURRET)
+	db 35, GIRAFARIG
+	db 35, GLIGAR
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_44
+	def_grass_wildmons ROUTE_44 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 23, TANGELA
-	db 22, LICKITUNG
-	db 22, BELLSPROUT
-	db 24, WEEPINBELL
-	db 24, LICKITUNG
-	db 26, LICKITUNG
-	db 26, LICKITUNG
+	db 35, TANGELA
+	db 35, WEEPINBELL
+	db 35, LICKITUNG
+	db 35, POLIWHIRL
+	db 35, BELLSPROUT
+	db 35, GLOOM
+	db 35, CHANSEY
 	; day
-	db 23, TANGELA
-	db 22, LICKITUNG
-	db 22, BELLSPROUT
-	db 24, WEEPINBELL
-	db 24, LICKITUNG
-	db 26, LICKITUNG
-	db 26, LICKITUNG
+	db 35, TANGELA
+	db 35, WEEPINBELL
+	db 35, LICKITUNG
+	db 35, POLIWHIRL
+	db 35, BELLSPROUT
+	db 35, GLOOM
+	db 35, CHANSEY
 	; nite
-	db 23, TANGELA
-	db 22, POLIWAG
-	db 22, BELLSPROUT
-	db 24, WEEPINBELL
-	db 24, POLIWHIRL
-	db 26, POLIWHIRL
-	db 26, POLIWHIRL
+	db 35, TANGELA
+	db 35, POLIWHIRL
+	db 35, WEEPINBELL
+	db 35, GLOOM
+	db 35, BELLSPROUT
+	db 35, HOOTHOOT
+	db 35, CHANSEY
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_45
+	def_grass_wildmons ROUTE_45 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 23, GEODUDE
-	db 23, GRAVELER
-	db 24, GLIGAR
-	db 25, DONPHAN
-	db 20, PHANPY
-	db 27, SKARMORY
-	db 27, SKARMORY
+	db 34, GRAVELER
+	db 34, GLIGAR
+	db 34, PHANPY
+	db 34, DONPHAN
+	db 34, SKARMORY
+	db 34, RHYHORN ; Réaliste : trouvable (était GOLEM)
+	db 34, HERACROSS
 	; day
-	db 23, GEODUDE
-	db 23, GRAVELER
-	db 24, GLIGAR
-	db 25, DONPHAN
-	db 30, DONPHAN
-	db 27, SKARMORY
-	db 27, SKARMORY
+	db 34, GRAVELER
+	db 34, GLIGAR
+	db 34, PHANPY
+	db 34, DONPHAN
+	db 34, SKARMORY
+	db 34, RHYHORN ; Réaliste : trouvable (était GOLEM)
+	db 34, HERACROSS
 	; nite
-	db 23, GEODUDE
-	db 23, GRAVELER
-	db 24, GLIGAR
-	db 25, GRAVELER
-	db 27, GRAVELER
-	db 27, GRAVELER
-	db 27, GRAVELER
+	db 34, GRAVELER
+	db 34, GLIGAR
+	db 34, URSARING
+	db 34, DONPHAN
+	db 34, SKARMORY
+	db 34, RHYHORN ; Réaliste : trouvable (était TEDDIURSA)
+	db 34, GOLBAT
 	end_grass_wildmons
 
-	def_grass_wildmons ROUTE_46
+	def_grass_wildmons ROUTE_46 ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 2, GEODUDE
-	db 2, SPEAROW
-	db 3, GEODUDE
-	db 3, RATTATA
-	db 2, PHANPY
-	db 2, RATTATA
-	db 2, RATTATA
+	db 4, GEODUDE
+	db 4, SPEAROW
+	db 4, PHANPY
+	db 4, RATTATA
+	db 4, SMOOCHUM ; Réaliste : trouvable (était GEODUDE)
+	db 4, CHARMANDER ; Réaliste : trouvable (était SPEAROW)
+	db 4, SWINUB
 	; day
-	db 2, GEODUDE
-	db 2, SPEAROW
-	db 3, GEODUDE
-	db 3, RATTATA
-	db 2, RATTATA
-	db 2, RATTATA
-	db 2, RATTATA
+	db 4, GEODUDE
+	db 4, SPEAROW
+	db 4, PHANPY
+	db 4, RATTATA
+	db 4, SMOOCHUM ; Réaliste : trouvable (était GEODUDE)
+	db 4, CHARMANDER ; Réaliste : trouvable (était SPEAROW)
+	db 4, SWINUB
 	; nite
-	db 2, GEODUDE
-	db 2, RATTATA
-	db 3, GEODUDE
-	db 3, RATTATA
-	db 2, RATTATA
-	db 2, RATTATA
-	db 2, RATTATA
+	db 4, RATTATA
+	db 4, ZUBAT
+	db 4, GEODUDE
+	db 4, PHANPY
+	db 4, SMOOCHUM ; Réaliste : trouvable (était RATTATA)
+	db 4, CHARMANDER ; Réaliste : trouvable (était ZUBAT)
+	db 4, SWINUB
 	end_grass_wildmons
 
-	def_grass_wildmons SILVER_CAVE_OUTSIDE
+	def_grass_wildmons SILVER_CAVE_OUTSIDE ; Réaliste
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 41, TANGELA
-	db 42, PONYTA
-	db 42, ARBOK
-	db 44, RAPIDASH
-	db 41, DODUO
-	db 43, DODRIO
-	db 43, DODRIO
+	db 86, TANGELA
+	db 86, RAPIDASH
+	db 87, ARBOK
+	db 88, RAPIDASH
+	db 88, DODRIO
+	db 89, DODRIO
+	db 90, DODRIO
 	; day
-	db 41, TANGELA
-	db 42, PONYTA
-	db 42, ARBOK
-	db 44, RAPIDASH
-	db 41, DODUO
-	db 43, DODRIO
-	db 43, DODRIO
+	db 86, TANGELA
+	db 86, RAPIDASH
+	db 87, ARBOK
+	db 88, RAPIDASH
+	db 88, DODRIO
+	db 89, DODRIO
+	db 90, DODRIO
 	; nite
-	db 41, TANGELA
-	db 42, POLIWHIRL
-	db 42, GOLBAT
-	db 44, POLIWHIRL
-	db 40, GOLBAT
-	db 44, GOLBAT
-	db 44, GOLBAT
+	db 86, TANGELA
+	db 86, POLIWRATH
+	db 87, CROBAT
+	db 88, POLIWRATH
+	db 88, CROBAT
+	db 89, CROBAT
+	db 90, CROBAT
 	end_grass_wildmons
 
 	db -1 ; end

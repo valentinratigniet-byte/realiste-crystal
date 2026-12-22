@@ -196,6 +196,17 @@ DEF NUM_ROAMMON_MAPS EQU 16 ; RoamMaps table size (see data/wild/roammon_maps.as
 	const TREEMON_SET_LAKE
 	const TREEMON_SET_FOREST
 	const TREEMON_SET_ROCK
+	const TREEMON_SET_R_ROUTE ; Réaliste
+	const TREEMON_SET_R_KANTO ; Réaliste
+	const TREEMON_SET_R_TOWN ; Réaliste
+	const TREEMON_SET_R_CANYON ; Réaliste
+	const TREEMON_SET_R_FOREST ; Réaliste
+	const TREEMON_SET_R_ROCK ; Réaliste
+	const TREEMON_SET_R_ROUTE4 ; Réaliste
+	const TREEMON_SET_R_ZONE5 ; Réaliste
+	const TREEMON_SET_R_ROCK5 ; Réaliste
+	const TREEMON_SET_R_ZONE8 ; Réaliste
+	const TREEMON_SET_R_ZONE9 ; Réaliste
 DEF NUM_TREEMON_SETS EQU const_value
 
 ; treemon scores

@@ -50,6 +50,10 @@ KarenScript_Battle:
 	closetext
 	winlosstext KarenScript_KarenBeatenText, 0
 	loadtrainer KAREN, KAREN1
+	checkevent EVENT_REALISTE_BEAT_RED ; Réaliste : niveau 100 après Red
+	iffalse .RealisteE4First
+	loadtrainer KAREN, KAREN2
+.RealisteE4First:
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_BEAT_ELITE_4_KAREN
