@@ -35,7 +35,7 @@ Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« R�
 #### 2. Limite de niveau selon les badges
 | Si tu actives | Si tu désactives |
 |---|---|
-| Au niveau de la limite, un Pokémon **ne gagne plus d'expérience** et le **Super Bonbon est refusé**. La limite monte avec les badges et certains combats clés. | Aucune limite (niveau 100). |
+| Au niveau de la limite, un Pokémon **ne gagne plus d'expérience** et le **Super Bonbon est refusé**. La limite monte avec les badges et certains combats clés. **Aucun Pokémon adverse ne dépasse la limite**, champions, rival et Red compris (ex. : le Roucoups d'Albert passe de 16 à 13). | Aucune limite (niveau 100). |
 
 | Moment | Limite |
 |---|---|

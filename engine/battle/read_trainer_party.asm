@@ -406,10 +406,10 @@ RealisteKantoLevel:
 ; Préserve bc, de, hl. Niveau 100 (revanches après Red) : jamais modifié.
 	ld [wCurPartyLevel], a
 	cp 100
-	ret nc
 	push bc
 	push de
 	push hl
+	jr nc, .done ; niveau 100 : pas de bonus, mais limite appliquée
 	ld a, [wOtherTrainerClass]
 	cp BLUE
 	jr z, .done
@@ -449,6 +449,14 @@ RealisteKantoLevel:
 	add b
 	ld [wCurPartyLevel], a
 .done
+; Réaliste : aucun Pokémon adverse au-dessus de la limite de niveau en cours, champions compris (Valentin, 23/12)
+	farcall RealisteLevelCap ; b = limite
+	ld a, [wCurPartyLevel]
+	cp b
+	jr c, .under_cap
+	ld a, b
+	ld [wCurPartyLevel], a
+.under_cap
 	pop hl
 	pop de
 	pop bc
