@@ -73,6 +73,7 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 ### Trainers
 - **Every team rebuilt** area by area, by hand: over 400 trainers, each Pokémon with its 4 moves.
 - Moves follow the progression: a TM is only used if the player can get it before the area's boss.
+- **Falkner and Bugsy: Leftovers only**, on their strongest Pokémon.
 - **Held items only for bosses before the 4th badge** (Gym Leaders, rival…), then for every trainer.
 - **At least 4 Pokémon** from the Radio Tower on, **6 for bosses** that raise the level cap.
 - **A/B/C teams**: after Morty you choose the order of 3 gyms; every trainer in those areas has 3 teams depending on how many of those badges you already have.
