@@ -138,6 +138,8 @@ ram = {A('wOtherTrainerClass'): classes.index('FALKNER'), A('wOtherTrainerID'): 
 cap = call('RealisteLevelCap', ram).B; call('ReadTrainerParty', ram)
 got = [pb.memory[A('wOTPartyMon1') + 48 * i + 0x1F] for i in range(pb.memory[A('wOTPartyCount')])]
 check(f'Albert bloqué à la limite {cap}', max(got) == cap and len(got) == 6, f'obtenu {got}'); n += 1
+dvs = [(pb.memory[A('wOTPartyMon1DVs') + 48 * i], pb.memory[A('wOTPartyMon1DVs') + 48 * i + 1]) for i in range(6)]
+check('DV des boss aléatoires (Albert)', len(set(dvs)) > 1 and (0xFF, 0xFF) not in dvs, f'obtenu {dvs}'); n += 1
 # Objets tenus (realiste_objets.py) : fétiche, sinon Repos -> Baie Menthe, Reflet/Lilliput -> Poudre Claire, critique -> Lentilscope, sinon objet de l'espèce
 IT = {k: i for i, k in enumerate(re.findall(r'\tconst (\w+)', open(F + 'constants/item_constants.asm', encoding='utf-8').read().split('NUM_ITEMS')[0]))}
 HELD = re.findall(r'\tdb (\w+)\s*; (\w+)', open(F + 'data/trainers/realiste_held_items.asm', encoding='utf-8').read())

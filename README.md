@@ -77,7 +77,7 @@ Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« R�
 - **Objets tenus seulement chez les boss avant le 4e badge** (champions, rival…), puis chez tous les dresseurs.
 - **4 Pokémon minimum** à partir de la Tour Radio, **6 pour les boss** qui font monter la limite de niveau.
 - **Équipes A/B/C** : après Mortimer, le joueur choisit l'ordre de 3 arènes ; chaque dresseur de ces zones a 3 équipes selon le nombre de ces badges déjà obtenus.
-- Champions, Conseil des 4, rival, Blue et Red : **IV parfaits**.
+- Champions, Conseil des 4, rival, Blue et Red : **IV aléatoires**.
 - **Objets tenus** par tous les dresseurs : objet fétiche (Ballelumière, Masse Os…), sinon l'objet le plus utile selon le Pokémon et ses attaques (Restes, Baie Menthe avec Repos, Lentilscope avec une attaque à critiques, objets de type…).
 
 ### IA de combat (inspirée de Run & Bun)

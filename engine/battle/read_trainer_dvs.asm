@@ -14,7 +14,14 @@ GetTrainerDVs:
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
-
+; Réaliste : 0/0 = DV aléatoires (boss)
+	or c
+	jr nz, .done
+	call Random
+	ld b, a
+	call Random
+	ld c, a
+.done
 	pop hl
 	ret
 
