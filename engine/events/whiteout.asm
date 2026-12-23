@@ -7,6 +7,15 @@ OverworldWhiteoutScript::
 	callasm OverworldBGMap
 
 Script_Whiteout:
+; Réaliste (Nuzlocke) : perdre = fin de la partie ; la sauvegarde est effacée et le jeu redémarre (23/12)
+	checkevent EVENT_REALISTE_NO_NUZLOCKE
+	iftrue .classic
+	writetext .RealisteGameOverText
+	waitbutton
+	special FadeOutToWhite
+	pause 40
+	callasm RealisteGameOver
+.classic
 	writetext .WhitedOutText
 	waitbutton
 	special FadeOutToWhite
@@ -27,6 +36,31 @@ Script_Whiteout:
 .WhitedOutText:
 	text_far _WhitedOutText
 	text_end
+
+.RealisteGameOverText:
+	text "Your whole team"
+	line "has fainted!"
+	para "The NUZLOCKE run"
+	line "ends here…"
+	para "Your save file"
+	line "is erased."
+	done
+
+RealisteGameOver:
+; invalide la sauvegarde (principale et de secours) puis redémarre : l'écran titre n'a plus de « Continuer »
+	ld a, BANK(sCheckValue1)
+	call OpenSRAM
+	xor a
+	ld [sCheckValue1], a
+	ld [sCheckValue2], a
+	call CloseSRAM
+	ld a, BANK(sBackupCheckValue1)
+	call OpenSRAM
+	xor a
+	ld [sBackupCheckValue1], a
+	ld [sBackupCheckValue2], a
+	call CloseSRAM
+	jp Reset
 
 OverworldBGMap:
 	call ClearPalettes

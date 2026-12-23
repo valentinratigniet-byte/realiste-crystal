@@ -127,6 +127,12 @@ def want_item(sp, mv):
     if MOVES['DOUBLE_TEAM'] in mv or MOVES['MINIMIZE'] in mv: return IT['BRIGHTPOWDER']
     if CRIT & set(mv): return IT['SCOPE_LENS']
     return it
+for c, t, kb, mp, items in [('BUG_CATCHER', 'WADE1', 0x07, 'ROUTE_31', False), ('FALKNER', 'FALKNER1', 0x00, 'VIOLET_GYM', True)]:  # objets avant le 4e badge : boss seulement
+    g, k = mapid(mp)
+    call('ReadTrainerParty', {A('wOtherTrainerClass'): classes.index(c), A('wOtherTrainerID'): tid(c, t), A('wJohtoBadges'): kb,
+                              A('wKantoBadges'): 0, A('wMapGroup'): g, A('wMapNumber'): k, A('wInBattleTowerBattle'): 0, A('wLinkMode'): 0})
+    got = [pb.memory[A('wOTPartyMon1') + 48 * i + 1] for i in range(pb.memory[A('wOTPartyCount')])]
+    check(f'objets {c} {t} badges={kb:#04x}', all(got) if items else not any(got), f'obtenu {got}'); n += 1
 for c, t, mp in [('RED', 'RED1', 'SILVER_CAVE_ROOM_3'), ('RED', 'RED2', 'SILVER_CAVE_ROOM_3'), ('CHAMPION', 'LANCE2', 'LANCES_ROOM'), ('FALKNER', 'FALKNER1', 'VIOLET_GYM'),
                  ('BRUNO', 'BRUNO2', 'BRUNOS_ROOM'), ('BUG_CATCHER', 'WADE1', 'ROUTE_31'), ('WHITNEY', 'WHITNEY2', 'GOLDENROD_GYM')]:
     read_levels(c, t, 0xFF, mp)

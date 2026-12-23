@@ -29,7 +29,7 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 >
 > **Shiny clause**: a shiny Pokémon can **always** be caught, on top of the area's catch, which it doesn't use up.
 >
-> Safety net: if your whole team faints, your first Pokémon comes back with its HP, otherwise the game would be stuck.
+> **Losing = game over**: if your whole team faints (lost battle, or poison outside battle), the game says "The NUZLOCKE run ends here…", **erases the save file** and restarts on the title screen: only New Game is left. Even if you still have living Pokémon in the PC.
 
 #### 2. Level cap based on badges
 | If on | If off |
@@ -72,6 +72,7 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 ### Trainers
 - **Every team rebuilt** area by area, by hand: over 400 trainers, each Pokémon with its 4 moves.
 - Moves follow the progression: a TM is only used if the player can get it before the area's boss.
+- **Held items only for bosses before the 4th badge** (Gym Leaders, rival…), then for every trainer.
 - **At least 4 Pokémon** from the Radio Tower on, **6 for bosses** that raise the level cap.
 - **A/B/C teams**: after Morty you choose the order of 3 gyms; every trainer in those areas has 3 teams depending on how many of those badges you already have.
 - Gym Leaders, Elite Four, rival, Blue and Red: **perfect IVs and EVs**.
