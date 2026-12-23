@@ -77,7 +77,6 @@ ReadTrainerParty:
 
 .done
 	call CloseSRAM ; Réaliste : referme la SRAM ouverte pour une équipe B/C
-	farcall BossStatExp ; Réaliste Crystal
 	jp ComputeTrainerReward
 
 .cal2
