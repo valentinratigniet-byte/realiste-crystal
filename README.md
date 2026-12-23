@@ -65,6 +65,7 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 > **Example**: you knock out Falkner's Pidgey. In SET style, Falkner sends his Hoothoot right away against your current Pokémon: no free switch for a type advantage.
 
 ### Other rules (always on)
+- **4th summary page** (Start → POKéMON → STATS): DVs, EVs (stat experience) and happiness.
 - **Experience ×5** from wild and trainer battles (to keep up with the level caps without grinding).
 - Healing items cost twice as much in shops.
 - Run by holding B.
