@@ -2,9 +2,10 @@
 	const PINK_PAGE  ; 1
 	const GREEN_PAGE ; 2
 	const BLUE_PAGE  ; 3
+	const DV_PAGE    ; 4 (Réaliste : DV, EV, bonheur)
 DEF NUM_STAT_PAGES EQU const_value - 1
 
-DEF STAT_PAGE_MASK EQU %00000011
+DEF STAT_PAGE_MASK EQU %00000111
 	const_def 4
 	const STATS_SCREEN_PLACE_FRONTPIC ; 4
 	const STATS_SCREEN_ANIMATE_MON    ; 5
@@ -321,7 +322,7 @@ StatsScreen_GetJoypad:
 StatsScreen_JoypadAction:
 	push af
 	ld a, [wStatsScreenFlags]
-	maskbits NUM_STAT_PAGES
+	and STAT_PAGE_MASK
 	ld c, a
 	pop af
 	bit B_PAD_B, a
@@ -379,11 +380,11 @@ StatsScreen_JoypadAction:
 
 .a_button
 	ld a, c
-	cp BLUE_PAGE ; last page
+	cp NUM_STAT_PAGES ; last page
 	jr z, .b_button
 .d_right
 	inc c
-	ld a, BLUE_PAGE ; last page
+	ld a, NUM_STAT_PAGES ; last page
 	cp c
 	jr nc, .set_page
 	ld c, PINK_PAGE ; first page
@@ -392,7 +393,7 @@ StatsScreen_JoypadAction:
 .d_left
 	dec c
 	jr nz, .set_page
-	ld c, BLUE_PAGE ; last page
+	ld c, NUM_STAT_PAGES ; last page
 	jr .set_page
 
 .done
@@ -513,7 +514,7 @@ StatsScreen_PlaceHorizontalDivider:
 	ret
 
 StatsScreen_PlacePageSwitchArrows:
-	hlcoord 12, 6
+	hlcoord 10, 6
 	ld [hl], '◀'
 	hlcoord 19, 6
 	ld [hl], '▶'
@@ -548,7 +549,7 @@ StatsScreen_LoadGFX:
 
 .ClearBox:
 	ld a, [wStatsScreenFlags]
-	maskbits NUM_STAT_PAGES
+	and STAT_PAGE_MASK
 	ld c, a
 	call StatsScreen_LoadPageIndicators
 	hlcoord 0, 8
@@ -558,7 +559,7 @@ StatsScreen_LoadGFX:
 
 .LoadPals:
 	ld a, [wStatsScreenFlags]
-	maskbits NUM_STAT_PAGES
+	and STAT_PAGE_MASK
 	ld c, a
 	farcall LoadStatsScreenPals
 	call DelayFrame
@@ -568,7 +569,7 @@ StatsScreen_LoadGFX:
 
 .PageTilemap:
 	ld a, [wStatsScreenFlags]
-	maskbits NUM_STAT_PAGES
+	and STAT_PAGE_MASK
 	dec a
 	ld hl, .Jumptable
 	rst JumpTable
@@ -580,6 +581,7 @@ StatsScreen_LoadGFX:
 	dw LoadPinkPage
 	dw LoadGreenPage
 	dw LoadBluePage
+	dw LoadDVPage
 	assert_table_length NUM_STAT_PAGES
 
 LoadPinkPage:
@@ -768,6 +770,109 @@ LoadGreenPage:
 
 .Move:
 	db "CAPACITE/@"
+
+LoadDVPage:
+; Réaliste : DV (0-15), EV (expérience de stat, 0-65535) et bonheur
+	ld de, .Header
+	hlcoord 6, 8
+	call PlaceString
+	ld de, .Labels
+	hlcoord 1, 9
+	ld c, 5
+.labels
+	push bc
+	push hl
+	call PlaceString
+	pop hl
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	inc de
+	pop bc
+	dec c
+	jr nz, .labels
+; DV des PV : bit de poids faible de ATQ, DEF, VIT, SPE
+	ld a, [wTempMonDVs]
+	and $10
+	rrca
+	ld b, a
+	ld a, [wTempMonDVs]
+	and $01
+	add a
+	add a
+	or b
+	ld b, a
+	ld a, [wTempMonDVs + 1]
+	and $10
+	rrca
+	rrca
+	rrca
+	or b
+	ld b, a
+	ld a, [wTempMonDVs + 1]
+	and $01
+	or b
+	hlcoord 6, 9
+	call .PrintDV
+	ld a, [wTempMonDVs]
+	swap a
+	and $f
+	hlcoord 6, 10
+	call .PrintDV
+	ld a, [wTempMonDVs]
+	and $f
+	hlcoord 6, 11
+	call .PrintDV
+	ld a, [wTempMonDVs + 1]
+	swap a
+	and $f
+	hlcoord 6, 12
+	call .PrintDV
+	ld a, [wTempMonDVs + 1]
+	and $f
+	hlcoord 6, 13
+	call .PrintDV
+	ld de, wTempMonStatExp
+	hlcoord 10, 9
+	ld c, 5
+.ev
+	push bc
+	push hl
+	push de
+	lb bc, 2, 5
+	call PrintNum
+	pop de
+	inc de
+	inc de
+	pop hl
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	pop bc
+	dec c
+	jr nz, .ev
+	ld de, .Happiness
+	hlcoord 1, 15
+	call PlaceString
+	hlcoord 12, 15
+	lb bc, 1, 3
+	ld de, wTempMonHappiness
+	jp PrintNum
+
+.PrintDV:
+	ld [wTextDecimalByte], a
+	ld de, wTextDecimalByte
+	lb bc, 1, 2
+	jp PrintNum
+
+.Header:
+	db "DV     EV@"
+.Labels:
+	db "PV@"
+	db "ATQ@"
+	db "DEF@"
+	db "VIT@"
+	db "SPE@"
+.Happiness:
+	db "BONHEUR@"
 
 LoadBluePage:
 	call .PlaceOTInfo
@@ -1112,23 +1217,28 @@ StatsScreen_AnimateEgg:
 	ret
 
 StatsScreen_LoadPageIndicators:
-	hlcoord 13, 5
+; Réaliste : 4 pages, petits carrés en 11, 13, 15, 17 ; grand carré sur la page c
+	push bc
+	hlcoord 11, 5
+	ld b, NUM_STAT_PAGES
+.small
+	push hl
 	ld a, $36 ; first of 4 small square tiles
 	call .load_square
-	hlcoord 15, 5
-	ld a, $36 ; " " " "
-	call .load_square
-	hlcoord 17, 5
-	ld a, $36 ; " " " "
-	call .load_square
+	pop hl
+	inc hl
+	inc hl
+	dec b
+	jr nz, .small
+	pop bc
+	hlcoord 9, 5
 	ld a, c
-	cp GREEN_PAGE
+.find
+	inc hl
+	inc hl
+	dec a
+	jr nz, .find
 	ld a, $3a ; first of 4 large square tiles
-	hlcoord 13, 5 ; PINK_PAGE (< GREEN_PAGE)
-	jr c, .load_square
-	hlcoord 15, 5 ; GREEN_PAGE (= GREEN_PAGE)
-	jr z, .load_square
-	hlcoord 17, 5 ; BLUE_PAGE (> GREEN_PAGE)
 .load_square
 	push bc
 	ld [hli], a

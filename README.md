@@ -66,6 +66,7 @@ Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« R�
 > **Exemple** : tu mets K.O. le Roucool d'Albert. En DÉFINI, Albert envoie aussitôt son Hoothoot face à ton Pokémon actuel : pas de changement gratuit pour l'avantage de type.
 
 ### Autres règles (toujours actives)
+- **4e page du résumé** (Start → POKéMON → STATS) : DV, EV (expérience de stat) et bonheur.
 - **Expérience ×5** en combat sauvage et contre les dresseurs (pour suivre les limites de niveau sans farmer).
 - Objets de soin deux fois plus chers en boutique.
 - Course en maintenant B.
