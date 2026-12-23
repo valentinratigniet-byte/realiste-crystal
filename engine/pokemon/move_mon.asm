@@ -1910,6 +1910,9 @@ RealisteZoneCheck:
 	ld a, [wNumBalls]
 	and a
 	ret z
+	ld bc, wEnemyMonDVs ; clause du chromatique : toujours capturable, la zone n'est pas consommée
+	farcall CheckShininess
+	jr c, .allowed
 	ld a, [wMapGroup]
 	ld b, a
 	ld a, [wMapNumber]
@@ -1925,6 +1928,14 @@ RealisteZoneCheck:
 	ld a, c
 	and a
 	ret nz ; zone déjà utilisée
+	push de
+	farcall RealisteOwnsFamily ; clause des doublons : famille déjà possédée, vivante -> la zone n'est pas consommée
+	pop de
+	jr nc, .not_dupe
+	ld a, 2 ; capture refusée (doublon)
+	ld [wRealisteCatchAllowed], a
+	ret
+.not_dupe
 	ld hl, wRealisteZones
 	ld b, SET_FLAG
 	call FlagAction

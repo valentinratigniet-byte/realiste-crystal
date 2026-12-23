@@ -25,6 +25,10 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 
 > **Example**: on Route 30 you first meet a Pidgey and knock it out. The Mareep you meet next cannot be caught: the game says "Only one catch per area!" and the Ball is not used. Later, your Cyndaquil faints against Falkner: it stays at 0 HP for the rest of the game.
 >
+> **Dupes clause**: if the first encounter of an area belongs to a family you already own **alive** (in your party or in the PC), it doesn't count: the game says "Family already caught: find another POKéMON!" and the next encounter in that area is still your catch. Example: your Pikachu is alive in the PC; on Route 2 a Raichu shows up first: it doesn't count, the next Pokémon can be caught. If your Pikachu has fainted, the Raichu counts as your area encounter.
+>
+> **Shiny clause**: a shiny Pokémon can **always** be caught, on top of the area's catch, which it doesn't use up.
+>
 > Safety net: if your whole team faints, your first Pokémon comes back with its HP, otherwise the game would be stuck.
 
 #### 2. Level cap based on badges
@@ -61,6 +65,7 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 > **Example**: you knock out Falkner's Pidgey. In SET style, Falkner sends his Hoothoot right away against your current Pokémon: no free switch for a type advantage.
 
 ### Other rules (always on)
+- **Double experience** from wild and trainer battles (to keep up with the level caps without grinding).
 - Healing items cost twice as much in shops.
 - Run by holding B.
 
