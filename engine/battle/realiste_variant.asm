@@ -224,7 +224,7 @@ RealisteGiveHeldItem::
 	ld [hl], c
 	ret
 
-RealisteItemBosses: ; mêmes classes que BossStatExp
+RealisteItemBosses: ; champions, Conseil 4, rival, Blue et Red
 	db FALKNER, WHITNEY, BUGSY, MORTY, PRYCE, JASMINE, CHUCK, CLAIR
 	db BROCK, MISTY, LT_SURGE, ERIKA, JANINE, SABRINA, BLAINE, BLUE
 	db WILL, KOGA, BRUNO, KAREN, CHAMPION, RIVAL1, RIVAL2, RED

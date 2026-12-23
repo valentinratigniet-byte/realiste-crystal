@@ -76,7 +76,7 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 - **Held items only for bosses before the 4th badge** (Gym Leaders, rival…), then for every trainer.
 - **At least 4 Pokémon** from the Radio Tower on, **6 for bosses** that raise the level cap.
 - **A/B/C teams**: after Morty you choose the order of 3 gyms; every trainer in those areas has 3 teams depending on how many of those badges you already have.
-- Gym Leaders, Elite Four, rival, Blue and Red: **perfect IVs and EVs**.
+- Gym Leaders, Elite Four, rival, Blue and Red: **perfect IVs**.
 - **Held items** for every trainer: the signature item (Light Ball, Thick Club…), otherwise the most useful item for that Pokémon and its moves (Leftovers, Mint Berry with Rest, Scope Lens with a high-critical move, type-boosting items…).
 
 ### Battle AI (inspired by Run & Bun)
