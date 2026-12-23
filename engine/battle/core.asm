@@ -6074,6 +6074,18 @@ LoadEnemyMon:
 
 ; All trainers have preset DVs, determined by class
 ; See GetTrainerDVs for more on that
+; Réaliste : en combat de dresseur, DV lus dans l'équipe adverse (aléatoires pour les boss)
+	ld a, [wBattleMode]
+	cp TRAINER_BATTLE
+	jr nz, .realiste_not_trainer
+	ld hl, wOTPartyMon1DVs
+	ld a, [wCurPartyMon]
+	call GetPartyLocation
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	jr .UpdateDVs
+.realiste_not_trainer
 	farcall GetTrainerDVs
 ; These are the DVs we'll use if we're actually in a trainer battle
 	ld a, [wBattleMode]
