@@ -26,6 +26,10 @@ Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« R�
 
 > **Exemple** : sur la Route 30, tu rencontres d'abord un Roucool, que tu mets K.O. Le Wattouat que tu croises ensuite ne peut plus être capturé : le jeu affiche « Une seule capture par zone ! » et la Ball n'est pas utilisée. Plus tard, ton Héricendre tombe K.O. contre Albert : il reste à 0 PV pour le reste de la partie.
 >
+> **Clause des doublons** : si la première rencontre d'une zone est d'une famille que tu possèdes déjà **vivante** (dans l'équipe ou au PC), elle ne compte pas : le jeu affiche « Famille déjà capturée : cherche un autre POKéMON ! » et la prochaine rencontre de la zone reste ta chance de capture. Exemple : ton Pikachu est vivant au PC ; sur la Route 2, un Raichu apparaît en premier : il ne compte pas, le Pokémon suivant peut être capturé. Si ton Pikachu est K.O., le Raichu compte comme ta rencontre de zone.
+>
+> **Clause du chromatique** : un Pokémon chromatique (shiny) peut **toujours** être capturé, en plus de la capture de la zone, qu'il ne consomme pas.
+>
 > Garde-fou : si toute ton équipe est K.O., le premier Pokémon revient avec ses PV, sinon la partie resterait bloquée.
 
 #### 2. Limite de niveau selon les badges
@@ -62,6 +66,7 @@ Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« R�
 > **Exemple** : tu mets K.O. le Roucool d'Albert. En DÉFINI, Albert envoie aussitôt son Hoothoot face à ton Pokémon actuel : pas de changement gratuit pour l'avantage de type.
 
 ### Autres règles (toujours actives)
+- **Expérience doublée** en combat sauvage et contre les dresseurs (pour suivre les limites de niveau sans farmer).
 - Objets de soin deux fois plus chers en boutique.
 - Course en maintenant B.
 

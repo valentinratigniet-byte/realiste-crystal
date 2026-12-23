@@ -215,10 +215,14 @@ PokeBallEffect:
 	dec a
 	jp nz, UseBallInTrainerBattle
 
-	ld a, [wRealisteCatchAllowed] ; Réaliste Crystal (Nuzlocke) : une capture par zone
-	and a
-	jr nz, .zone_ok
+	ld a, [wRealisteCatchAllowed] ; Réaliste Crystal (Nuzlocke) : une capture par zone (1 = permise, 2 = doublon)
+	cp 1
+	jr z, .zone_ok
 	ld hl, RealisteOneCatchText
+	and a
+	jr z, .realiste_refuse
+	ld hl, RealisteDupeText
+.realiste_refuse
 	call PrintText
 	ld a, $2 ; Ball non utilisée
 	ld [wItemEffectSucceeded], a
@@ -2687,6 +2691,12 @@ ItemCantGetOnText:
 RealisteOneCatchText:
 	text "Une seule capture"
 	line "par zone!"
+	prompt
+
+RealisteDupeText: ; clause des doublons
+	text "Famille déjà"
+	line "capturée: cherche"
+	cont "un autre #MON!"
 	prompt
 
 BallBoxFullText:

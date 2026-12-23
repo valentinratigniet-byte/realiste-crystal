@@ -7126,6 +7126,18 @@ GiveExperiencePoints:
 	ld a, [wBattleMode]
 	dec a
 	call nz, BoostExp
+; Réaliste : expérience doublée (sauvages et dresseurs), plafonnée à 65535
+	ldh a, [hProduct + 3]
+	add a
+	ldh [hProduct + 3], a
+	ldh a, [hProduct + 2]
+	adc a
+	ldh [hProduct + 2], a
+	jr nc, .realiste_exp_ok
+	ld a, $ff
+	ldh [hProduct + 2], a
+	ldh [hProduct + 3], a
+.realiste_exp_ok
 ; Boost experience for Lucky Egg
 	push bc
 	ld a, MON_ITEM
@@ -8205,9 +8217,9 @@ InitEnemyTrainer:
 InitEnemyWildmon:
 	ld a, WILD_BATTLE
 	ld [wBattleMode], a
-	farcall RealisteZoneCheck
 	farcall StubbedTrainerRankings_WildBattles
 	call LoadEnemyMon
+	farcall RealisteZoneCheck ; Réaliste : après LoadEnemyMon (les DV servent à la règle du chromatique)
 	ld hl, wEnemyMonMoves
 	ld de, wWildMonMoves
 	ld bc, NUM_MOVES

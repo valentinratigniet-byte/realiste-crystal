@@ -178,6 +178,22 @@ rf = call('RealisteLevelCap', {A('wJohtoBadges'): 0x0F, nocap[0]: base | nocap[1
 pb.memory[nocap[0]] = base & ~nocap[1] & 0xFF
 rf = call('RealisteLevelCap', {A('wJohtoBadges'): 0x0F}); check('limite réactivée', rf.B < 100, f'obtenu {rf.B}')
 
+# Clause des doublons (RealisteOwnsFamily) : carry si la famille de wTempEnemyMonSpecies est déjà dans l'équipe, vivante
+for enemy, hp, want in [('RAICHU', 20, True), ('RAICHU', 0, False), ('PIDGEY', 20, False), ('PIKACHU', 20, True)]:
+    ram = {A('wTempEnemyMonSpecies'): SP[enemy], A('wPartyCount'): 1, A('wPartySpecies'): SP['PICHU'], A('wPartySpecies') + 1: 0xFF,
+           A('wPartyMon1HP'): 0, A('wPartyMon1HP') + 1: hp, A('wCurBox'): 0}
+    rf = call('RealisteOwnsFamily', ram); got = bool(rf.F & 0x10)
+    check(f'doublon {enemy} contre PICHU PV={hp}', got == want, f'carry {got}'); n += 1
+
+# Clause du chromatique (RealisteZoneCheck) : zones toutes utilisées ; un chromatique reste capturable, pas un normal
+for dvs, want in [((0xAA, 0xAA), 1), ((0x00, 0x00), 0)]:
+    g, k = mapid('ROUTE_29')
+    ram = {A('wBattleType'): 0, A('wNumBalls'): 1, A('wEnemyMonDVs'): dvs[0], A('wEnemyMonDVs') + 1: dvs[1], A('wMapGroup'): g, A('wMapNumber'): k}
+    ram.update({A('wRealisteZones') + i: 0xFF for i in range(A('wRealisteCatchAllowed') - A('wRealisteZones'))})
+    nz = evflag('EVENT_REALISTE_NO_NUZLOCKE'); ram[nz[0]] = pb.memory[nz[0]] & ~nz[1] & 0xFF  # règle Nuzlocke active
+    call('RealisteZoneCheck', ram); got = pb.memory[A('wRealisteCatchAllowed')]
+    check(f'chromatique DV={dvs}', got == want, f'obtenu {got}'); n += 1
+
 # 3. Bonus des sauvages (RealisteWildZoneBonus) : Route 38 = +4 par badge (2 au plus), Route 37 = rien
 for mp, b, want in [('ROUTE_38', 0x0F, 35), ('ROUTE_38', 0x1F, 39), ('ROUTE_38', 0x3F, 43), ('ROUTE_38', 0x7F, 43), ('LAKE_OF_RAGE', 0x2F, 39), ('ROUTE_37', 0x3F, 35),
                       # zone 8 : +4 par badge, les 3 comptés ; Caverne Sombre côté Mauville et Mont Creuset 1F inchangés

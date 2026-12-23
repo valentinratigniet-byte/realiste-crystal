@@ -214,3 +214,132 @@ RealisteCritMoves:
 	db SLASH, KARATE_CHOP, RAZOR_LEAF, CRABHAMMER, CROSS_CHOP, AEROBLAST, -1
 
 INCLUDE "data/trainers/realiste_held_items.asm"
+
+RealisteOwnsFamily::
+; Réaliste Crystal (Nuzlocke, clause des doublons) : carry si le joueur a déjà, vivant, un Pokémon de la même famille
+; que wTempEnemyMonSpecies, dans l'équipe (PV > 0) ou au PC (un Pokémon K.O. ne peut pas y être déposé).
+	ld a, [wTempEnemyMonSpecies]
+	call .root
+	ld d, a
+	ld a, [wPartyCount]
+	and a
+	jr z, .boxes
+	ld e, a
+	ld hl, wPartySpecies
+	ld bc, wPartyMon1HP
+.party
+	ld a, [hli]
+	push hl
+	cp EGG
+	jr z, .party_next
+	call .root
+	cp d
+	jr nz, .party_next
+	ld a, [bc]
+	ld h, a
+	inc bc
+	ld a, [bc]
+	dec bc
+	or h
+	jr nz, .found_party
+.party_next
+	ld hl, PARTYMON_STRUCT_LENGTH
+	add hl, bc
+	ld b, h
+	ld c, l
+	pop hl
+	dec e
+	jr nz, .party
+.boxes
+	ld a, BANK(sBox) ; boîte courante (copie de travail)
+	call OpenSRAM
+	ld hl, sBoxCount
+	call .scan
+	jr c, .found_sram
+	ld e, 0
+	ld bc, .BoxAddresses
+.box
+	ld a, [wCurBox]
+	cp e
+	jr z, .box_next ; déjà lue dans sBox
+	ld a, [bc]
+	call OpenSRAM
+	inc bc
+	ld a, [bc]
+	ld l, a
+	inc bc
+	ld a, [bc]
+	ld h, a
+	dec bc
+	dec bc
+	call .scan
+	jr c, .found_sram
+.box_next
+	inc bc
+	inc bc
+	inc bc
+	inc e
+	ld a, e
+	cp NUM_BOXES
+	jr nz, .box
+	call CloseSRAM
+	and a
+	ret
+.found_sram
+	call CloseSRAM
+	scf
+	ret
+.found_party
+	pop hl
+	scf
+	ret
+
+.scan
+; hl = début d'une boîte (nombre puis espèces) ; carry si un Pokémon de la famille d y est. Écrase a, hl.
+	push bc
+	ld a, [hli]
+	cp MONS_PER_BOX + 1
+	jr nc, .scan_no ; boîte jamais initialisée
+	and a
+	jr z, .scan_no
+	ld b, a
+.scan_loop
+	ld a, [hli]
+	cp EGG
+	jr z, .scan_next
+	call .root
+	cp d
+	jr z, .scan_yes
+.scan_next
+	dec b
+	jr nz, .scan_loop
+.scan_no
+	pop bc
+	and a
+	ret
+.scan_yes
+	pop bc
+	scf
+	ret
+
+.root
+; a = espèce -> a = forme de base de sa famille. Garde hl.
+	push hl
+	dec a
+	ld hl, RealisteFamilies
+	add l
+	ld l, a
+	adc h
+	sub l
+	ld h, a
+	ld a, [hl]
+	pop hl
+	ret
+
+.BoxAddresses:
+for n, 1, NUM_BOXES + 1
+	db BANK(sBox{d:n})
+	dw sBox{d:n}
+endr
+
+INCLUDE "data/pokemon/realiste_families.asm"

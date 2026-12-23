@@ -44,3 +44,5 @@ gfx/pokemon/*/frames.asm
 *.ss[0-9]
 realiste/rgbds-*.tar.xz
 __pycache__/
+config/
+log/
