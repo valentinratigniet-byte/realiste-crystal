@@ -30,7 +30,7 @@ Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« R�
 >
 > **Clause du chromatique** : un Pokémon chromatique (shiny) peut **toujours** être capturé, en plus de la capture de la zone, qu'il ne consomme pas.
 >
-> Garde-fou : si toute ton équipe est K.O., le premier Pokémon revient avec ses PV, sinon la partie resterait bloquée.
+> **Perdre = fin de la partie** : si toute ton équipe est K.O. (combat perdu, ou poison hors combat), le jeu affiche « Le défi NUZLOCKE s'arrête ici… », **efface la sauvegarde** et redémarre sur l'écran titre : il ne reste que Nouvelle partie. Même s'il te reste des Pokémon vivants au PC.
 
 #### 2. Limite de niveau selon les badges
 | Si tu actives | Si tu désactives |
@@ -73,6 +73,7 @@ Au tout premier dialogue (ta mère, au rez-de-chaussée), le jeu affiche **« R�
 ### Dresseurs
 - **Toutes les équipes refaites** zone par zone, à la main : plus de 400 dresseurs, chacun avec ses 4 attaques.
 - Les attaques respectent la progression : une CT n'est utilisée que si le joueur peut l'avoir avant le boss de la zone.
+- **Objets tenus seulement chez les boss avant le 4e badge** (champions, rival…), puis chez tous les dresseurs.
 - **4 Pokémon minimum** à partir de la Tour Radio, **6 pour les boss** qui font monter la limite de niveau.
 - **Équipes A/B/C** : après Mortimer, le joueur choisit l'ordre de 3 arènes ; chaque dresseur de ces zones a 3 équipes selon le nombre de ces badges déjà obtenus.
 - Champions, Conseil des 4, rival, Blue et Red : **IV et EV parfaits**.

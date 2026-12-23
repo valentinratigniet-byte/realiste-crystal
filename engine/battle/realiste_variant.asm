@@ -138,6 +138,23 @@ RealisteGiveHeldItem::
 	ld hl, MON_ITEM ; écrasé : en combat de dresseur, TryAddMonToParty y met wEnemyMonItem (reste du combat précédent)
 	add hl, de
 	push hl
+; avant le 4e badge de Johto, seuls les boss (champions, rival…) ont des objets (Valentin, 23/12)
+	push de
+	ld hl, wJohtoBadges
+	ld b, 1
+	call CountSetBits
+	cp 4
+	jr nc, .with_items
+	ld a, [wOtherTrainerClass]
+	ld hl, RealisteItemBosses
+	ld de, 1
+	call IsInArray
+	jr c, .with_items
+	pop de
+	ld c, NO_ITEM
+	jr .done
+.with_items
+	pop de
 	ld a, [de]
 	dec a
 	ld c, a
@@ -206,6 +223,12 @@ RealisteGiveHeldItem::
 	pop hl
 	ld [hl], c
 	ret
+
+RealisteItemBosses: ; mêmes classes que BossStatExp
+	db FALKNER, WHITNEY, BUGSY, MORTY, PRYCE, JASMINE, CHUCK, CLAIR
+	db BROCK, MISTY, LT_SURGE, ERIKA, JANINE, SABRINA, BLAINE, BLUE
+	db WILL, KOGA, BRUNO, KAREN, CHAMPION, RIVAL1, RIVAL2, RED
+	db -1
 
 RealisteSignatureItems:
 	db LIGHT_BALL, THICK_CLUB, STICK, METAL_POWDER, -1
