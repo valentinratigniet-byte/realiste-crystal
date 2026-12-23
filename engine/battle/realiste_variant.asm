@@ -138,6 +138,27 @@ RealisteGiveHeldItem::
 	ld hl, MON_ITEM ; écrasé : en combat de dresseur, TryAddMonToParty y met wEnemyMonItem (reste du combat précédent)
 	add hl, de
 	push hl
+; Albert et Hector avant le 2e badge : seulement des Restes, sur le 6e Pokémon (Valentin, 23/12)
+	ld a, [wOtherTrainerClass]
+	cp FALKNER
+	jr z, .early_leader
+	cp BUGSY
+	jr nz, .not_early
+.early_leader
+	push de
+	ld hl, wJohtoBadges
+	ld b, 1
+	call CountSetBits
+	pop de
+	cp 2
+	jr nc, .not_early
+	ld c, NO_ITEM
+	ld a, [wOTPartyCount]
+	cp PARTY_LENGTH
+	jp nz, .done
+	ld c, LEFTOVERS
+	jp .done
+.not_early
 ; avant le 4e badge de Johto, seuls les boss (champions, rival…) ont des objets (Valentin, 23/12)
 	push de
 	ld hl, wJohtoBadges
