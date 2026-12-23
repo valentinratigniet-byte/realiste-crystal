@@ -7126,18 +7126,28 @@ GiveExperiencePoints:
 	ld a, [wBattleMode]
 	dec a
 	call nz, BoostExp
-; Réaliste : expérience doublée (sauvages et dresseurs), plafonnée à 65535
-	ldh a, [hProduct + 3]
-	add a
-	ldh [hProduct + 3], a
+; Réaliste : expérience ×5 (sauvages et dresseurs, 23/12), plafonnée à 65535
+	push de
 	ldh a, [hProduct + 2]
-	adc a
+	ld d, a
+	ldh a, [hProduct + 3]
+	ld e, a
+	ld h, d
+	ld l, e
+	add hl, hl
+	jr c, .realiste_exp_cap
+	add hl, hl
+	jr c, .realiste_exp_cap
+	add hl, de
+	jr nc, .realiste_exp_store
+.realiste_exp_cap
+	ld hl, $ffff
+.realiste_exp_store
+	ld a, h
 	ldh [hProduct + 2], a
-	jr nc, .realiste_exp_ok
-	ld a, $ff
-	ldh [hProduct + 2], a
+	ld a, l
 	ldh [hProduct + 3], a
-.realiste_exp_ok
+	pop de
 ; Boost experience for Lucky Egg
 	push bc
 	ld a, MON_ITEM
