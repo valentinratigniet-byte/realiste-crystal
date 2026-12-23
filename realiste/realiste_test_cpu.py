@@ -75,28 +75,46 @@ for f in sorted(glob.glob(S + 'realiste_zone5*_sets.txt')) + [S + 'realiste_jasm
         c, t = head.split(); t, _, var = t.partition('/'); var = var or 'A'
         want = [(int(m.split(':')[0].split()[0]), SP[m.split(':')[0].split()[1]], [MOVES[FR[norm(x)]] for x in m.split(':')[1].split(',')]) for m in mons]
         for b in ([0x7F] if f in ZONE8 else B9[var] if f in ZONE9 else BADGES[var]):
-            call('ReadTrainerParty', {A('wOtherTrainerClass'): classes.index(c), A('wOtherTrainerID'): tid(c, t),
-                                      A('wJohtoBadges'): b, A('wInBattleTowerBattle'): 0, A('wLinkMode'): 0})
+            ram = {A('wOtherTrainerClass'): classes.index(c), A('wOtherTrainerID'): tid(c, t),
+                   A('wJohtoBadges'): b, A('wInBattleTowerBattle'): 0, A('wLinkMode'): 0}
+            cap = call('RealisteLevelCap', ram).B  # niveaux adverses bloqués à la limite en cours (23/12)
+            want_c = [(min(lv, cap), sp, mv) for lv, sp, mv in want]
+            call('ReadTrainerParty', ram)
             got = []
             for i in range(pb.memory[A('wOTPartyCount')]):
                 m0 = A('wOTPartyMon1') + 48 * i
                 got.append((pb.memory[m0 + 0x1F], pb.memory[m0], [x for x in pb.memory[m0 + 2:m0 + 6] if x]))
-            check(f'{c} {t} {var} badges={b:#04x}', got == want, f'\n  attendu {want}\n  obtenu  {got}')
+            check(f'{c} {t} {var} badges={b:#04x}', got == want_c, f'\n  attendu {want_c}\n  obtenu  {got}')
             n += 1
             if DEBUG: print(got, want, flush=True); sys.exit()
 # Kanto : champions lus dans une arène de Kanto avec 0, 1, 3 et 7 badges de Kanto (+ 2 par badge) ; Blue et Red fixes ;
 # revanches « courant de Kanto » lues à Johto (Route 30) avec 5 badges de Kanto : + 10
-def read_levels(c, t, kb, mp):
+def evflag(name):  # numéro d'événement : const et const_skip avancent de 1, const_next N saute à N
+    i = 0
+    for l in open(F + 'constants/event_flags.asm', encoding='utf-8'):
+        m = re.match(r'\t(const_def|const_skip|const_next|const) ?(\w*)', l)
+        if not m: continue
+        if m[1] == 'const_def': i = int(m[2] or 0)
+        elif m[1] == 'const_next': i = int(m[2], 0)
+        elif m[1] == 'const' and m[2] == name: return A('wEventFlags') + i // 8, 1 << (i % 8)
+        else: i += 1
+    raise KeyError(name)
+def read_levels(c, t, kb, mp, events=()):
+    global CAP
     g, k = mapid(mp)
-    call('ReadTrainerParty', {A('wOtherTrainerClass'): classes.index(c), A('wOtherTrainerID'): tid(c, t), A('wJohtoBadges'): 0xFF,
-                              A('wKantoBadges'): kb, A('wMapGroup'): g, A('wMapNumber'): k, A('wInBattleTowerBattle'): 0, A('wLinkMode'): 0})
+    ram = {A('wOtherTrainerClass'): classes.index(c), A('wOtherTrainerID'): tid(c, t), A('wJohtoBadges'): 0xFF,
+           A('wKantoBadges'): kb, A('wMapGroup'): g, A('wMapNumber'): k, A('wInBattleTowerBattle'): 0, A('wLinkMode'): 0}
+    for e in events:
+        ad, bit = evflag(e); ram[ad] = ram.get(ad, 0) | bit
+    CAP = call('RealisteLevelCap', ram).B
+    call('ReadTrainerParty', ram)
     return [pb.memory[A('wOTPartyMon1') + 48 * i + 0x1F] for i in range(pb.memory[A('wOTPartyCount')])]
 for l in open(S + 'realiste_kanto_sets.txt', encoding='utf-8').readlines() + open(S + 'realiste_kanto_dresseurs_sets.txt', encoding='utf-8').readlines():
     if l.startswith('#'): continue
     head, *mons = [x.strip() for x in l.split('|')]; c, t = head.split(); base = [int(m.split()[0]) for m in mons]
     for kb in (0, 0x01, 0x07, 0x7F):
         d = 0 if c in ('BLUE', 'RED') else 2 * bin(kb).count('1')
-        got = read_levels(c, t, kb, 'PEWTER_GYM'); check(f'Kanto {head} badges Kanto={kb:#04x}', got == [x + d for x in base], f'obtenu {got}'); n += 1
+        got = read_levels(c, t, kb, 'PEWTER_GYM'); check(f'Kanto {head} badges Kanto={kb:#04x}', got == [min(x + d, CAP) for x in base], f'obtenu {got}'); n += 1
         if kb == 0:
             want = [(SP[m.split(':')[0].split()[1]], [MOVES[FR[norm(x)]] for x in m.split(':')[1].split(',')]) for m in mons]
             gotm = [(pb.memory[A('wOTPartyMon1') + 48 * i], [x for x in pb.memory[A('wOTPartyMon1') + 48 * i + 2:A('wOTPartyMon1') + 48 * i + 6] if x]) for i in range(len(got))]
@@ -104,15 +122,22 @@ for l in open(S + 'realiste_kanto_sets.txt', encoding='utf-8').readlines() + ope
 for l in open(S + 'realiste_revanches_sets.txt', encoding='utf-8'):
     if l.startswith('#') or ' | 66 ' not in l: continue
     head, *mons = [x.strip() for x in l.split('|')]; c, t = head.split(); base = [int(m.split()[0]) for m in mons]
-    got = read_levels(c, t, 0x1F, 'ROUTE_30'); check(f'revanche Kanto {head}', got == [x + 10 for x in base], f'obtenu {got}'); n += 1
+    got = read_levels(c, t, 0x1F, 'ROUTE_30'); check(f'revanche Kanto {head}', got == [min(x + 10, CAP) for x in base], f'obtenu {got}'); n += 1
 for l in open(S + 'realiste_revanches_champions_sets.txt', encoding='utf-8'):  # revanches après Red : niveau 100 partout, même à Kanto
     if l.startswith('#'): continue
     head, *mons = [x.strip() for x in l.split('|')]; c, t = head.split()
-    got = read_levels(c, t, 0xFF, 'PEWTER_GYM'); check(f'revanche {head} niveau 100', got == [100] * 6, f'obtenu {got}'); n += 1
+    got = read_levels(c, t, 0xFF, 'PEWTER_GYM', ('EVENT_BEAT_ELITE_FOUR', 'EVENT_REALISTE_BEAT_RED')); check(f'revanche {head} niveau 100', got == [100] * 6, f'obtenu {got}'); n += 1
     want = [(SP[m.split(':')[0].split()[1]], [MOVES[FR[norm(x)]] for x in m.split(':')[1].split(',')]) for m in mons]
     gotm = [(pb.memory[A('wOTPartyMon1') + 48 * i], [x for x in pb.memory[A('wOTPartyMon1') + 48 * i + 2:A('wOTPartyMon1') + 48 * i + 6] if x]) for i in range(6)]
     check(f'revanche {head} espèces/attaques', gotm == want, f'\n  attendu {want}\n  obtenu  {gotm}')
-got = read_levels('COOLTRAINERM', 'GAVEN3', 0x1F, 'ROUTE_26'); check('Route 26 sans décalage Kanto', got[0] == 54, f'obtenu {got}')
+got = read_levels('COOLTRAINERM', 'GAVEN3', 0x1F, 'ROUTE_26'); check('Route 26 sans décalage Kanto', got[0] == min(54, CAP), f'obtenu {got}')
+# Limite de niveau appliquée aux adversaires, champions compris : Albert avant le 1er badge
+g, k = mapid('VIOLET_GYM')
+ram = {A('wOtherTrainerClass'): classes.index('FALKNER'), A('wOtherTrainerID'): tid('FALKNER', 'FALKNER1'), A('wJohtoBadges'): 0, A('wKantoBadges'): 0,
+       A('wMapGroup'): g, A('wMapNumber'): k, A('wInBattleTowerBattle'): 0, A('wLinkMode'): 0}
+cap = call('RealisteLevelCap', ram).B; call('ReadTrainerParty', ram)
+got = [pb.memory[A('wOTPartyMon1') + 48 * i + 0x1F] for i in range(pb.memory[A('wOTPartyCount')])]
+check(f'Albert bloqué à la limite {cap}', max(got) == cap and len(got) == 6, f'obtenu {got}'); n += 1
 # Objets tenus (realiste_objets.py) : fétiche, sinon Repos -> Baie Menthe, Reflet/Lilliput -> Poudre Claire, critique -> Lentilscope, sinon objet de l'espèce
 IT = {k: i for i, k in enumerate(re.findall(r'\tconst (\w+)', open(F + 'constants/item_constants.asm', encoding='utf-8').read().split('NUM_ITEMS')[0]))}
 HELD = re.findall(r'\tdb (\w+)\s*; (\w+)', open(F + 'data/trainers/realiste_held_items.asm', encoding='utf-8').read())
@@ -142,16 +167,6 @@ for c, t, mp in [('RED', 'RED1', 'SILVER_CAVE_ROOM_3'), ('RED', 'RED2', 'SILVER_
 print(n, 'lectures d\'équipe')
 
 # 2. Limite de niveau (RealisteLevelCap, renvoyée dans b) : 4 badges = 40 (42 après Peter), 5 = 44, 6 = 48
-def evflag(name):  # numéro d'événement : const et const_skip avancent de 1, const_next N saute à N
-    i = 0
-    for l in open(F + 'constants/event_flags.asm', encoding='utf-8'):
-        m = re.match(r'\t(const_def|const_skip|const_next|const) ?(\w*)', l)
-        if not m: continue
-        if m[1] == 'const_def': i = int(m[2] or 0)
-        elif m[1] == 'const_next': i = int(m[2], 0)
-        elif m[1] == 'const' and m[2] == name: return A('wEventFlags') + i // 8, 1 << (i % 8)
-        else: i += 1
-    raise KeyError(name)
 lance = evflag('EVENT_DECIDED_TO_HELP_LANCE')
 for b, lan, cap in [(0x0F, 0, 40), (0x0F, 1, 42), (0x1F, 1, 44), (0x2F, 0, 44), (0x3F, 1, 48), (0x6F, 1, 48)]:
     snap.seek(0); pb.load_state(snap); base = pb.memory[lance[0]]

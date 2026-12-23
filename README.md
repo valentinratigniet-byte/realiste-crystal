@@ -34,7 +34,7 @@ At the very first dialogue (your mom, downstairs), the game shows **"REALISTE CH
 #### 2. Level cap based on badges
 | If on | If off |
 |---|---|
-| At the cap, a Pokémon **gains no more experience** and **Rare Candy is refused**. The cap rises with badges and some key battles. | No cap (level 100). |
+| At the cap, a Pokémon **gains no more experience** and **Rare Candy is refused**. The cap rises with badges and some key battles. **No opposing Pokémon goes above the cap**, Gym Leaders, rival and Red included (e.g. Falkner's Pidgeotto goes from 16 to 13). | No cap (level 100). |
 
 | When | Cap |
 |---|---|
