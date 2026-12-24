@@ -131,3 +131,24 @@ voir le README (Docker : `realiste/build_docker.sh`)
 - 22/12 : 240/240. Sauvages ajoutés : Germignon Route 36 (niv. 7, 5 %), Héricendre Route 31 (niv. 6, 10 %), Kaiminus Route 32 (niv. 12, 5 %), Rhinocorne Route 45 (niv. 34, 10 %), Florizarre Route 24 et Dracaufeu Route 3 (niv. 58, 5 %), Tortank surf Routes 19-20 (niv. 58, 10 %).
 - Cadeau : 1re arrivée au Port de Carmin, le PROF. CHEN offre 1 starter de Kanto au choix, forme de base niveau 58 (EVENT_REALISTE_KANTO_STARTER).
 - 22/12 (validé) : TOUS les stades de tous les non-légendaires apparaissent à l'état sauvage, starters (3 stades × 6) tous à 10 % ; placement dans Sources/realiste_tous_stades.py (rejouable, refuse de faire disparaître une espèce) ; contrôle : realiste_obtenables.py (« jamais à l'état sauvage : [] »).
+
+## Ajouts du 23/12 (faits, testés, envoyés sur GitHub)
+- Règles au choix en début de partie (Nuzlocke, limite de niveau, objets en combat, style Défini) ; dépôt public + branche `english` (CI verte).
+- Nuzlocke : clause des doublons (famille vivante en équipe/PC → rencontre non comptée), clause du chromatique (toujours capturable, zone non consommée), défaite = fin de la partie (sauvegarde effacée, règle stricte même avec des Pokémon au PC).
+- Expérience ×5 (sauvages et dresseurs, en plus du ×1,5 des dresseurs).
+- Objets tenus : seulement chez les boss avant le 4e badge ; Albert et Hector : seulement des Restes, sur le 6e Pokémon.
+- Limite de niveau appliquée aux adversaires, champions, Blue et Red compris (RealisteKantoLevel, .done).
+- Boss : EV au maximum retirés (ils donnaient des PV au-dessus du maximum, barre de PV cassée) ; DV aléatoires (GetTrainerDVs 0/0 = Random, LoadEnemyMon relit les DV de l'équipe adverse). Remplace « IV/EV parfaits » plus haut.
+- Résumé : 4e page DV, EV (expérience de stat) et bonheur.
+- Tests : 1 399 lectures d'équipe, IA 15/15, tout est bon (FR et EN).
+
+## À finir
+1. **Test en partie réelle** (partie de Valentin lancée le 23/12) : rien n'a encore été joué au-delà du début. À vérifier en jouant :
+   - barre de PV des boss droite dès le début du combat (correctif du 23/12 non vu en jeu) ;
+   - difficulté d'Albert et d'Hector après les baisses du 23/12 (niveau 13, Restes seules, DV aléatoires) ;
+   - fin de partie Nuzlocke (message, sauvegarde effacée, retour à l'écran titre) : jamais testée, les tests automatiques ne peuvent pas redémarrer la console ;
+   - clauses des doublons et du chromatique en vraie capture ;
+   - équipes A/B/C des zones 5-7 (sauvegarde vers Oliville), IA Run & Bun, Kanto, fin du jeu niveau 100.
+2. **Ajuster la difficulté** selon les retours de Valentin, arène par arène.
+3. **Captures d'écran** pour les README (mGBA, F12) : écran titre, règles de départ, 4e page du résumé, un combat de boss.
+4. **Version anglaise** : aucun test en jeu (seulement les tests automatiques et la CI).
